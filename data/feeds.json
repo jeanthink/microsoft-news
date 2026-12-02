@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T00:47:43.235230+00:00",
+  "lastUpdated": "2026-12-02T09:55:19.025315+00:00",
   "totalArticles": 469,
   "categories": {
     "Compute": [
@@ -285,6 +285,210 @@
   },
   "articles": [
     {
+      "title": "Use JSON Batching with PowerShell to Fetch Entra ID Audit Sign-In Logs",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/use-json-batching-with-powershell-to-fetch-entra-id-audit-sign/m-p/4578586#M60439",
+      "published": "2026-12-02T09:07:59+00:00",
+      "summary": "Microsoft 365 tenants generate an awful lot of Entra audit sign-in logs. Fetching all that data can take a long time. Even if you need to write more code, JSON batching is a fast and efficient way to fetch large quantities of Entra audit sign-in logs by dividing up retrieval across multiple...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "TonyRedmond",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "published": "2026-12-01T22:34:57+00:00",
+      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Microsoft Security Research",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Targeted organization model rules are closing down",
+      "link": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "published": "2026-12-01T22:10:45+00:00",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Azure SDK Release (November 2026)",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
+      "published": "2026-12-01T21:55:37+00:00",
+      "summary": "November's Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projects. The post Azure SDK Release (November 2026) appeared first on Azure SDK Blog.",
+      "blog": "Azure SDK Blog",
+      "blogId": "azuresdkblog",
+      "author": "Sandeep Sen",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure SDK"
+    },
+    {
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "link": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "published": "2026-12-01T21:10:28+00:00",
+      "summary": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf… The post Upcoming GitHub platform limits protect the customer experience appeared first on The...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "The GitHub command palette, rebuilt",
+      "link": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "published": "2026-12-01T20:08:10+00:00",
+      "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to… The post The GitHub command palette, rebuilt appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
+      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368",
+      "published": "2026-12-01T19:21:33+00:00",
+      "summary": "The TPM is the VM’s root of trust A Trusted Platform Module records measurements, protects cryptographic keys, and produces signed evidence about system state. Operating systems build on that foundation: disk-encryption keys can be sealed to TPM policy, relying parties can evaluate PCR quotes...",
+      "blog": "Confidential Computing",
+      "blogId": "azureconfidentialcomputingblog",
+      "author": "PushkarcMS",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Confidential Computing"
+    },
+    {
+      "title": "From Visibility to Action: Azure Arc Portal Updates at Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/from-visibility-to-action-azure-arc-portal-updates-at-ignite/ba-p/4578065",
+      "published": "2026-12-01T18:29:30+00:00",
+      "summary": "As organizations manage infrastructure across on-premises, hybrid, and multicloud environments, maintaining visibility is only part of the challenge. IT teams also need simpler ways to deploy services, strengthen security, and maintain operational resilience across their distributed estate. At...",
+      "blog": "Azure Arc",
+      "blogId": "azurearcblog",
+      "author": "George_Enninful",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Arc"
+    },
+    {
+      "title": "OneDrive Office Hours | December 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/onedrive-office-hours-december-2026/ba-p/4545703",
+      "published": "2026-12-01T18:27:30+00:00",
+      "summary": "Get ready for the December OneDrive Customer Office Hours! This session creates space for open conversation around the latest updates and how they support the way you use your files every day. In this month’s session, we’ll walk through what’s new and open the floor for questions, feedback, and...",
+      "blog": "OneDrive Blog",
+      "blogId": "onedriveblog",
+      "author": "sophiapeng",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "OneDrive"
+    },
+    {
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+      "link": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+      "published": "2026-12-01T18:00:00+00:00",
+      "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model. The post Build a .NET decision agent with Microsoft Agent Framework and Foundry appeared first on .NET Blog.",
+      "blog": ".NET Blog",
+      "blogId": "dotnetblog",
+      "author": "Bruno Capuano",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": ".NET"
+    },
+    {
+      "title": "Physically locating Windows endpoints in enterprise environments",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/physically-locating-windows-endpoints-in-enterprise-environments/m-p/4578445#M23863",
+      "published": "2026-12-01T17:32:36+00:00",
+      "summary": "Intune provides a wealth of information about managed endpoints, but one recurring frustration throughout my IT career has been physically locating those endpoints. You know the hostname, serial number, IP address, MAC address, primary user, and even that the device is online. You know everything...",
+      "blog": "Microsoft Intune",
+      "blogId": "microsoft-intune",
+      "author": "MikeStudioforge",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Intune"
+    },
+    {
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "published": "2026-12-01T17:00:00+00:00",
+      "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Rob Lefferts",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
+      "published": "2026-12-01T16:55:59+00:00",
+      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "JoeYostos",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Networking"
+    },
+    {
+      "title": "OneNote default font change",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/onenote-default-font-change/m-p/4578403#M60433",
+      "published": "2026-12-01T14:50:22+00:00",
+      "summary": "It is frustrating that with the recent font change, one can no longer have as their default font settings Calibri light for headings and Calibri for body. Especially as this was their old default so all my work is in that style and now to continue with that setting, I have to set the default font...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "JonnyWoodbridge",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Accelerate SharePoint Embedded development with coding agents",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/",
+      "published": "2026-12-01T14:00:38+00:00",
+      "summary": "SharePoint Embedded gives developers API-first document storage and Microsoft 365 collaboration capabilities for custom applications. With the SharePoint Embedded MCP server (preview), which uses the Model Context Protocol (MCP), a coding agent can assist you from idea to working proof of concept...",
+      "blog": "Microsoft 365 Developer Blog",
+      "blogId": "m365devblog",
+      "author": "Steve Pucelik",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Windows 11 Insider Preview Feature Update (26340.10032)",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/windows-11-insider-preview-feature-update-26340-10032/m-p/4578381#M45523",
+      "published": "2026-12-01T13:40:47+00:00",
+      "summary": "my window 11 not getting update",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "ravitiwari1",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "Enterprise Live Migrations is now generally available",
+      "link": "https://devblogs.microsoft.com/devops/elm/",
+      "published": "2026-12-01T02:01:57+00:00",
+      "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We’re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we’ve encouraged customers to move their repositories from...",
+      "blog": "Azure DevOps Blog",
+      "blogId": "azuredevops",
+      "author": "Soo Stahl",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Azure DevOps"
+    },
+    {
       "title": "Everything released in November 2026 for Azure Developer CLI",
       "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
       "published": "2026-12-01T00:44:52+00:00",
@@ -298,21 +502,21 @@
     },
     {
       "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "link": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "link": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
       "published": "2026-11-30T23:04:03+00:00",
-      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog.",
+      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub...",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
-      "author": "Allison",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
     },
     {
-      "title": "Build an AI teammate in Teams: Dev Camp and Guidance Sessions",
+      "title": "Come build an AI teammate for Teams with us this December",
       "link": "https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/",
       "published": "2026-11-30T22:59:48+00:00",
-      "summary": "Two ways to work with us: code along live from December 9 to 11, or book 30 minutes with a Teams Platform engineer and PM to debug your own agent Most agents start in a one-to-one chat. Moving one into a channel or group chat, where a whole team works, needs extra permissions and a […] The post...",
+      "summary": "Code along with the Teams Agent Platform team in three live sessions this December, then book time with our engineers whenever you need a hand. This December, we want to build with you. Most agents start in a 1:1 chat, but the real value shows up when your agent joins a channel or group chat […]...",
       "blog": "Microsoft 365 Developer Blog",
       "blogId": "m365devblog",
       "author": "James Tyer",
@@ -346,12 +550,12 @@
     },
     {
       "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "link": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
       "published": "2026-11-30T21:12:27+00:00",
-      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.",
+      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
-      "author": "Allison",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -394,12 +598,12 @@
     },
     {
       "title": "Automation and more in GitHub Copilot for JetBrains",
-      "link": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "link": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "published": "2026-11-30T19:59:59+00:00",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog.",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
-      "author": "Allison",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -418,12 +622,12 @@
     },
     {
       "title": "GitHub Code Quality enablement and disablement fixes",
-      "link": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "link": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
       "published": "2026-11-30T19:41:45+00:00",
-      "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned… The post GitHub Code Quality enablement and disablement fixes appeared first...",
+      "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha… The post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
-      "author": "Allison",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -489,18 +693,6 @@
       "product": "Azure Monitor"
     },
     {
-      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
-      "published": "2026-11-30T18:22:17+00:00",
-      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "JoeYostos",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Networking"
-    },
-    {
       "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
       "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
       "published": "2026-11-30T18:06:36+00:00",
@@ -526,19 +718,19 @@
     },
     {
       "title": "npm batch approval releases for staged packages",
-      "link": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "link": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
       "published": "2026-11-30T17:36:51+00:00",
-      "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authentication (2FA) approval.… The post npm batch approval releases for staged packages appeared first on...",
+      "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti… The post npm batch approval releases for staged packages appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
-      "author": "Allison",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
     },
     {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "published": "2026-11-30T17:30:00+00:00",
       "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
@@ -598,7 +790,7 @@
     },
     {
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "published": "2026-11-30T16:00:00+00:00",
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on...",
       "blog": "GitHub Blog",
@@ -1041,18 +1233,6 @@
       "product": "Microsoft 365"
     },
     {
-      "title": "Device Cleanup Rules cannot be opened in Intune Admin Center (multiple tenants affected)",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/device-cleanup-rules-cannot-be-opened-in-intune-admin-center/m-p/4576964#M23855",
-      "published": "2026-11-26T10:08:00+00:00",
-      "summary": "We are experiencing an issue with Device Cleanup Rules in the Microsoft Intune Admin Center.The Device Cleanup Rules page loads successfully and displays existing rules; however, selecting any rule does not open the details blade. No navigation occurs and no additional network activity is generated...",
-      "blog": "Microsoft Intune",
-      "blogId": "microsoft-intune",
-      "author": "JamesKE",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Intune"
-    },
-    {
       "title": "How to Install Microsoft Office 365 on Windows & Macs",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365/how-to-install-microsoft-office-365-on-windows-macs/m-p/4576899#M60357",
       "published": "2026-11-26T08:21:34+00:00",
@@ -1089,25 +1269,13 @@
       "product": "Azure App Service"
     },
     {
-      "title": "Problems with Word, Excel, and Outlook in Microsoft 365 Business Channel",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/problems-with-word-excel-and-outlook-in-microsoft-365-business/m-p/4576787#M60356",
-      "published": "2026-11-26T00:56:00+00:00",
-      "summary": "A problem has been detected with the Microsoft 365 Apps (Business channel): Word. When opening certain documents and attempting to edit them, the program freezes and closes a few seconds later (Apparently, this only applies to certain formats that have a header and footer.). More and more users are...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "JuanDiaz01",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "Copilot code review billing will default to the organization",
-      "link": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "link": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
       "published": "2026-11-25T22:18:03+00:00",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog.",
+      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared first on The GitHub...",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
-      "author": "Allison",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -1162,9 +1330,9 @@
     },
     {
       "title": "Art of play in the age of AI",
-      "link": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "published": "2026-11-25T16:00:00+00:00",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
       "blogId": "githubblog",
       "author": "Cassidy Williams",
@@ -1174,7 +1342,7 @@
     },
     {
       "title": "How to choose the next safe step in application modernization",
-      "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "published": "2026-11-25T15:00:00+00:00",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
@@ -1185,16 +1353,16 @@
       "product": "GitHub"
     },
     {
-      "title": "Family Group Debacle",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/family-group-debacle/m-p/4576626#M60349",
-      "published": "2026-11-25T12:00:47+00:00",
-      "summary": "So, I have a family subscription that I wanted to add two more accounts to- one a new one for my daughter, and one to take over from one I was paying for as a standalone, which I hadn't realised I had done). Went through all the motions to send invites. First the child- that doesn't work. Just an...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "barnabygrayson",
+      "title": "Do inconsistent docs hurt AI coding agents?",
+      "link": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+      "published": "2026-11-25T11:46:06+00:00",
+      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build.",
+      "blog": "Microsoft Developers Blog",
+      "blogId": "msdevblog",
+      "author": "Waldek Mastykarz",
       "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
+      "billingType": "PAYGO",
+      "product": "Microsoft Dev"
     },
     {
       "title": "Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings",
@@ -1390,12 +1558,12 @@
     },
     {
       "title": "More predictable notifications on GitHub.com",
-      "link": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+      "link": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
       "published": "2026-11-24T16:40:59+00:00",
-      "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity.… The post More predictable notifications on GitHub.com appeared first on The GitHub Blog.",
+      "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of… The post More predictable notifications on GitHub.com appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
-      "author": "Allison",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -1414,9 +1582,9 @@
     },
     {
       "title": "These are the gifts developers will actually want",
-      "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "published": "2026-11-24T16:00:00+00:00",
-      "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
       "blogId": "githubblog",
       "author": "Lavinia Sfetcu",
@@ -1581,18 +1749,6 @@
       "product": "Power BI"
     },
     {
-      "title": "Issue statuses and repository boards are in public preview",
-      "link": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-      "published": "2026-11-23T20:37:11+00:00",
-      "summary": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight… The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Allison",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "Agentic Autofix for GitHub Advanced Security for Azure DevOps is in public preview",
       "link": "https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/",
       "published": "2026-11-23T20:21:42+00:00",
@@ -1639,18 +1795,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
-    },
-    {
-      "title": "Secret scanning reduces false positives for Slack",
-      "link": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
-      "published": "2026-11-23T18:32:59+00:00",
-      "summary": "Secret scanning now reduces false-positive detections for Slack secrets. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Slack slack_incoming_webhook_url Exclude URLs… The post Secret scanning reduces...",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Allison",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Azure Event Hubs Dedicated: you get the whole cluster",
@@ -1771,18 +1915,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Windows"
-    },
-    {
-      "title": "Code coverage uploads now flag invalid report formats",
-      "link": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
-      "published": "2026-11-23T15:28:36+00:00",
-      "summary": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the… The post Code coverage uploads now flag invalid report formats appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Allison",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Scalar User-defined functions (UDFs) in Microsoft Fabric Data Warehouse (Generally Available)",
@@ -2302,7 +2434,7 @@
     },
     {
       "title": "The best things in open source are built together",
-      "link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "published": "2026-11-19T16:00:00+00:00",
       "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
@@ -3994,7 +4126,7 @@
     },
     {
       "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
       "published": "2026-11-17T18:29:29+00:00",
       "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes....",
       "blog": "GitHub Blog",
@@ -4018,7 +4150,7 @@
     },
     {
       "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "link": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
       "published": "2026-11-17T18:20:40+00:00",
       "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
@@ -4630,7 +4762,7 @@
     },
     {
       "title": "GitHub availability report: October 2026",
-      "link": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
       "published": "2026-11-13T00:20:16+00:00",
       "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
@@ -4642,7 +4774,7 @@
     },
     {
       "title": "Build once, run on any agent: A practical guide to agent skills",
-      "link": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
       "published": "2026-11-12T22:54:52+00:00",
       "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog.",
       "blog": "GitHub Blog",
@@ -4723,18 +4855,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-      "published": "2026-11-12T17:00:00+00:00",
-      "summary": "Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities. The post Trained to betray: How post-training supply chain attacks hijack coding agents appeared first on Microsoft Security...",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Giorgio Severi",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
     },
     {
       "title": "Build better applications with Bold BI, a Visual Studio subscriber benefit from Syncfusion",
@@ -4833,18 +4953,6 @@
       "product": "Defender XDR"
     },
     {
-      "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/",
-      "published": "2026-11-11T19:49:57+00:00",
-      "summary": "Threat actors are deploying GSocket on compromised Linux servers to keep encrypted remote access after the original vulnerability is patched. Learn how to detect, investigate, and remediate this activity. The post The global socket: how threat actors are weaponizing GSocket for stealthy C2 appeared...",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Microsoft Security Research",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
-    },
-    {
       "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
       "link": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
       "published": "2026-11-11T18:24:28+00:00",
@@ -4891,18 +4999,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Monitor"
-    },
-    {
-      "title": "Make business content ready for AI with M-Files – SharePoint Embedded partner spotlight",
-      "link": "https://devblogs.microsoft.com/microsoft365dev/make-business-content-ready-for-ai-with-m-files-sharepoint-embedded-partner-spotlight/",
-      "published": "2026-11-11T14:00:54+00:00",
-      "summary": "What happens when intelligent information management meets the Microsoft 365 ecosystem? Organizations are looking for better ways to manage growing volumes of business-critical content while preparing that content for AI. As they’re building custom apps, they want strong context and governance...",
-      "blog": "Microsoft 365 Developer Blog",
-      "blogId": "m365devblog",
-      "author": "Steve Pucelik",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
     },
     {
       "title": "What’s new across Microsoft SQL in 2026 so far: the PASS Summit West roundup",
@@ -4999,18 +5095,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Visual Studio"
-    },
-    {
-      "title": "Git security vulnerabilities announced",
-      "link": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
-      "published": "2026-11-10T18:00:00+00:00",
-      "summary": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on The GitHub Blog.",
-      "blog": "GitHub Security",
-      "blogId": "githubsecurity",
-      "author": "Elijah Newren",
-      "solutionArea": "Security",
-      "billingType": "License",
-      "product": "GitHub Advanced Security"
     },
     {
       "title": "Announcing .NET 11",
@@ -5301,18 +5385,6 @@
       "product": "Java on Azure"
     },
     {
-      "title": "Beyond code generation: A developer’s guide to agentic engineering",
-      "link": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
-      "published": "2026-11-06T22:15:59+00:00",
-      "summary": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment. The post Beyond code generation: A developer’s guide to agentic engineering appeared first on The...",
-      "blog": "GitHub Copilot Blog",
-      "blogId": "githubcopilotblog",
-      "author": "Philip Holleran",
-      "solutionArea": "AIBS",
-      "billingType": "License",
-      "product": "GitHub Copilot"
-    },
-    {
       "title": "What’s new in Microsoft Entra: November 2026",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-november-2026/ba-p/4556457",
       "published": "2026-11-06T21:04:04+00:00",
@@ -5383,18 +5455,6 @@
       "solutionArea": "AIBS",
       "billingType": "License",
       "product": "Power BI"
-    },
-    {
-      "title": "Inside GitHub’s new Git storage architecture",
-      "link": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
-      "published": "2026-11-05T20:23:21+00:00",
-      "summary": "GitHub's new Git storage architecture is built so thousands of agents can push to a single repository at once. Here's how it works. The post Inside GitHub’s new Git storage architecture appeared first on The GitHub Blog.",
-      "blog": "GitHub Engineering",
-      "blogId": "githubengineering",
-      "author": "Brian Celenza",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
@@ -5721,18 +5781,6 @@
       "product": "Azure Networking"
     },
     {
-      "title": "Get Ready for .NET Conf 2026!",
-      "link": "https://devblogs.microsoft.com/dotnet/get-ready-for-dotnet-conf-2026/",
-      "published": "2026-11-03T17:30:00+00:00",
-      "summary": ".NET Conf is one week away! Join us November 10-13 for the launch of .NET 11, two days of Microsoft sessions, and two days of Community Days. The post Get Ready for .NET Conf 2026! appeared first on .NET Blog.",
-      "blog": ".NET Blog",
-      "blogId": "dotnetblog",
-      "author": ".NET Team",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": ".NET"
-    },
-    {
       "title": "Global Secure Access: Private Access and Internet Access in one offering",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/global-secure-access-private-access-and-internet-access-in-one/ba-p/4569098",
       "published": "2026-11-03T16:38:50+00:00",
@@ -5863,54 +5911,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Azure Cosmos DB"
-    },
-    {
-      "title": "[IME 1.106.151.0] Win32 app RequiredUninstall intent not refreshed until restart IME service",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/ime-1-106-151-0-win32-app-requireduninstall-intent-not-refreshed/m-p/4569436#M23817",
-      "published": "2026-11-02T06:46:25+00:00",
-      "summary": "we changed assignment intent from Required to Uninstall for win32 app. However, AppActionProcessor.log continuously evaluates the app with the old target intent:RequiredInstall. It never enters the uninstall evaluation workflow during normal periodic check-ins, even after waiting for the default...",
-      "blog": "Microsoft Intune",
-      "blogId": "microsoft-intune",
-      "author": "Quinci",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Intune"
-    },
-    {
-      "title": "What's new in AKS Automatic: migration, SLAs, and more",
-      "link": "https://blog.aks.azure.com/2026/11/02/automatic-enhancements",
-      "published": "2026-11-02T00:00:00+00:00",
-      "summary": "Explore the latest AKS Automatic improvements: preview migration, a managed system components SLA, native Terraform support, and flexible workload guardrails.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "AKS"
-    },
-    {
-      "title": "Building Secure, Ephemeral GitHub Actions Runners on Azure Container Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-secure-ephemeral-github-actions-runners-on-azure/ba-p/4569209",
-      "published": "2026-11-01T07:35:00+00:00",
-      "summary": "A practical architecture using KEDA autoscaling, GitHub App authentication, private Key Vault access, Microsoft Container Registry, and GitHub OIDC Implementation guide and field learnings What this architecture delivers · A repository-scoped runner that exists only for one workflow · Automatic...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "ibrahimbaig",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Disabling Windows Hypervisor on Windows 11 Build 26340.9843 (ge_prerelease)",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/disabling-windows-hypervisor-on-windows-11-build-26340-9843-ge/m-p/4569296#M45367",
-      "published": "2026-11-01T05:52:37+00:00",
-      "summary": "Hey everyone, I need to disable the Windows Hypervisor on my Windows 11 Insider PC for a VM that I need to run. Unfortunately, I could not figure out how to disable it. I have tried several methods that I found online, like disabling Memory Integrity, turning off features like the Virtual Machine...",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "Fluffy",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
     }
   ]
 }
