@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T09:55:19.025315+00:00",
-  "totalArticles": 469,
+  "lastUpdated": "2026-12-03T14:16:55.690479+00:00",
+  "totalArticles": 467,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,210 @@
   },
   "articles": [
     {
+      "title": "Understanding Why a Loop Container Got So Large",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/understanding-why-a-loop-container-got-so-large/m-p/4578931#M60449",
+      "published": "2026-12-03T07:07:31+00:00",
+      "summary": "In August, I reported the case of a Loop container that had grown to more than 96 GB. Months later, Microsoft identified an orphaned retention policy that had failed to release its hold as the culprit. After Microsoft removed the policy, the container slimmed down by more than 83 GB. That’s a lot...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "TonyRedmond",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "How to Use GitHub Copilot for SAP Development",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/how-to-use-github-copilot-for-sap-development/ba-p/4577462",
+      "published": "2026-12-03T05:30:00+00:00",
+      "summary": "When I started exploring AI-assisted coding for ABAP, I began with Copilot Chat in Eclipse. Like many developers, I first used the AI coding agent for straightforward generation tasks: creating an ABAP program, drafting an ALV report, preparing a Fiori elements list report, adding a validation, or...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "MonalisaBiswal",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Community"
+    },
+    {
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "published": "2026-12-03T02:34:26+00:00",
+      "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Microsoft Security Research",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Agent observability in Azure Monitor at Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/agent-observability-in-azure-monitor-at-ignite-2026/ba-p/4573966",
+      "published": "2026-12-03T01:13:29+00:00",
+      "summary": "AI agents are becoming easier to build. Understanding why an agent gave an incomplete answer, where it spent time, or what drove its cost is harder, especially when requests cross agents, tools, and runtimes you didn't build. For managed agents, you can't instrument the platform's internal code...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "Hong Gao",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Monitor"
+    },
+    {
+      "title": "Make Your Photos Shine with OneDrive’s Intelligent Editing Tools",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/make-your-photos-shine-with-onedrive-s-intelligent-editing-tools/ba-p/4578336",
+      "published": "2026-12-02T23:53:19+00:00",
+      "summary": "We all have photos we love that aren't quite perfect. Maybe someone walked into the background of a family picture. Maybe a beautiful sunset turned out too dark. Or perhaps you have an old photo that's faded with time. But sometimes, you want to do more than improve a photo. What if you could...",
+      "blog": "OneDrive Blog",
+      "blogId": "onedriveblog",
+      "author": "Niket_Jain",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "OneDrive"
+    },
+    {
+      "title": "Azure-managed certificates for custom domains are now available again in Azure API Management",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-managed-certificates-for-custom-domains-are-now-available/ba-p/4578818",
+      "published": "2026-12-02T22:51:10+00:00",
+      "summary": "We are pleased to announce that the creation of Azure-managed certificates for custom domains in Azure API Management has resumed, effective December 1, 2026. The creation of Azure-managed certificates was temporarily suspended from August 15, 2025, through November 30, 2026. With this capability...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "Sreekanth_Thirthala",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
+      "title": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions",
+      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/",
+      "published": "2026-12-02T22:30:25+00:00",
+      "summary": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quality, with dozens of features, fixes, and improvements across agent status, session restoration, shell integration, the sidebar, and the Agent Pane....",
+      "blog": "Windows Command Line",
+      "blogId": "commandline",
+      "author": "Hamza Usmani",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows Terminal"
+    },
+    {
+      "title": "Announcing public preview of Azure DDoS Protection peacetime telemetry",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/announcing-public-preview-of-azure-ddos-protection-peacetime/ba-p/4574781",
+      "published": "2026-12-02T21:04:23+00:00",
+      "summary": "We're excited to announce the public preview of peacetime telemetry for Azure DDoS Protection. The DDoS traffic metrics you rely on during an attack now show your traffic during normal operation too. You can learn what normal looks like, set alerts and test your monitoring well before you need...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "OfirSarfaty",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Networking"
+    },
+    {
+      "title": "Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716",
+      "published": "2026-12-02T19:03:46+00:00",
+      "summary": "Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we told the story of how Microsoft became Customer Zero for using Microsoft Sentinel as the SIEM for its own SAP estate, pairing a then-new product...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "MartinPankraz",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Sentinel"
+    },
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "published": "2026-12-02T18:30:34+00:00",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Pierre Tempel",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "link": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "published": "2026-12-02T18:22:05+00:00",
+      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Billing usage report API limited to the past 24 months",
+      "link": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "published": "2026-12-02T16:31:54+00:00",
+      "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Usage reports now include a user ID column",
+      "link": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+      "published": "2026-12-02T16:07:21+00:00",
+      "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "pull_request_target enforcement begins December 2",
+      "link": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "published": "2026-12-02T13:44:10+00:00",
+      "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Customize Visual Studio with our latest settings updates!",
+      "link": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+      "published": "2026-12-02T13:00:40+00:00",
+      "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we’ve continued building on it, and we’re excited to share some of the biggest customization updates...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "Ruben Rios",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Visual Studio"
+    },
+    {
+      "title": "Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/deploy-faster-fix-faster-six-months-of-developer-experience-wins/ba-p/4578665",
+      "published": "2026-12-02T11:28:22+00:00",
+      "summary": "Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App Service works internally to get your app running, understand what it is doing,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "TulikaC",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
+      "title": "New Outlook: \"Changing the ImapRemoteServerInfo is not allowed\" after host migration",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/new-outlook-quot-changing-the-imapremoteserverinfo-is-not/m-p/4578620#M60444",
+      "published": "2026-12-02T10:01:01+00:00",
+      "summary": "Hi, I have the exact same issue after migrating from Yandex (imap.yandex.com) to Hoster.kz (mail.harddev.kz). DevTools shows: Changing the ImapRemoteServerInfo is not allowed. Attempted to change it from 'imap.yandex.com' to 'mail.harddev.kz'. Reference closed case: 7112609279. Affected mailboxes:...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "VadimRusmovich",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
       "title": "Use JSON Batching with PowerShell to Fetch Entra ID Audit Sign-In Logs",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365/use-json-batching-with-powershell-to-fetch-entra-id-audit-sign/m-p/4578586#M60439",
       "published": "2026-12-02T09:07:59+00:00",
@@ -295,6 +499,54 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
+    },
+    {
+      "title": "Organize Minimal APIs for scale for large production Systems",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/organize-minimal-apis-for-scale-for-large-production-systems/ba-p/4561377",
+      "published": "2026-12-02T05:30:00+00:00",
+      "summary": "Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering Audience: Solution Architects, Principal Engineers, Lead...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "ck-prabhaker",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Community"
+    },
+    {
+      "title": "Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480",
+      "published": "2026-12-02T03:49:40+00:00",
+      "summary": "Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server (HIS) has connected those IBM systems to the Windows world, and many organizations reach them from BizTalk Server through...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "hcamposu",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
+      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
+      "published": "2026-12-02T02:19:55+00:00",
+      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "sanchitmehta",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
+      "title": "Agents on AKS, part I: Isolated execution with Kata v2",
+      "link": "https://blog.aks.azure.com/2026/11/30/kata-v2",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Explore isolated agent execution on AKS with Kata v2 pod sandboxing, lower memory overhead, and faster guest startup in part I of the Agents on AKS series.",
+      "blog": "AKS Blog",
+      "blogId": "aksblog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "AKS"
     },
     {
       "title": "Threat actors use AI-assisted framework to target Linux systems",
@@ -489,6 +741,18 @@
       "product": "Azure DevOps"
     },
     {
+      "title": "Ask the Microsoft Entra experts anything, live on December 2",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/ask-the-microsoft-entra-experts-anything-live-on-december-2/ba-p/4576043",
+      "published": "2026-12-01T01:02:59+00:00",
+      "summary": "Microsoft Ignite 2026 brought a wave of news for Microsoft Entra, from new ways to secure AI agents to new tools for managing access at scale. Now it's your turn to ask the people who build it. On Wednesday, December 2, Yina Arenas, Chief Product Officer for Microsoft Identity and Network Access,...",
+      "blog": "Microsoft Entra",
+      "blogId": "microsoft-entra-blog",
+      "author": "Nichole_Peterson",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Entra"
+    },
+    {
       "title": "Everything released in November 2026 for Azure Developer CLI",
       "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
       "published": "2026-12-01T00:44:52+00:00",
@@ -621,18 +885,6 @@
       "product": "Azure Arc"
     },
     {
-      "title": "GitHub Code Quality enablement and disablement fixes",
-      "link": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
-      "published": "2026-11-30T19:41:45+00:00",
-      "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha… The post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "Confidential AI at rack scale: Introducing Azure’s Vera Rubin NVL72 technology preview",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/confidential-ai-at-rack-scale-introducing-azure-s-vera-rubin/ba-p/4570354",
       "published": "2026-11-30T19:38:27+00:00",
@@ -715,18 +967,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
-    },
-    {
-      "title": "npm batch approval releases for staged packages",
-      "link": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
-      "published": "2026-11-30T17:36:51+00:00",
-      "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti… The post npm batch approval releases for staged packages appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
@@ -1221,30 +1461,6 @@
       "product": "Azure Compute"
     },
     {
-      "title": "Microsoft 365 Backup Introduces Premium Entra ID Backups",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/microsoft-365-backup-introduces-premium-entra-id-backups/m-p/4576966#M60358",
-      "published": "2026-11-26T10:09:25+00:00",
-      "summary": "Microsoft 365 Backup has quietly introduced a Premium backup option for Entra ID. Premium extends the seven-day recovery window provided by Standard backup to 30 days and uses pay-as-you-go billing based on the number of protected directory objects. At $0.025 per protected object per month, costs...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "TonyRedmond",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
-      "title": "How to Install Microsoft Office 365 on Windows & Macs",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/how-to-install-microsoft-office-365-on-windows-macs/m-p/4576899#M60357",
-      "published": "2026-11-26T08:21:34+00:00",
-      "summary": "Pls Guide through installing Microsoft Office on Mac, 855*535*7109 Windows, iOS, and Android devices. get started with Office 365 on my device. It is recommended to select the first option, Office 365 Apps, as this will make the process faster and easier by taking you directly to the installation...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "CharlesShipp",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "Where should LLM weights live on AKS? Three options for GPU cold starts, measured",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/where-should-llm-weights-live-on-aks-three-options-for-gpu-cold/ba-p/4574887",
       "published": "2026-11-26T05:30:00+00:00",
@@ -1267,18 +1483,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure App Service"
-    },
-    {
-      "title": "Copilot code review billing will default to the organization",
-      "link": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
-      "published": "2026-11-25T22:18:03+00:00",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared first on The GitHub...",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Microsoft Ignite 2026: New Sentinel Connectors Announcement",
@@ -1473,18 +1677,6 @@
       "product": "Azure Compute"
     },
     {
-      "title": "Ask the Microsoft Entra experts anything, live on December 2",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/ask-the-microsoft-entra-experts-anything-live-on-december-2/ba-p/4576043",
-      "published": "2026-11-24T20:09:19+00:00",
-      "summary": "Microsoft Ignite 2026 brought a wave of news for Microsoft Entra, from new ways to secure AI agents to new tools for managing access at scale. Now it's your turn to ask the people who build it. On Tuesday, December 2, Yina Arenas, Chief Product Officer for Microsoft Identity and Network Access,...",
-      "blog": "Microsoft Entra",
-      "blogId": "microsoft-entra-blog",
-      "author": "Nichole_Peterson",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Entra"
-    },
-    {
       "title": "Approvals API only working in the default environment",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/approvals-api-only-working-in-the-default-environment/m-p/4576405#M145487",
       "published": "2026-11-24T19:22:31+00:00",
@@ -1555,18 +1747,6 @@
       "solutionArea": "AIBS",
       "billingType": "License",
       "product": "Power BI"
-    },
-    {
-      "title": "More predictable notifications on GitHub.com",
-      "link": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
-      "published": "2026-11-24T16:40:59+00:00",
-      "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of… The post More predictable notifications on GitHub.com appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "What’s new in Microsoft Foundry | Ignite 2026",
@@ -2097,18 +2277,6 @@
       "product": "Azure Storage"
     },
     {
-      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
-      "published": "2026-11-20T21:38:48+00:00",
-      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "sanchitmehta",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
-    },
-    {
       "title": "Databases on confidential computing: the foundation for sovereign AI",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/databases-on-confidential-computing-the-foundation-for-sovereign/ba-p/4572327",
       "published": "2026-11-20T20:42:51+00:00",
@@ -2335,18 +2503,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Azure AI Foundry"
-    },
-    {
-      "title": "Announcing public preview of Azure DDoS Protection peacetime telemetry",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/announcing-public-preview-of-azure-ddos-protection-peacetime/ba-p/4574781",
-      "published": "2026-11-19T18:33:48+00:00",
-      "summary": "We're excited to announce the public preview of peacetime telemetry for Azure DDoS Protection. The DDoS traffic metrics you rely on during an attack now show your traffic during normal operation too. You can learn what normal looks like, set alerts and test your monitoring well before you need...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "OfirSarfaty",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Networking"
     },
     {
       "title": "Azure Infrastructure for Agentic AI",
@@ -2899,18 +3055,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Compute"
-    },
-    {
-      "title": "Agent observability in Azure Monitor at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/agent-observability-in-azure-monitor-at-ignite-2026/ba-p/4573966",
-      "published": "2026-11-18T13:26:26+00:00",
-      "summary": "AI agents are becoming easier to build. Understanding why an agent gave an incomplete answer, where it spent time, or what drove its cost is harder, especially when requests cross agents, tools, and runtimes you didn't build. For managed agents, you can't instrument the platform's internal code...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "Hong Gao",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Monitor"
     },
     {
       "title": "Unified agent observability with end-to-end tracing in Azure Monitor",
@@ -3789,30 +3933,6 @@
       "product": "Azure Integration"
     },
     {
-      "title": "Generally available: Unified Model API in Azure API Management v2 tiers",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/generally-available-unified-model-api-in-azure-api-management-v2/ba-p/4573991",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "The Unified Model API in Azure API Management is now generally available in v2 tiers, enabling organizations to access and manage AI models from multiple providers through a consistent API interface. This capability simplifies the development of multi-model AI applications by abstracting...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-functions-and-durable-task-scheduler-at/ba-p/4573933",
-      "published": "2026-11-17T18:57:46+00:00",
-      "summary": "At Microsoft Ignite 2026, we’re announcing a significant set of updates across Azure Functions and Durable Task Framework. The releases cover everything from new integration capabilities and custom containers on Flex Consumption to durable execution for AI applications, enterprise security and...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "nzthiago",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
-    },
-    {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
       "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-the-configuration-manager-connector-for-azure-arc/ba-p/4569994",
       "published": "2026-11-17T18:52:52+00:00",
@@ -4051,18 +4171,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Networking"
-    },
-    {
-      "title": "Azure AI Gateway is now generally available: Ship faster, stay in control",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in/ba-p/4572644",
-      "published": "2026-11-17T18:38:47+00:00",
-      "summary": "Today at Microsoft Ignite 2026, we're announcing the general availability of Azure AI Gateway, a fully managed Azure service that lets you set up a single, controlled path from your AI applications and agents to models and tools across providers. Developers build with the models and tools they...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "anishta",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
     },
     {
       "title": "What’s new in Azure Cosmos DB at Microsoft Ignite 2026",
@@ -4569,18 +4677,6 @@
       "product": "Azure Analytics"
     },
     {
-      "title": "Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716",
-      "published": "2026-11-16T10:04:14+00:00",
-      "summary": "Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we told the story of how Microsoft became Customer Zero for using Microsoft Sentinel as the SIEM for its own SAP estate, pairing a then-new product...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "MartinPankraz",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Sentinel"
-    },
-    {
       "title": "File Explorer \"Can't find the specified file\" on folder creation/rename (Build 26300.9974)",
       "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/file-explorer-quot-can-t-find-the-specified-file-quot-on-folder/m-p/4573695#M45437",
       "published": "2026-11-16T09:34:45+00:00",
@@ -4689,18 +4785,6 @@
       "product": "Microsoft Purview"
     },
     {
-      "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-      "published": "2026-11-13T21:31:44+00:00",
-      "summary": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog.",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Jeremiah Jasmin",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
-    },
-    {
       "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
       "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
       "published": "2026-11-13T21:05:09+00:00",
@@ -4768,18 +4852,6 @@
       "blog": "GitHub Blog",
       "blogId": "githubblog",
       "author": "Jakub Oleksy",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "published": "2026-11-12T22:54:52+00:00",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Andrea Griffiths",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -5812,102 +5884,6 @@
       "blog": "Azure Cosmos DB Blog",
       "blogId": "cosmosdbblog",
       "author": "Azure Cosmos DB Team",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Cosmos DB"
-    },
-    {
-      "title": "Discover and assess on-premises Network Attached Storage (NAS) shares using Azure Migrate",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/discover-and-assess-on-premises-network-attached-storage-nas/ba-p/4568287",
-      "published": "2026-11-03T10:05:24+00:00",
-      "summary": "Network-attached storage (NAS) holds much of an enterprise’s data; home directories, project shares, media libraries, application data, and analytics datasets, often spanning tens or hundreds of terabytes across protocols and administrative boundaries. Moving this estate to Azure starts not with...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "bapic",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
-    },
-    {
-      "title": "From Writing Scripts to Running a Newsroom: A 24-Hour News Station with Microsoft Copilot Harness",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/from-writing-scripts-to-running-a-newsroom-a-24-hour-news/ba-p/4569422",
-      "published": "2026-11-03T08:00:00+00:00",
-      "summary": "Picture an evening commute. You open a page on your phone and hear two anchors delivering a coherent news bulletin. Headlines and timestamps move across the bottom of the screen. Tap a headline and the audio jumps to that story. Tap its source and the original report opens separately. Switch to...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kinfey",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Community"
-    },
-    {
-      "title": "OneDrive Just Got a Major Upgrade: New Copilot Capabilities, Simpler Sharing, and Smarter Photos",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/onedrive-just-got-a-major-upgrade-new-copilot-capabilities/ba-p/4565995",
-      "published": "2026-11-02T23:54:05+00:00",
-      "summary": "Files have always been at the heart of how we work. They're where we create, collaborate, and share ideas. And now, with Copilot and agents, they're taking on an even bigger role, providing the knowledge and context that AI needs to understand our work, connect ideas, and help us get things done....",
-      "blog": "OneDrive Blog",
-      "blogId": "onedriveblog",
-      "author": "Arwa_Tyebkhan",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "OneDrive"
-    },
-    {
-      "title": "USBC issues following install of 26220.9836",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/usbc-issues-following-install-of-26220-9836/m-p/4569707#M45374",
-      "published": "2026-11-02T23:52:11+00:00",
-      "summary": "HiIt looks like quality update 26220.9836 was released yesterday and this has coincided with lots of functions for my USBC ports. The power pass through still works on both ports but external monitors/ a dock had stopped working. I've run through the multiple driver checks but had no luck. Has...",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "ralf00brad",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
-    },
-    {
-      "title": "Protect against Brotli CVE-2026-111497 with Azure Web Application Firewall (WAF)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/protect-against-brotli-cve-2026-111497-with-azure-web/ba-p/4567288",
-      "published": "2026-11-02T18:53:26+00:00",
-      "summary": "Google Brotli versions 1.0.3 through 1.2.0 contain a buffer overflow vulnerability in the Brotli decoder, according to the recently published CVE-2026-111497. A remote, unauthenticated attacker can send a crafted Brotli-compressed stream to corrupt decoder memory, expose sensitive memory contents,...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "yuvalpery",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Azure Network Security"
-    },
-    {
-      "title": "Scaling classification and labeling: an interactive reference architecture update",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-purview-blog/scaling-classification-and-labeling-an-interactive-reference/ba-p/4560925",
-      "published": "2026-11-02T18:31:43+00:00",
-      "summary": "In April, I published a set of referential architecture diagrams for Microsoft Purview — Microsoft Purview Referential Architecture Diagrams. They have been useful in workshops and training sessions for a simple reason: one picture is worth a thousand words - attempting to explain the complex in a...",
-      "blog": "Microsoft Purview",
-      "blogId": "microsoft-purview-blog",
-      "author": "MaximeBombardier",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Purview"
-    },
-    {
-      "title": "Announcing general availability of Geo-Replication on partitioned namespaces for Service Bus Premium",
-      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/announcing-general-availability-of-geo-replication-on/ba-p/4569139",
-      "published": "2026-11-02T17:00:00+00:00",
-      "summary": "Today we are excited to announce the general availability of Geo-Replication on partitioned namespaces for Azure Service Bus Premium. You can now combine the throughput benefits of partitioning with the reliability of replicating your messages and metadata to a secondary Azure region. Throughput...",
-      "blog": "Messaging on Azure",
-      "blogId": "messagingonazureblog",
-      "author": "EldertGrootenboer",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Messaging"
-    },
-    {
-      "title": "My Team Is Growing, How Do I Structure Who Gets Access to What?",
-      "link": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-access-control-growing-teams/",
-      "published": "2026-11-02T12:00:45+00:00",
-      "summary": "Your project started with one or two people. Now developers, operators, analysts, and applications all need access to Azure Cosmos DB. Giving everyone the same permissions might feel efficient, but it makes every identity more powerful than its job requires. As your team grows, organize access...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Iria Osara, Sudhanshu Khera",
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Azure Cosmos DB"
