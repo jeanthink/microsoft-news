@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T20:11:09.151589+00:00",
-  "totalArticles": 456,
+  "lastUpdated": "2026-12-05T19:45:04.682672+00:00",
+  "totalArticles": 444,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,66 @@
   },
   "articles": [
     {
+      "title": "Billing contact email verification is now available",
+      "link": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "published": "2026-12-04T23:13:59+00:00",
+      "summary": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "published": "2026-12-04T22:59:55+00:00",
+      "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "published": "2026-12-04T22:38:42+00:00",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "published": "2026-12-04T20:53:47+00:00",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "What's new in Microsoft Entra: December 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459",
+      "published": "2026-12-04T20:49:59+00:00",
+      "summary": "Coming out of Microsoft Ignite, one thing is clear to me: identity and access are entering a new chapter. We need to keep strengthening the identity foundations organizations depend on today, while preparing for a world where people and AI agents increasingly work alongside each other and act on...",
+      "blog": "Microsoft Entra",
+      "blogId": "microsoft-entra-blog",
+      "author": "Yina Arenas",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Entra"
+    },
+    {
       "title": "Announcing TypeScript 7.1 RC",
       "link": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
       "published": "2026-12-04T18:47:44+00:00",
@@ -307,6 +367,30 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
+    },
+    {
+      "title": "Windows 11 Insider Preview Feature Update (26340.10032)",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/windows-11-insider-preview-feature-update-26340-10032/m-p/4579421#M45540",
+      "published": "2026-12-04T12:07:14+00:00",
+      "summary": "Windows 11 Insider Preview Feature Update (26340.10032) Nem történik a frisitése ilyenkor milyen megodás lehetséges?",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "Miklos66",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only/ba-p/4577961",
+      "published": "2026-12-04T10:16:01+00:00",
+      "summary": "By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard peering has one firm rule: the...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "amitmishra",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Networking"
     },
     {
       "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
@@ -393,34 +477,10 @@
       "product": "Microsoft 365"
     },
     {
-      "title": "What's new in Microsoft Entra: December 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459",
-      "published": "2026-12-03T21:06:16+00:00",
-      "summary": "Microsoft Ignite gave us an opportunity to share the work we’re doing for you across Microsoft Entra, including capabilities that strengthen the identity foundations you depend on today and extend those protections to AI agents. Now it’s all about putting those capabilities to work. Whether you’re...",
-      "blog": "Microsoft Entra",
-      "blogId": "microsoft-entra-blog",
-      "author": "Yina Arenas",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Entra"
-    },
-    {
       "title": "Focused issue timeline in public preview",
       "link": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
       "published": "2026-12-03T20:26:56+00:00",
       "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "published": "2026-12-03T20:05:47+00:00",
-      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub...",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
       "author": "Microsoft",
@@ -475,18 +535,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
-    },
-    {
-      "title": "SHA-256 Git repositories are now in public preview",
-      "link": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "published": "2026-12-03T17:11:20+00:00",
-      "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
@@ -640,30 +688,6 @@
       "blog": "GitHub Blog",
       "blogId": "githubblog",
       "author": "Pierre Tempel",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Per-model token breakdown in the AI usage REST API",
-      "link": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-      "published": "2026-12-02T18:22:05+00:00",
-      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Billing usage report API limited to the past 24 months",
-      "link": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-      "published": "2026-12-02T16:31:54+00:00",
-      "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -5587,174 +5611,6 @@
       "solutionArea": "AIBS",
       "billingType": "License",
       "product": "Power BI"
-    },
-    {
-      "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
-      "link": "https://devblogs.microsoft.com/azure-sdk/microsoft-foundry-azure-developer-cli-ga/",
-      "published": "2026-11-05T19:39:43+00:00",
-      "summary": "Set up, test, evaluate, and deploy hosted agents with the generally available Microsoft Foundry extension for Azure Developer CLI, keeping agent and deployment configuration alongside your code. The post Microsoft Foundry extension for Azure Developer CLI is generally available appeared first on...",
-      "blog": "Azure SDK Blog",
-      "blogId": "azuresdkblog",
-      "author": "John Miller",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure SDK"
-    },
-    {
-      "title": "Optimize selective analytics reads in Azure Data Lake Storage with ABFS Vectored Read",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/optimize-selective-analytics-reads-in-azure-data-lake-storage/ba-p/4564592",
-      "published": "2026-11-05T19:11:11+00:00",
-      "summary": "ABFS Vectored Read helps compatible analytics engines reduce request overhead when reading selected portions of columnar files in Azure Data Lake Storage. By coordinating multiple noncontiguous byte ranges through the Azure Blob File System (ABFS) driver, it can combine nearby ranges into fewer...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "madhurinrao",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
-    },
-    {
-      "title": "Help Shape the Future of .NET: Take the 2026 .NET Developer Survey",
-      "link": "https://devblogs.microsoft.com/dotnet/dotnet-developer-survey-2026/",
-      "published": "2026-11-05T19:00:00+00:00",
-      "summary": "Take the 2026 .NET Developer Survey to share your experience, help identify common challenges, and guide future .NET investments. The survey takes about 15 minutes. The post Help Shape the Future of .NET: Take the 2026 .NET Developer Survey appeared first on .NET Blog.",
-      "blog": ".NET Blog",
-      "blogId": "dotnetblog",
-      "author": "McKenna Barlow",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": ".NET"
-    },
-    {
-      "title": "Who, not just what: Identity-aware Azure Policy for real-time governance",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/who-not-just-what-identity-aware-azure-policy-for-real-time/ba-p/4570015",
-      "published": "2026-11-05T18:34:27+00:00",
-      "summary": "For years, Azure Policy has answered one question extremely well: \"what should your Azure environment look like?\" Allowed regions, required tags, mandatory diagnostic settings, approved SKUs. That’s powerful, but it only inspects the resource payload. It never looked at the caller. Now Azure Policy...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "stevenbucher",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Governance"
-    },
-    {
-      "title": "Modernize your .NET apps for Windows Arm64 with GitHub Copilot",
-      "link": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
-      "published": "2026-11-05T18:05:00+00:00",
-      "summary": "Modernize your .NET apps for Windows Arm64 with the GitHub Copilot upgrade agent, from identifying migration blockers to planning and making code changes. The post Modernize your .NET apps for Windows Arm64 with GitHub Copilot appeared first on .NET Blog.",
-      "blog": ".NET Blog",
-      "blogId": "dotnetblog",
-      "author": "Mika Dumont",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": ".NET"
-    },
-    {
-      "title": "Power Query Corner: Finding and connecting to data in the new experience (Preview)",
-      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Finding-and-connecting-to-data-in-the-new/ba-p/5382053",
-      "published": "2026-11-05T17:00:00+00:00",
-      "summary": "About this series This is the first in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what’s changing, why it matters, and how you can put it to work. Getting data doesn't always begin...",
-      "blog": "Power BI Blog",
-      "blogId": "powerbi",
-      "author": "miguel",
-      "solutionArea": "AIBS",
-      "billingType": "License",
-      "product": "Power BI"
-    },
-    {
-      "title": "Your best AX fixes are hiding in agent trajectories",
-      "link": "https://devblogs.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/",
-      "published": "2026-11-05T15:40:49+00:00",
-      "summary": "All five agent runs produced a working script, and nothing in the eval score looked wrong. The trajectories told a different story. Every run read a DLL as raw bytes to find plugin names, and three scripts would quietly reroute a CI runner's network traffic. Here are the patterns to look for in...",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Microsoft Dev"
-    },
-    {
-      "title": "October 2026 Node.js vulnerabilities: Azure DevOps security guidance",
-      "link": "https://devblogs.microsoft.com/devops/october-2026-node-js-vulnerabilities-azure-devops-security-guidance/",
-      "published": "2026-11-05T15:39:16+00:00",
-      "summary": "On October 21, 2026, the Node.js project released fixes for 10 vulnerabilities. These include flaws in DNS resolution and TLS certificate validation, along with a Brotli decompression bug that can corrupt memory and potentially allow code execution when an application processes attacker-controlled...",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Josef Sin",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Azure DevOps"
-    },
-    {
-      "title": "Build an AI-assisted invoice approval workflow with Power Automate and AI Builder",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/build-an-ai-assisted-invoice-approval-workflow-with-power/ba-p/4569292",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Difficulty: Intermediate Your team receives invoice PDFs by email. Before approving them, someone needs to find the purchase order, compare the amount, and make sure the invoice has not already been registered. The next invoice starts the same sequence again. If your company already uses Power...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "MinseokSong",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Community"
-    },
-    {
-      "title": "Important updates: GitHub Copilot support ending for JetBrains 2025.2.x",
-      "link": "https://devblogs.microsoft.com/java/important-updates-github-copilot-support-ending-for-jetbrains-2025-2-x/",
-      "published": "2026-11-05T02:24:27+00:00",
-      "summary": "Following our previous announcement about ending support for JetBrains 2025.1.x, we’re continuing to update the minimum supported IDE versions for GitHub Copilot. Our general principle is to support approximately one year of JetBrains IDE releases, allowing us to focus on newer platform...",
-      "blog": "Java on Azure",
-      "blogId": "javablog",
-      "author": "Nick Zhu",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Java on Azure"
-    },
-    {
-      "title": "Introducing the AKS managed default domain",
-      "link": "https://blog.aks.azure.com/2026/11/05/aks-managed-default-domain",
-      "published": "2026-11-05T00:00:00+00:00",
-      "summary": "Use the AKS managed default domain to expose workloads over HTTPS with managed DNS and an automatically renewed, publicly trusted TLS certificate on Azure.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "AKS"
-    },
-    {
-      "title": "Route summarization in Azure Route Server",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/route-summarization-in-azure-route-server/ba-p/4569901",
-      "published": "2026-11-04T22:57:47+00:00",
-      "summary": "Why hybrid networks need native routing policy Hybrid networks connect remote sites across multiple routing domains to an Azure Virtual Network (VNet). As these environments grow, you need a consistent way to control which routes Azure Route Server learns and advertises at the VNet boundary. That...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Fabrizio-Ferri",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Networking"
-    },
-    {
-      "title": "Intelligent Terminal 0.3: A new way to manage your tabs and agents",
-      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-a-new-way-to-see-and-manage-your-tabs-and-agents/",
-      "published": "2026-11-04T22:00:48+00:00",
-      "summary": "This is the biggest update to Intelligent Terminal since we launched. This release introduces the new sidebar for managing your tabs and agents, including recent agent sessions and agents running in other terminal windows. You also get rich tab information you can customize, global search, and a...",
-      "blog": "Windows Command Line",
-      "blogId": "commandline",
-      "author": "Hamza Usmani",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows Terminal"
-    },
-    {
-      "title": "Can Fabric Copilot Run on a Separate Capacity?",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/can-fabric-copilot-run-on-a-separate-capacity/ba-p/4570365",
-      "published": "2026-11-04T20:38:19+00:00",
-      "summary": "Microsoft Cloud Architects: Yassine El Ouardi and Rafia Aqil Customer question: Can we bill our team’s Fabric Copilot usage to a separate capacity while keeping data processing and reporting on our existing capacity? Answer: Yes. An organization can designate a Fabric capacity for Copilot usage and...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
     }
   ]
 }
