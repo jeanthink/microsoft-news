@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T19:45:04.682672+00:00",
-  "totalArticles": 444,
+  "lastUpdated": "2026-12-06T19:45:22.884954+00:00",
+  "totalArticles": 442,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -284,6 +284,30 @@
     ]
   },
   "articles": [
+    {
+      "title": "Azure Monitor Ingestion ID for OpenTelemetry is now generally available",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally/ba-p/4576683",
+      "published": "2026-12-06T10:47:13+00:00",
+      "summary": "Today we're announcing the general availability of the Azure Monitor Ingestion ID. You can now send OpenTelemetry Protocol (OTLP) data straight to Azure Monitor from browsers, mobile apps, IoT devices and AI coding agents, with no Microsoft Entra ID setup, tokens or forwarding service. Why it...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "kelvinamenya",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Monitor"
+    },
+    {
+      "title": "Infra Know-How in Natural Language: Building a Secure, Governed Agentic Smart Meter Platform with AI",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/infra-know-how-in-natural-language-building-a-secure-governed/ba-p/4579536",
+      "published": "2026-12-06T00:04:37+00:00",
+      "summary": "Introduction When people talk about AI-driven development (using generative AI to write code), the focus is usually on quickly building app screens or APIs. But running an enterprise system in a production-like way also requires a set of \"unglamorous but non-negotiable\" design decisions, such as:...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "akkoike",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Infrastructure"
+    },
     {
       "title": "Billing contact email verification is now available",
       "link": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
@@ -5563,54 +5587,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Confidential Computing"
-    },
-    {
-      "title": "Teams co-organizers can’t access meeting engagement data: a gap for centrally managed meetings",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/teams-co-organizers-can-t-access-meeting-engagement-data-a-gap/m-p/4571110#M145440",
-      "published": "2026-11-06T17:02:53+00:00",
-      "summary": "Hi everyone,We’ve run into what seems to be a gap in the Microsoft Teams co-organizer model while working on moving our enterprise virtual learning delivery from a dedicated virtual-classroom platform to Teams.Our requirement is fairly straightforward: we run a large number of centrally...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "petergodaddy",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
-      "title": "Enhancements to the Protection and Posture Insights report",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/enhancements-to-the-protection-and-posture-insights-report/ba-p/4568163",
-      "published": "2026-11-06T13:48:48+00:00",
-      "summary": "Earlier this year, we introduced the Protection & Posture Insights report: an on-demand, tenant-specific view of the email & collaboration threats targeting your organization, how well Microsoft Defender is stopping them, and where your configuration can be strengthened. Today, we're announcing the...",
-      "blog": "Microsoft Defender XDR",
-      "blogId": "MicrosoftThreatProtectionBlog",
-      "author": "Ben_Harris",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Defender XDR"
-    },
-    {
-      "title": "Enabling the Compliance Security Profile (CSP) for HIPAA on Azure Databricks",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/enabling-the-compliance-security-profile-csp-for-hipaa-on-azure/ba-p/4541578",
-      "published": "2026-11-06T02:39:06+00:00",
-      "summary": "Microsoft Architect's: Aladdin Alchalabi AladdinAlchalabi​, Kiran Raja KiranRaja​, Peter Lenges PeterLenges​, Jessica Reece jareece​, Benjamin Coughtry bcoughtry​, Anishek Kamal anishekkamal​, Tayo Akigbogun takigbogun​, Eric Kwashie ekwashie​, Peter Lo PeterLo​ and Rafia Aqil Rafia_Aqil​ Peer...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
-    },
-    {
-      "title": "Power BI reports support OAP exceptions for semantic models in separate workspaces (Preview)",
-      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-reports-support-OAP-exceptions-for-semantic-models-in/ba-p/5377907",
-      "published": "2026-11-05T22:00:00+00:00",
-      "summary": "Workspace outbound access protection (OAP) helps you control where data in a Microsoft Fabric workspace can flow. The initial preview for Power BI reports, launched in June, required a report in an OAP-protected workspace to use a semantic model in that same workspace. Customer feedback highlighted...",
-      "blog": "Power BI Blog",
-      "blogId": "powerbi",
-      "author": "kayu",
-      "solutionArea": "AIBS",
-      "billingType": "License",
-      "product": "Power BI"
     }
   ]
 }
