@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T19:45:22.884954+00:00",
-  "totalArticles": 442,
+  "lastUpdated": "2026-12-08T01:03:49.671999+00:00",
+  "totalArticles": 431,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,246 @@
   },
   "articles": [
     {
+      "title": "Update Azure Static Web Apps managed Functions v3 to Functions v4",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/update-azure-static-web-apps-managed-functions-v3-to-functions/ba-p/4580100",
+      "published": "2026-12-08T00:28:07+00:00",
+      "summary": "Azure Functions runtime v3 is a retired runtime. Azure Static Web Apps using Managed Functions APIs that still use Functions v3 should update to Functions v4. To avoid service disruption, migrate your app to the v4 runtime. Recommended action 1. Review the migration guidance to Migrate apps from...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "jeffmartinez",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
+      "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
+      "published": "2026-12-07T22:00:00+00:00",
+      "summary": "When a query in Fabric Data Warehouse runs slower than usual, the first question is usually simple: was the warehouse busy? Until now, Query Insights could tell you whether a SQL pool was under pressure, but not how much of its compute it was actually using. Today, we're adding vnode utilization to...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "Mariyaali",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+      "published": "2026-12-07T21:53:34+00:00",
+      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Yagneswari",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Architecture"
+    },
+    {
+      "title": "Hosted agents on your own AKS cluster, in public preview",
+      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+      "published": "2026-12-07T21:32:38+00:00",
+      "summary": "Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it works and how to get started. The post...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Muzz Imam",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure AI Foundry"
+    },
+    {
+      "title": "More precise scanning, simpler protection: What’s new in Microsoft Defender for Storage",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/more-precise-scanning-simpler-protection-what-s-new-in-microsoft/ba-p/4579978",
+      "published": "2026-12-07T20:26:19+00:00",
+      "summary": "Data in Azure Blob Storage and Azure Files is growing rapidly, fueled by AI workloads, analytics, file sharing, backups, and an increasing variety of data sources. With that growth comes an evolving threat landscape. As data grows, so does the need to stay vigilant against evolving threats. The AI...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "jeffpatt",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Storage"
+    },
+    {
+      "title": "Find your shared files faster: New libraries, shortcuts and mobile experiences in OneDrive",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/find-your-shared-files-faster-new-libraries-shortcuts-and-mobile/ba-p/4579479",
+      "published": "2026-12-07T19:06:00+00:00",
+      "summary": "Most of us don't work out of a single folder. On a typical day you might jump between your own files, a handful of team sites, a few project libraries, and the content your colleagues share with you. As organizations grow, so does the number of document libraries people depend on, and getting to...",
+      "blog": "OneDrive Blog",
+      "blogId": "onedriveblog",
+      "author": "Lisa_Miao",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "OneDrive"
+    },
+    {
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+      "published": "2026-12-07T18:05:00+00:00",
+      "summary": "Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog.",
+      "blog": ".NET Blog",
+      "blogId": "dotnetblog",
+      "author": "Luis Quintanilla",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": ".NET"
+    },
+    {
+      "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+      "link": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+      "published": "2026-12-07T18:02:11+00:00",
+      "summary": "Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition. The post Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Rena Liu",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure AI Foundry"
+    },
+    {
+      "title": "I am not getting any option to update in the windows update section",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/i-am-not-getting-any-option-to-update-in-the-windows-update/m-p/4580016#M45563",
+      "published": "2026-12-07T17:28:28+00:00",
+      "summary": "Today when I tried to install ChatGPT inside Microsoft Store it is showing in queued Any application is not being installed all of them are showing as being in queue Then I tried to check if windows update is working and to update the system and there also when I click on Windows update nothing is...",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "rkushwaha",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+      "published": "2026-12-07T17:00:00+00:00",
+      "summary": "We're retiring standalone Power BI Copilot on January 15, 2027, in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview). We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about...",
+      "blog": "Power BI Blog",
+      "blogId": "powerbi",
+      "author": "haileysteffens",
+      "solutionArea": "AIBS",
+      "billingType": "License",
+      "product": "Power BI"
+    },
+    {
+      "title": "Announcing the public preview of Operational Insights in the Unified Dashboard for Azure Logic Apps",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-operational-insights-in-the/ba-p/4577211",
+      "published": "2026-12-07T16:58:33+00:00",
+      "summary": "We are excited to announce the public preview of Operational Insights, the first set of capabilities in the new Unified Dashboard for Azure Logic Apps Standard. As organizations modernize their integration platforms and adopt Azure Logic Apps for business-critical processes, operations teams expect...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "Shree_Divya_M_V",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published": "2026-12-07T16:54:29+00:00",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The...",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "GitHub Staff",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Unity Catalog Meets OneLake:A Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/unity-catalog-meets-onelake-a-blueprint-for-zero-copy-data/ba-p/4579742",
+      "published": "2026-12-07T16:00:02+00:00",
+      "summary": "When organizations discuss enterprise AI, the conversation almost always begins with foundation models, prompts, and agents. Yet in practice, every production enterprise AI initiative succeeds or fails based on how well it answers three equally critical questions: Where does the trusted enterprise...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "VenkataKrishnaChaitanyaMasina",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "Logic Apps Aviators Newsletter - December 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-aviators-newsletter-december-2026/ba-p/4579703",
+      "published": "2026-12-07T16:00:00+00:00",
+      "summary": "In this issue: Ace Aviator of the Month News from our product group News from our community Ace Aviator of the Month December 2026's Ace Aviator: Francois Malgreve Azure Integration Technical Lead @ ORES What’s your role and title? What are your responsibilities? I am a Technical Lead for the...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "WSilveira",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
+      "title": "Your SRE Agent just joined Microsoft Teams",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
+      "published": "2026-12-07T14:38:40+00:00",
+      "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "puneetguptams",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
+      "title": "Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-virtual-desktop-in-the-real-world-design-decisions-that/ba-p/4579775",
+      "published": "2026-12-07T07:37:16+00:00",
+      "summary": "The Scenario Picture a typical enterprise request: \"We need to give 3,000 employees and contractors secure access to internal applications from any device, retire our ageing on-premises VDI platform, and keep costs under control.\" The requirements usually look something like this: Users work across...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "ranjan_ashish",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Infrastructure"
+    },
+    {
+      "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
+      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588",
+      "published": "2026-12-07T02:12:00+00:00",
+      "summary": "On December 6, 2026, Microsoft disclosed CVE-2026-145693, a reported vulnerability affecting Exchange Outlook Web Access (OWA). An attacker could exploit this issue by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access and certain interaction conditions...",
+      "blog": "Exchange Team Blog",
+      "blogId": "Exchange",
+      "author": "The_Exchange_Team",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Exchange"
+    },
+    {
+      "title": "Walkthrough: send and receive Service Bus messages with the Logic Apps Standard SDK",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/walkthrough-send-and-receive-service-bus-messages-with-the-logic/ba-p/4578869",
+      "published": "2026-12-06T23:31:06+00:00",
+      "summary": "Preview. The Logic Apps Standard SDK is in preview and subject to the Supplemental Terms of Use for Microsoft Azure Previews. The Logic Apps Standard SDK refresh gave codeful workflows four things they were missing: built-in connectors, managed identity, C# expressions over typed outputs, and typed...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "WSilveira",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
+      "title": "Logic Apps Standard SDK public preview refresh",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-standard-sdk-public-preview-refresh/ba-p/4578861",
+      "published": "2026-12-06T22:55:12+00:00",
+      "summary": "Preview. The Logic Apps Standard SDK is in preview and subject to the Supplemental Terms of Use for Microsoft Azure Previews. You tried the Logic Apps Standard SDK in June. You wrote your first workflow in C#, hit F5, and watched the run history light up. Then you reached for the Service Bus...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "WSilveira",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
+      "title": "Building Deterministic AI Agents for Azure Infrastructure Operations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-deterministic-ai-agents-for-azure-infrastructure/ba-p/4570621",
+      "published": "2026-12-06T18:27:29+00:00",
+      "summary": "AI agents are increasingly being introduced into cloud operations. They can interpret natural-language requests, analyze infrastructure state, correlate information, recommend remediation, and invoke operational tools. But infrastructure automation has a different risk profile from many...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "siddhigupta",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Infrastructure"
+    },
+    {
       "title": "Azure Monitor Ingestion ID for OpenTelemetry is now generally available",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally/ba-p/4576683",
       "published": "2026-12-06T10:47:13+00:00",
@@ -307,6 +547,18 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Infrastructure"
+    },
+    {
+      "title": "OneNote default fonts changed from Calibri to Aptos",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/onenote-default-fonts-changed-from-calibri-to-aptos/m-p/4579539#M60462",
+      "published": "2026-12-05T15:00:36+00:00",
+      "summary": "Hello,Since I created my OneNote account, the default fonts have been:Body text: CalibriPage titles: Calibri LightA couple of days ago, this suddenly changed to Aptos, even though I did not change any settings myself.Is there any way to get my old settings back? Can a Microsoft support engineer...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "Marre1",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
     },
     {
       "title": "Billing contact email verification is now available",
@@ -495,7 +747,7 @@
       "summary": "HTML widgets, now in public preview, let your Teams agent show live, interactive views like maps, charts, forms and tables right inside the conversation. Built on the open MCP Apps standard, they call your Teams agent's tools, update in place and run securely in a sandbox. The post HTML widgets in...",
       "blog": "Microsoft 365 Developer Blog",
       "blogId": "m365devblog",
-      "author": "Luyao Wang",
+      "author": "Luyao Wang, James Tyer",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
@@ -1425,18 +1677,6 @@
       "product": "Microsoft Security"
     },
     {
-      "title": "Sort teams into groups",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/sort-teams-into-groups/m-p/4577699#M145505",
-      "published": "2026-11-29T16:49:10+00:00",
-      "summary": "I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It's a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change, so getting used to a certain list of them, is...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "McGreed",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "issue with microsoft 365 outlook adding sweep rule to each email and moving to delete folder",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365/issue-with-microsoft-365-outlook-adding-sweep-rule-to-each-email/m-p/4577631#M60397",
       "published": "2026-11-29T00:02:15+00:00",
@@ -1495,18 +1735,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
-    },
-    {
-      "title": "Is there a good way to build an employee feedback system in Teams?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/is-there-a-good-way-to-build-an-employee-feedback-system-in/m-p/4577431#M145499",
-      "published": "2026-11-27T15:43:11+00:00",
-      "summary": "Is there a good way to build an employee feedback system in Teams without it just becoming another chat message? We’re trying to encourage more continuous feedback between managers and employees instead of only doing it during review cycles. The obvious option is just using Teams chat, but that...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "SophieVans",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
     },
     {
       "title": "Agentic disruption recovery for airlines on Azure",
@@ -1591,18 +1819,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Azure Analytics"
-    },
-    {
-      "title": "Microsoft 365 defaults to the wrong account even after updating the license",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/microsoft-365-defaults-to-the-wrong-account-even-after-updating/m-p/4577120#M60367",
-      "published": "2026-11-26T15:21:10+00:00",
-      "summary": "Microsoft 365 has worked fine for years. About 4 days ago, it started showing the \"Get Started with Microsoft 365\" screen and states that I am signed in with an Outlook email address. This was probably created by Microsoft when I set up my web based Outlook account a long time ago which I use...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Just_Me01",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
     },
     {
       "title": "Running green hydrogen export plants with AI agents on Azure",
@@ -1737,18 +1953,6 @@
       "product": "Microsoft Dev"
     },
     {
-      "title": "Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/microsoft-loop-automatically-carrying-over-meeting-notes-between/m-p/4576570#M145489",
-      "published": "2026-11-25T10:03:31+00:00",
-      "summary": "Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know whether there is a way to automatically carry over the Loop meeting notes from one occurrence to the next.Ideally,...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "OndřejHynek",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "Action required: Update app-only permissions for SharePoint tenant App Catalog writes",
       "link": "https://devblogs.microsoft.com/microsoft365dev/action-required-update-app-only-permissions-for-sharepoint-tenant-app-catalog-writes/",
       "published": "2026-11-25T09:01:55+00:00",
@@ -1771,18 +1975,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Community"
-    },
-    {
-      "title": "Sole Global Admin locked out by MFA, no backup method",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/sole-global-admin-locked-out-by-mfa-no-backup-method/m-p/4576477#M145488",
-      "published": "2026-11-25T04:37:31+00:00",
-      "summary": "I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "ZODA",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
     },
     {
       "title": "Upcoming DNS changes for Azure Event Hubs and Azure Service Bus",
@@ -1843,18 +2035,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Compute"
-    },
-    {
-      "title": "Approvals API only working in the default environment",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/approvals-api-only-working-in-the-default-environment/m-p/4576405#M145487",
-      "published": "2026-11-24T19:22:31+00:00",
-      "summary": "The approvals are created by a Power Automate flow with the Approvals connector (Create an approval).We want to complete or cancel the approval from outside Power Automate. For this we call the beta Graph approvals API from a custom connector, with the delegated permission...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "VagAll1",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
     },
     {
       "title": "Azure Governance & Management @ Microsoft Ignite 2026",
@@ -1953,18 +2133,6 @@
       "product": "Microsoft Dev"
     },
     {
-      "title": "Translate Captions in Teams Meetings",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/translate-captions-in-teams-meetings/m-p/4576365#M145486",
-      "published": "2026-11-24T15:07:31+00:00",
-      "summary": "Hello,I think I'm close to getting translated captions to work in Teams meetings but must be something.Meeting organizer has a Teams Premium license and enables Multilingual in the settings for the meetingParticipants turn on Captions and in caption settings chose \"Translate To\" for their...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "Mike_TZ",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "Choose the right document platform for your app: SharePoint Embedded",
       "link": "https://devblogs.microsoft.com/microsoft365dev/choose-the-right-document-platform-for-your-app-sharepoint-embedded/",
       "published": "2026-11-24T14:00:41+00:00",
@@ -1999,18 +2167,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Community"
-    },
-    {
-      "title": "Teams Phone + Voice AI: What should we discover before we activate?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/teams-phone-voice-ai-what-should-we-discover-before-we-activate/m-p/4576305#M145485",
-      "published": "2026-11-24T11:33:28+00:00",
-      "summary": "Voice AI is changing the Teams Phone conversation.If Voice AI increasingly becomes part of every Teams Phone opportunity, I believe we should start one step earlier than the technology:Which business processes still begin with a phone call, and what could Microsoft AI do with that interaction?Think...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "Jon_Sjolie",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
     },
     {
       "title": "Copilot UX components now available in Cowork with plugins – SPFx roadmap update for November 2026",
@@ -2337,18 +2493,6 @@
       "product": "Microsoft Dev"
     },
     {
-      "title": "How to disable / not show up Facilitator at Microsoft Teams room UI?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/how-to-disable-not-show-up-facilitator-at-microsoft-teams-room/m-p/4575779#M145482",
-      "published": "2026-11-23T08:52:30+00:00",
-      "summary": "Since latest updates, Facilitator icon show up at each Microsoft Teams rooms. we have disabled facilitator in teams admin and do not want end user to use it. Inmeetings as self facilitator does not show up, but we also do not want to show up at room screens. How to disable in teams Rooms App or via...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "BrunoK1874",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "Coding, Decisions, and Image Editing: Which AI Models Should Your Business Use?",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/coding-decisions-and-image-editing-which-ai-models-should-your/ba-p/4575684",
       "published": "2026-11-23T05:15:00+00:00",
@@ -2599,18 +2743,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
-    },
-    {
-      "title": "Has anyone found a good way to use Teams transcripts as a record of manager-employee commitments?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/has-anyone-found-a-good-way-to-use-teams-transcripts-as-a-record/m-p/4575096#M145475",
-      "published": "2026-11-20T09:56:04+00:00",
-      "summary": "Has anyone found a good way to use Teams transcripts as a record of manager-employee commitments? We’ve started using transcription more consistently in recurring 1:1s and manager check-ins, and Copilot is pretty good at pulling out action items from the conversation. What I’m struggling with is...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "MReed98",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
     },
     {
       "title": "Designing GitHub Actions Runners on Private AKS with a Secured Azure Virtual WAN Hub",
@@ -3081,18 +3213,6 @@
       "product": "Azure AI Foundry"
     },
     {
-      "title": "Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry",
-      "link": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/",
-      "published": "2026-11-18T17:00:18+00:00",
-      "summary": "Connecting one tool to one agent is not hard. The challenge is managing a useful set of tools and agentic capabilities across a fleet of production agents at scale. Every new agent shouldn’t require you to build the same integrations, copy the same instructions, and troubleshoot the same...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Linda Li, Nandini Muralidharan",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure AI Foundry"
-    },
-    {
       "title": "Shrinking the trusted computing base for sensitive cloud workloads",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/shrinking-the-trusted-computing-base-for-sensitive-cloud/ba-p/4573926",
       "published": "2026-11-18T17:00:03+00:00",
@@ -3283,18 +3403,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Integration"
-    },
-    {
-      "title": "Managed connectors in Azure Functions are now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/managed-connectors-in-azure-functions-are-now-generally/ba-p/4574143",
-      "published": "2026-11-18T03:33:40+00:00",
-      "summary": "Today, we're announcing the general availability of managed connectors in Azure Functions, bringing managed connectivity to business systems directly into Azure Function apps and hosted skills. Modern applications rarely operate within a single system. Whether you're processing documents from...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "lily-ma",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
     },
     {
       "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026",
@@ -4017,70 +4125,10 @@
       "product": "Azure Integration"
     },
     {
-      "title": "What's new in Azure Functions durable task scheduler: Durable agents, disaster recovery, and more",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-functions-durable-task-scheduler-durable/ba-p/4573351",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "There's been a lot happening with the Azure Functions durable task scheduler lately. Here's a quick look at what's new: Durable agents: The Durable Extension for Microsoft Agent Framework is generally available, durable execution with DTS for LangGraph is in preview, and Pydantic AI now includes...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "NickGreenfield",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
-    },
-    {
       "title": "Connector Namespace is generally available:",
       "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/connector-namespace-is-generally-available/ba-p/4573019",
       "published": "2026-11-17T19:00:00+00:00",
       "summary": "A connector namespace is one Azure resource that hosts connections, triggers, connector operations, and MCP server configurations. You create a connection once, then use it from Azure Functions, Foundry agents, Azure Container Apps sandboxes, or your own app. Same 1,400+ connectors you know from...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "WSilveira",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "Run MCP tools as the signed-in user: on-behalf-of authentication in Connector Namespace",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/run-mcp-tools-as-the-signed-in-user-on-behalf-of-authentication/ba-p/4573040",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "What is on-behalf-of authentication OBO is a standard Microsoft Entra ID OAuth 2.0 flow. A service receives a user's token, exchanges it for a new token for a downstream API, and that new token still represents the same user. In Connector Namespace, you turn it on per MCP connector (a set of...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "WSilveira",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "Azure API Management Premium v2 now available in 35 Azure regions",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-premium-v2-now-available-in-35-azure/ba-p/4573987",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "We are excited to announce that Azure API Management Premium v2 is now available in 35 Azure regions, expanding deployment options for organizations building and managing enterprise API workloads on Azure. This expansion marks another milestone in our continued investment in the Azure API...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "Polling triggers in Connector Namespace: let your code pull connector events",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/polling-triggers-in-connector-namespace-let-your-code-pull/ba-p/4573529",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "What is a polling trigger? A trigger configuration in Connector Namespace ties an event in an external service, such as a new row in a SQL table, a new email or a new file, to a destination. Each trigger configuration has a delivery mode that decides how events get from the namespace to your code....",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "WSilveira",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "Bring your own APIs and MCP servers: custom connectors in Connector Namespace",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/bring-your-own-apis-and-mcp-servers-custom-connectors-in/ba-p/4573021",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "What is a custom connector A custom connector describes an API or MCP server that isn't in the managed catalog, so your namespace can call it like any other connector. You register it once in the namespace, next to the 1,400+ managed connectors, then build connections and MCP connectors from it....",
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "WSilveira",
@@ -4893,18 +4941,6 @@
       "product": "Windows"
     },
     {
-      "title": "Microsoft Teams Calendar - maximum number of events for meetings",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/microsoft-teams-calendar-maximum-number-of-events-for-meetings/m-p/4573352#M145462",
-      "published": "2026-11-13T22:08:02+00:00",
-      "summary": "Effective today, 11/13/2026, my Microsoft Teams is limiting the number of meetings I can put on my calendar. Does any one know why this is happening and how to fix it? This is the error that I get when I hit \"Save\" after creating a meeting.",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "HanSolo1972",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "Microsoft Purview Referential Architecture Diagrams",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-purview-blog/microsoft-purview-referential-architecture-diagrams/ba-p/4510925",
       "published": "2026-11-13T21:36:31+00:00",
@@ -4975,18 +5011,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure HPC"
-    },
-    {
-      "title": "GitHub availability report: October 2026",
-      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
-      "published": "2026-11-13T00:20:16+00:00",
-      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Jakub Oleksy",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Join NVIDIA and Microsoft at Ignite 2026",
@@ -5085,18 +5109,6 @@
       "product": "Windows"
     },
     {
-      "title": "Has Microsoft released Windows 11 26H2 for MTR devices yet?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/has-microsoft-released-windows-11-26h2-for-mtr-devices-yet/m-p/4572822#M145458",
-      "published": "2026-11-12T09:10:34+00:00",
-      "summary": "Hi Experts,Hopefully, some Microsoft experts will see this post and release Windows 11 26H2 for MTR soon.Thank you!ROSE",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "BLACKROSE",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "What's new in FinOps toolkit 15 – October 2026",
       "link": "https://techcommunity.microsoft.com/t5/finops-blog/what-s-new-in-finops-toolkit-15-october-2026/ba-p/4571153",
       "published": "2026-11-12T05:28:48+00:00",
@@ -5155,30 +5167,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Defender XDR"
-    },
-    {
-      "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
-      "link": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
-      "published": "2026-11-11T18:24:28+00:00",
-      "summary": "Azure Content Understanding now supports the GPT-5.6, GPT-6, and GPT-6.1 model families, giving you more choices for document, text, speech, and video workflows. This adds to the existing set of supported models like the GPT-5 series. To help customers understand how to use this expanded set of...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Joe Filcik",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure AI Foundry"
-    },
-    {
-      "title": "The next chapter for CI/CD in Fabric Warehouse (Preview)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/The-next-chapter-for-CI-CD-in-Fabric-Warehouse-Preview/ba-p/5401222",
-      "published": "2026-11-11T18:00:00+00:00",
-      "summary": "Building and operating a data warehouse is increasingly a software engineering discipline. Teams want to develop warehouse changes in isolation, version them in Git, review them through pull requests, promote them safely across environments, and automate the entire process using their existing...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "pradeepsvs",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
     },
     {
       "title": "Bring Your Own Model is now generally available in Visual Studio",
@@ -5325,18 +5313,6 @@
       "product": ".NET"
     },
     {
-      "title": "Meeting chats visible for only one month in Microsoft Teams",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/meeting-chats-visible-for-only-one-month-in-microsoft-teams/m-p/4572073#M145453",
-      "published": "2026-11-10T15:34:03+00:00",
-      "summary": "Hi Community,In Microsoft Teams, under Chat > Meeting chats, I am currently able to see meeting chats from only the last one month.Is there any way or setting to extend this so that I can see meeting chats from the last two months (60 days) in the Meeting chats section?Please let me know if this...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "Gagandeepkaur370",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "Azure Container Linux (ACL): making immutable infrastructure practical at scale",
       "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/azure-container-linux-acl-making-immutable-infrastructure/ba-p/4571187",
       "published": "2026-11-10T15:13:02+00:00",
@@ -5347,30 +5323,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Linux on Azure"
-    },
-    {
-      "title": "Has anyone noticed a recent change in outbound PSTN ringing behavior in Microsoft Teams?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/has-anyone-noticed-a-recent-change-in-outbound-pstn-ringing/m-p/4572051#M145452",
-      "published": "2026-11-10T13:55:40+00:00",
-      "summary": "Previously, when dialing an E.164 number, Teams would play its internal ringing tone and then switch to the PSTN ringback tone once the call reached the carrier. Recently, the internal Teams ringing tone continues all the way until the far end answers. I haven't seen any Microsoft notices about...",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "bciamarra",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
-      "title": "Azure Local: 10 mistakes that can derail your deployment before it starts",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-local-10-mistakes-that-can-derail-your-deployment-before/ba-p/4569922",
-      "published": "2026-11-10T11:20:16+00:00",
-      "summary": "Over the past few years, starting back when it was still called Azure Stack HCI, I've spent most of my time on Azure Local: scoping calls, design reviews, workshops, assessments and more escalations than I'd like to count. When I look back at the projects that went sideways, very few started with a...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Azure-Hacker",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
     },
     {
       "title": "Copilot in Visual Studio Just Got a Major Upgrade",
@@ -5457,18 +5409,6 @@
       "product": "Microsoft Intune"
     },
     {
-      "title": "How do you track file approvals in Teams chats?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/how-do-you-track-file-approvals-in-teams-chats/m-p/4571620#M145447",
-      "published": "2026-11-09T09:07:22+00:00",
-      "summary": "When someone shares a document in a Teams group chat, feedback like “looks good” can get buried under later messages. If a revised version is shared, it also becomes unclear which version was approved.How does your team record the final approval and make the approved file easy to find?",
-      "blog": "Microsoft Teams",
-      "blogId": "microsoftteams",
-      "author": "LiaBrown",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft Teams"
-    },
-    {
       "title": "i want to end this madness and leavel pre-release insider program",
       "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/i-want-to-end-this-madness-and-leavel-pre-release-insider/m-p/4571531#M45413",
       "published": "2026-11-09T05:03:14+00:00",
@@ -5515,78 +5455,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "AKS"
-    },
-    {
-      "title": "Windows Compliance",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/windows-compliance/m-p/4571325#M23820",
-      "published": "2026-11-07T18:43:43+00:00",
-      "summary": "Hi AllI hope you are well.Anyway, I'm having a nightmare with Device Compliance on Windows devices.Recent research of Microsoft and other guides and documents reveals seriously conflicting information.To sum up, we have a mixture E3 and F3 users logging onto Windows devices. These Windows devices...",
-      "blog": "Microsoft Intune",
-      "blogId": "microsoft-intune",
-      "author": "StuartK73",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Intune"
-    },
-    {
-      "title": "Repairs and Renovation Should Not Compete Blindly for the Same Capacity",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/repairs-and-renovation-should-not-compete-blindly-for-the-same/ba-p/4571312",
-      "published": "2026-11-07T16:06:48+00:00",
-      "summary": "Consider an illustrative ground-floor apartment in a 1960s portiekflat, a Dutch walk-up apartment building. In February, the tenant reports a back door that sticks and lets in drafts. A repair contractor adjusts the frame and orders a part; a second visit in March installs it. In April, another...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Dutch Social Housing Transformation: Smarter Repairs, Faster Renovations, Accountable Tech",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/dutch-social-housing-transformation-smarter-repairs-faster/ba-p/4571311",
-      "published": "2026-11-07T15:38:21+00:00",
-      "summary": "Picture an ordinary week at a Dutch housing association. A tenant reports bedroom mold for the third time, and the repair desk books a contractor to treat it. Across the office, the asset team is finalizing next year’s insulation and ventilation program for the same building. Each team acts...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Java OpenJDK October 2026 Patch & Security Update",
-      "link": "https://devblogs.microsoft.com/java/java-openjdk-october-2026-patch-security-update/",
-      "published": "2026-11-06T23:56:56+00:00",
-      "summary": "Hello Java customers! We are happy to announce the latest October 2026 patch set update release for the Microsoft Build of OpenJDK. Check our release notes page for details on fixes and enhancements or download and install the binaries today. The source code of our builds are now available on...",
-      "blog": "Java on Azure",
-      "blogId": "javablog",
-      "author": "Josh Martin-Jaffe",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Java on Azure"
-    },
-    {
-      "title": "What’s new in Microsoft Entra: November 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-november-2026/ba-p/4556457",
-      "published": "2026-11-06T21:04:04+00:00",
-      "summary": "Don't miss our Microsoft Ignite announcements. Tune in or join us in person for AI is changing access: See how Microsoft Entra helps you stay ahead on November 18, 2026, at 10:15 AM Pacific for secure access news and demos from our latest product roadmap. Access is never a one-time decision....",
-      "blog": "Microsoft Entra",
-      "blogId": "microsoft-entra-blog",
-      "author": "Yina Arenas",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Entra"
-    },
-    {
-      "title": "Announcing Live Migration for Confidential Computing",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/announcing-live-migration-for-confidential-computing/ba-p/4524558",
-      "published": "2026-11-06T20:40:50+00:00",
-      "summary": "Authored by Caroline Perez-Vargas, Michael McReynolds Introduction Today at Build, Microsoft showcased Live Migration for Azure confidential computing, a new capability that helps move Intel® TDX Confidential VMs to updated infrastructure with limited interruption while helping protect VM memory...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "michamcr",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Confidential Computing"
     }
   ]
 }
