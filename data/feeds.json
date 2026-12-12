@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T05:05:19.817902+00:00",
-  "totalArticles": 437,
+  "lastUpdated": "2026-12-12T04:55:44.990945+00:00",
+  "totalArticles": 441,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,246 @@
   },
   "articles": [
     {
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "published": "2026-12-12T03:20:24+00:00",
+      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan,...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Ron Pessner",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "published": "2026-12-12T00:36:06+00:00",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "published": "2026-12-12T00:11:13+00:00",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Announcing Public Preview of VM adaptive placement",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
+      "published": "2026-12-11T22:17:04+00:00",
+      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "LavanyaK",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Compute"
+    },
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "published": "2026-12-11T21:40:18+00:00",
+      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Microsoft Security Research",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "2026-12-11T18:45:25+00:00",
+      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "chenjame",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Sentinel"
+    },
+    {
+      "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
+      "link": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+      "published": "2026-12-11T17:05:24+00:00",
+      "summary": "Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system that reads every page reliably at scale, follows your schema, traces every value to its source and scores its own confidence. At Microsoft Ignite 2026,...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Joshua",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure AI Foundry"
+    },
+    {
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "published": "2026-12-11T17:00:00+00:00",
+      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Microsoft Threat Intelligence",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+      "published": "2026-12-11T16:56:01+00:00",
+      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial case for adoption. As...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Yagneswari",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Architecture"
+    },
+    {
+      "title": "Design an Adaptable Multi-Region Azure Platform",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372",
+      "published": "2026-12-11T16:55:00+00:00",
+      "summary": "Many organizations build their Azure landing zones around a small, fixed set of regions: typically a primary region and a disaster recovery (DR) region, mirroring traditional datacenter and colocation design. That works while demand and placement requirements stay predictable. It becomes less...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Shweta_Rohilla",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Architecture"
+    },
+    {
+      "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+      "link": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+      "published": "2026-12-11T15:19:49+00:00",
+      "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone outside an allowlist. Global PATs are also being...",
+      "blog": "Azure DevOps Blog",
+      "blogId": "azuredevops",
+      "author": "Josef Sin",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Azure DevOps"
+    },
+    {
+      "title": "Converting a Microsoft Project file to Microsoft Planner",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/converting-a-microsoft-project-file-to-microsoft-planner/m-p/4581387#M60491",
+      "published": "2026-12-11T12:07:43+00:00",
+      "summary": "I'm looking to convert an old Microsoft Project file over to Microsoft Planner. I was instructed by AI to use the Planner Power App which seems like the perfect tool. I downloaded the file but nothing happens when I select \"Import\". The following error is being thrown:I appreciate any help you can...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "markm4",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Bot for receiving notifications in 1:1 chats",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/bot-for-receiving-notifications-in-1-1-chats/m-p/4581383#M145585",
+      "published": "2026-12-11T12:02:55+00:00",
+      "summary": "Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that didn't seem to work unfortunately. Is any backend needed for the bot and...",
+      "blog": "Microsoft Teams",
+      "blogId": "microsoftteams",
+      "author": "ve_popov",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft Teams"
+    },
+    {
+      "title": "Creating a Microsoft 365 Companion App with PowerShell",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/creating-a-microsoft-365-companion-app-with-powershell/m-p/4581328#M60490",
+      "published": "2026-12-11T09:46:04+00:00",
+      "summary": "After complaining about the Microsoft 365 companion apps, I experimented to see if I could recreate the calendar companion app with PowerShell. Writing the Graph code to authenticate and fetch calendar events for a day is straightforward, but presenting the data in a Windows app is not, at least,...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "TonyRedmond",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Why does DISM fail with error 0x800f081f?",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/why-does-dism-fail-with-error-0x800f081f/m-p/4581213#M45577",
+      "published": "2026-12-11T06:05:48+00:00",
+      "summary": "I'm trying to repair my Windows system using the DISM command, but the process keeps failing with error 0x800f081f. It says the source files could not be found, even though my internet connection seems fine and Windows Update is working normally. I've tried running the command again with...",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "Muray",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "What causes chkdsk to find errors on a relatively new drive?",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/what-causes-chkdsk-to-find-errors-on-a-relatively-new-drive/m-p/4581212#M45576",
+      "published": "2026-12-11T06:03:34+00:00",
+      "summary": "Chkdsk finding errors on a new drive can happen for several reasons. It might be logical file system corruption caused by sudden power loss or improper shutdown, not actual physical damage . Sometimes, a faulty SATA cable or a loose connection can cause communication errors that chkdsk...",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "Pinto",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "What causes a Windows system image backup to fail?",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/what-causes-a-windows-system-image-backup-to-fail/m-p/4581211#M45575",
+      "published": "2026-12-11T06:02:01+00:00",
+      "summary": "Windows system image backup failures are commonly caused by insufficient free space on critical hidden partitions, not just the C drive. Volume Shadow Copy Service (VSS) errors, corrupted system files, or a damaged WindowsImageBackup folder can also trigger failures. Additionally, this built-in...",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "Clevenger",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "What is the best pdf editor for Windows 11/10 offline?",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/what-is-the-best-pdf-editor-for-windows-11-10-offline/m-p/4581210#M45574",
+      "published": "2026-12-11T05:57:30+00:00",
+      "summary": "Hi,I'm searching for a reliable and user-friendly PDF editor for my Windows machine. I regularly work with PDFs for annotating documents, filling forms, and occasionally editing text or images. I would appreciate recommendations for software that handles these tasks smoothly, with special attention...",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "Mayaui",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "Beyond RAG: Building a Governed Multi-Agent Support Assistant on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/beyond-rag-building-a-governed-multi-agent-support-assistant-on/ba-p/4575898",
+      "published": "2026-12-11T05:30:00+00:00",
+      "summary": "Support engineers rarely lack information. More often, the information is scattered across wiki pages, runbooks, configuration tables, and live telemetry. Finding the right page is only the beginning: the engineer still needs to interpret it, identify missing context, and distinguish a documented...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "risthakur1213",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Community"
+    },
+    {
+      "title": "Your SRE Agent just joined Microsoft Teams",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
+      "published": "2026-12-11T03:02:49+00:00",
+      "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "puneetguptams",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
       "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
       "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
       "published": "2026-12-11T00:24:48+00:00",
@@ -295,6 +535,18 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Azure Network Security"
+    },
+    {
+      "title": "Released: December 2026 Exchange Server Security Updates",
+      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442",
+      "published": "2026-12-10T22:11:45+00:00",
+      "summary": "Microsoft has released Security Updates (SUs) for vulnerabilities found in: Exchange Server Subscription Edition (SE) SUs are available for the following specific versions of Exchange Server: Exchange SE RTM Exchange SE CU1 The December 2026 SUs address vulnerabilities responsibly reported to...",
+      "blog": "Exchange Team Blog",
+      "blogId": "Exchange",
+      "author": "The_Exchange_Team",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Exchange"
     },
     {
       "title": "Update on the May 2026 GitHub security incident",
@@ -321,6 +573,30 @@
       "product": "Power BI"
     },
     {
+      "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
+      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588",
+      "published": "2026-12-10T21:37:56+00:00",
+      "summary": "Update December 7:1. The updated EEMS XML definition file to apply the mitigation automatically is propagated through the WW service. If your server uses EEMS, it will apply the mitigation automatically.2. EOMT script has been now fully updated (and instructions below are updated also). On December...",
+      "blog": "Exchange Team Blog",
+      "blogId": "Exchange",
+      "author": "The_Exchange_Team",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Exchange"
+    },
+    {
+      "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076",
+      "published": "2026-12-10T21:34:30+00:00",
+      "summary": "Today, we are announcing the availability of the Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE). Exchange SE CU1 includes new features, fixes for customer reported issues, and incorporates previously released Security Updates (SUs). CU1 contains Exchange SE security changes...",
+      "blog": "Exchange Team Blog",
+      "blogId": "Exchange",
+      "author": "The_Exchange_Team",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Exchange"
+    },
+    {
       "title": "Share ontologies across organizations with IQ Sharing (Preview)",
       "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304",
       "published": "2026-12-10T21:04:47+00:00",
@@ -343,6 +619,18 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Security"
+    },
+    {
+      "title": "Dynamic scale-out for massive object stores and growing workloads",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028",
+      "published": "2026-12-10T20:29:22+00:00",
+      "summary": "Cloud workloads rarely grow predictably. Data platforms expand, traffic shifts, and AI pipelines can move rapidly from experimentation to production. Azure Blob Storage has long scaled to support that growth, and today we are updating the published scalability targets to reflect how the service...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "alijamil",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Storage"
     },
     {
       "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
@@ -573,6 +861,18 @@
       "product": "Microsoft Teams"
     },
     {
+      "title": "Help prevent risky changes before they happen with Microsoft Entra resource policy",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046",
+      "published": "2026-12-09T21:27:12+00:00",
+      "summary": "Managing identity securely means more than just detecting changes after they’ve occurred. In dynamic environments, administrators, automation systems, or AI agents can inadvertently make modifications that conflict with organizational standards. Microsoft Entra resource policy transforms those...",
+      "blog": "Microsoft Entra",
+      "blogId": "microsoft-entra-blog",
+      "author": "Dan_Kershaw",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Entra"
+    },
+    {
       "title": "Aspire skills are now an agent plugin",
       "link": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/",
       "published": "2026-12-09T20:22:26+00:00",
@@ -765,54 +1065,6 @@
       "product": ".NET"
     },
     {
-      "title": "Dependabot self-hosted runners will require Docker 23+",
-      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
-      "published": "2026-12-08T22:21:55+00:00",
-      "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-      "published": "2026-12-08T21:56:45+00:00",
-      "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
-      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588",
-      "published": "2026-12-08T21:25:40+00:00",
-      "summary": "Update December 7:1. The updated EEMS XML definition file to apply the mitigation automatically is propagated through the WW service. If your server uses EEMS, it will apply the mitigation automatically.2. EOMT script has been now fully updated (and instructions below are updated also). On December...",
-      "blog": "Exchange Team Blog",
-      "blogId": "Exchange",
-      "author": "The_Exchange_Team",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Exchange"
-    },
-    {
-      "title": "Released: December 2026 Exchange Server Security Updates",
-      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442",
-      "published": "2026-12-08T20:57:59+00:00",
-      "summary": "Microsoft has released Security Updates (SUs) for vulnerabilities found in: Exchange Server Subscription Edition (SE) SUs are available for the following specific versions of Exchange Server: Exchange SE RTM The December 2026 SUs address vulnerabilities responsibly reported to Microsoft by security...",
-      "blog": "Exchange Team Blog",
-      "blogId": "Exchange",
-      "author": "The_Exchange_Team",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Exchange"
-    },
-    {
       "title": "Secure your repository in two minutes with gh secure",
       "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
       "published": "2026-12-08T20:06:26+00:00",
@@ -856,18 +1108,6 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "adbalasa",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
-      "published": "2026-12-08T17:08:14+00:00",
-      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Yagneswari",
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Architecture"
@@ -1219,18 +1459,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Integration"
-    },
-    {
-      "title": "Your SRE Agent just joined Microsoft Teams",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
-      "published": "2026-12-07T14:38:40+00:00",
-      "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "puneetguptams",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
     },
     {
       "title": "Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment",
@@ -2265,18 +2493,6 @@
       "product": "Microsoft 365"
     },
     {
-      "title": "Calculating the cost of Entra ID Premium Backup",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/calculating-the-cost-of-entra-id-premium-backup/m-p/4577811#M60407",
-      "published": "2026-11-30T08:29:24+00:00",
-      "summary": "Microsoft 365 Backup for Entra Premium charges on a per-protected object basis. But how much does the $0.025 rate amount to over a month? In this article, we use PowerShell and the Microsoft Graph to calculate an estimate based on the actual numbers of each protected object type within a tenant....",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "TonyRedmond",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/no-public-doors-shipping-containerized-azure-functions-through-a/ba-p/4577800",
       "published": "2026-11-30T08:02:55+00:00",
@@ -2299,18 +2515,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Windows"
-    },
-    {
-      "title": "help to resolve outlook sweep issue moving emails",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/help-to-resolve-outlook-sweep-issue-moving-emails/m-p/4577713#M60404",
-      "published": "2026-11-29T18:54:00+00:00",
-      "summary": "help to resolve outlook sweep issue moving emails My Outlook.com mailbox contains a custom folder called MYINBOX. Messages are being automatically moved from MYINBOX to Deleted Items. I have verified there are no Inbox Rules causing this except a rule moving Inbox mail to MYINBOX. No Sweep rules...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "deedee28",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
     },
     {
       "title": "Defending against ARTEX with Microsoft Perception",
@@ -2347,18 +2551,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Windows"
-    },
-    {
-      "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
-      "published": "2026-11-28T11:09:22+00:00",
-      "summary": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo. Asset history, approved repair guidance, contractor availability and...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
     },
     {
       "title": "Agentic disruption recovery for airlines on Azure",
@@ -2503,30 +2695,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure App Service"
-    },
-    {
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "published": "2026-11-25T18:09:06+00:00",
-      "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation....",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Microsoft Threat Intelligence",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
-    },
-    {
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-      "published": "2026-11-25T17:15:00+00:00",
-      "summary": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security appeared first on Microsoft Security Blog.",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Rob Lefferts",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
     },
     {
       "title": "Art of play in the age of AI",
@@ -3201,18 +3369,6 @@
       "product": "Windows"
     },
     {
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-      "published": "2026-11-20T17:00:00+00:00",
-      "summary": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeared first on Microsoft Security Blog.",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Rob Lefferts",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
-    },
-    {
       "title": "Introducing Azure SRE Agent in Azure Managed Grafana: The Dashboard as Command Center",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-sre-agent-in-azure-managed-grafana-the/ba-p/4575039",
       "published": "2026-11-20T16:27:25+00:00",
@@ -3700,18 +3856,6 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Nandini Muralidharan, Abhinav Premsekhar",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure AI Foundry"
-    },
-    {
-      "title": "The Foundry Dev Pack is here: build Foundry agents your way",
-      "link": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/",
-      "published": "2026-11-18T17:00:39+00:00",
-      "summary": "Your next agent can start wherever you like to build: in your editor, at the terminal, or with your favorite coding agent. At Microsoft Ignite, we’re making that first step easier: the Foundry Dev Pack (aka.ms/foundrydevpack) is now generally available, bringing the Microsoft Foundry developer...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Rong Lu",
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Azure AI Foundry"
@@ -4420,18 +4564,6 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "Kazasriram",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Compute"
-    },
-    {
-      "title": "Announcing Public Preview of VM adaptive placement",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "LavanyaK",
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Compute"
@@ -5443,90 +5575,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "FinOps"
-    },
-    {
-      "title": "Extending confidential computing protection to your data disks",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/extending-confidential-computing-protection-to-your-data-disks/ba-p/4572620",
-      "published": "2026-11-12T00:02:37+00:00",
-      "summary": "Confidential Data Disk Encryption brings guest-side encryption and attestation-based key release to attached data disks on Azure confidential VMs. Sensitive workloads need protection beyond the operating system. Azure confidential VM workloads rely on OS, temporary, and attached data disks, and...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "EllaHassan_MSFT",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Confidential Computing"
-    },
-    {
-      "title": "Resources for the SQL AI Developer",
-      "link": "https://devblogs.microsoft.com/azure-sql/dp-800-sql-ai-certification/",
-      "published": "2026-11-11T22:48:44+00:00",
-      "summary": "I see three agentic stories shaping SQL’s future. Here’s how DP-800 connects the pieces and helps you build the skills to put SQL’s AI capabilities to work. The post Resources for the SQL AI Developer appeared first on Azure SQL Dev Corner.",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Jerry Nixon",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure SQL"
-    },
-    {
-      "title": "Microsoft Sentinel at Ignite 2026: what to see and where to start",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/microsoft-sentinel-at-ignite-2026-what-to-see-and-where-to-start/ba-p/4572656",
-      "published": "2026-11-11T22:24:39+00:00",
-      "summary": "Agentic security is only as effective as the security data it can access. That is why Microsoft Sentinel is a core part of the integrated SOC (ISOC), where SIEM and XDR work together with Microsoft Defender. At Ignite 2026, November 17 to 20 in San Francisco and online, see how the pieces come...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "jevontan",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Sentinel"
-    },
-    {
-      "title": "Catch Microsoft Defender and Sentinel at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/catch-microsoft-defender-and-sentinel-at-ignite-2026/ba-p/4572639",
-      "published": "2026-11-11T22:22:31+00:00",
-      "summary": "Join us at Microsoft Ignite 2026, November 17 to 20, in San Francisco and online. Find the Defender and Sentinel sessions that fit your role, and what you will take away from each. Times are Pacific (PT). 1. Start here If you only catch one session, make it this one. BRK324: The Alert Is Dead. The...",
-      "blog": "Microsoft Defender XDR",
-      "blogId": "MicrosoftThreatProtectionBlog",
-      "author": "jevontan",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Defender XDR"
-    },
-    {
-      "title": "Bring Your Own Model is now generally available in Visual Studio",
-      "link": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
-      "published": "2026-11-11T17:00:48+00:00",
-      "summary": "Whether your team hosts its own AI models, you have an API key from a model provider, or you want to experiment with a model running on your machine, Bring Your Own Model (BYOM) lets you use those models without leaving Visual Studio. BYOM is now generally available in Visual Studio 18.12. Since...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Praveen Sethuraman",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Visual Studio"
-    },
-    {
-      "title": "Public preview: Auto scaling of ingestion limits in Azure Monitor workspace",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/public-preview-auto-scaling-of-ingestion-limits-in-azure-monitor/ba-p/4570377",
-      "published": "2026-11-11T16:00:00+00:00",
-      "summary": "If you run Azure Monitor Workspace at scale, you've probably had to request a higher ingestion limit at some point. A new service rolls out, a cluster scales out, or cardinality creeps up, and suddenly usage is close to your limit. Until now, the fix was a manual request, and you were at risk of...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "sunayanasingh",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Monitor"
-    },
-    {
-      "title": "Azure NetApp Files: The Data Backbone for NVIDIA AI Model Training, Inference, and Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-netapp-files-the-data-backbone-for-nvidia-ai-model/ba-p/4571839",
-      "published": "2026-11-11T11:12:28+00:00",
-      "summary": "Table of Contents Introduction Data Mobility Before Compute and AI Azure NetApp Files: Your Data Gateway to Advanced AI Services in Azure Where Azure NetApp Files meets the stack AI Domain-Specific Model Training with HPC Infrastructure Built to keep NVIDIA GPUs fed Short-Term Clones for Rapid...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "GeertVanTeylingen",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
     }
   ]
 }
