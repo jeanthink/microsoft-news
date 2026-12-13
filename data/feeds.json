@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T04:55:44.990945+00:00",
-  "totalArticles": 441,
+  "lastUpdated": "2026-12-13T03:40:42.684343+00:00",
+  "totalArticles": 433,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -284,6 +284,30 @@
     ]
   },
   "articles": [
+    {
+      "title": "Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/common-semantic-model-challenges-path-to-ai-ready-data-in/ba-p/4581635",
+      "published": "2026-12-13T00:10:07+00:00",
+      "summary": "The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fabric lakehouse, points Direct Lake semantic models at them, and promises the business two things: consistent numbers across every report, and fewer...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "Decision models in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "published": "2026-12-12T20:14:56+00:00",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
     {
       "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -832,18 +856,6 @@
       "blog": "GitHub Blog",
       "blogId": "githubblog",
       "author": "Jakub Oleksy",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Severity filters for GitHub Copilot code review",
-      "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "published": "2026-12-09T22:36:10+00:00",
-      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
@@ -5467,114 +5479,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure HPC"
-    },
-    {
-      "title": "Join NVIDIA and Microsoft at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/join-nvidia-and-microsoft-at-ignite-2026/ba-p/4573012",
-      "published": "2026-11-12T21:54:04+00:00",
-      "summary": "Microsoft Ignite will run November 17 to 20 at Moscone Center in San Francisco and online (register for in-person or online attendance access here). Microsoft will open with the keynote on Tuesday, November 17, at 10:00 AM PT, and after Microsoft and NVIDIA will be there together in breakout...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Ben_Sickle",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Bring Your Expertise to Git-Ape",
-      "link": "https://devblogs.microsoft.com/all-things-azure/bring-your-expertise-to-git-ape-the-platform-engineering-framework/",
-      "published": "2026-11-12T21:02:31+00:00",
-      "summary": "The new Community Skills Feature. Bring Your Expertise to Git-Ape Git-Ape’s community skills open the framework to the people who know the work best. Platform teams, partners, and specialists can turn their expertise into repeatable procedures that Git-Ape can discover and use—extending its...",
-      "blog": "All Things Azure",
-      "blogId": "allthingsazure",
-      "author": "davidwright, Arnaud Lheureux",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure General"
-    },
-    {
-      "title": "What’s new in AKS networking: Connectivity, performance, and observability",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/what-s-new-in-aks-networking-connectivity-performance-and/ba-p/4571806",
-      "published": "2026-11-12T19:14:38+00:00",
-      "summary": "As organizations scale their cloud-native applications, networking requirements continue to evolve. AI and high-performance computing workloads demand high-throughput, low-latency connectivity, applications increasingly span multiple Kubernetes clusters and enterprises need greater control over how...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "SandhyaCastelino",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Networking"
-    },
-    {
-      "title": "Azure Arc at Microsoft Ignite 2026: Sessions, hands-on labs, and ways to connect",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/azure-arc-at-microsoft-ignite-2026-sessions-hands-on-labs-and/ba-p/4571203",
-      "published": "2026-11-12T17:49:38+00:00",
-      "summary": "Microsoft Ignite 2026 is almost here! Join us November 17–20 in San Francisco or online to explore the latest innovations across Microsoft. As organizations operate across increasingly distributed environments, consistent visibility, governance, and management are more important than ever. Azure...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Mason_Torres",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Arc"
-    },
-    {
-      "title": "Azure Local security: closing the industry standards gap and improving enterprise adoption",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/azure-local-security-closing-the-industry-standards-gap-and/ba-p/4572215",
-      "published": "2026-11-12T17:15:00+00:00",
-      "summary": "Starting with Azure Local, version 2610, you can change a single security setting, keep drift control switched on, and keep your value through solution updates. It’s one of the most common requests we’ve heard from customers since we made Azure Local secure by default, and it ships alongside a...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Carlos_Mayol",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Arc"
-    },
-    {
-      "title": "Join Intel and Microsoft at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/join-intel-and-microsoft-at-ignite-2026/ba-p/4571739",
-      "published": "2026-11-12T17:12:16+00:00",
-      "summary": "At Microsoft Ignite 2026, Intel and Microsoft are coming together to showcase ideas, experts, and real-world impact. Join us to connect with industry leaders and step inside Intel Foundry, explore sovereign cloud and confidential computing, discover security ecosystem innovations, and see how edge...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Thomas Wicker",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Build better applications with Bold BI, a Visual Studio subscriber benefit from Syncfusion",
-      "link": "https://devblogs.microsoft.com/visualstudio/build-better-applications-with-bold-bi-a-visual-studio-subscriber-benefit-from-syncfusion/",
-      "published": "2026-11-12T15:00:31+00:00",
-      "summary": "I was talking with a developer recently about a project his team was working on. They’d built an application, connected their data sources, and had everything in working order. Then came another request from management: Could they add a dashboard within the app so users could actually see what was...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "James Rempt",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Visual Studio"
-    },
-    {
-      "title": "Question",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/question/m-p/4572901#M45422",
-      "published": "2026-11-12T11:15:42+00:00",
-      "summary": "I was waiting for having the windows 11 26H2 on 11 / 8 / 2026 but that didn't happen on my computer . How can I get this versin, 26H2 please ?",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "saad21557",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
-    },
-    {
-      "title": "What's new in FinOps toolkit 15 – October 2026",
-      "link": "https://techcommunity.microsoft.com/t5/finops-blog/what-s-new-in-finops-toolkit-15-october-2026/ba-p/4571153",
-      "published": "2026-11-12T05:28:48+00:00",
-      "summary": "Most of us already keep an AI assistant open all day. It writes, summarizes, and answers questions, so why shouldn't it help you understand and optimize your cloud costs, too? FinOps toolkit 15 makes that happen with a new agent plugin that brings FinOps expertise and your cost data into the AI...",
-      "blog": "FinOps",
-      "blogId": "finopsblog",
-      "author": "Michael_Flanakin",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "FinOps"
     }
   ]
 }
