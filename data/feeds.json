@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-14T03:01:37.079197+00:00",
-  "totalArticles": 427,
+  "lastUpdated": "2026-12-15T09:17:05.862419+00:00",
+  "totalArticles": 430,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,210 @@
   },
   "articles": [
     {
+      "title": "Getting started with Azure Notification Hubs (ANH), a push notification service",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/getting-started-with-azure-notification-hubs-anh-a-push/ba-p/4580252",
+      "published": "2026-12-15T05:30:00+00:00",
+      "summary": "Adding push notifications should not require building a separate delivery system for every device platform. Azure Notification Hubs provides a shared service for reaching apps through major platform notification services. This introduction explains the problem it solves and the main steps for...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "sakti_patra",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Community"
+    },
+    {
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "2026-12-14T22:16:01+00:00",
+      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "chenjame",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Sentinel"
+    },
+    {
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "link": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "published": "2026-12-14T20:10:38+00:00",
+      "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+      "published": "2026-12-14T20:00:00+00:00",
+      "summary": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files. Your Iceberg tables may already live in Amazon S3, Azure Data Lake Storage, or Google Cloud Storage. You want to read them through...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "ramshukla",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+      "published": "2026-12-14T19:00:00+00:00",
+      "summary": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions in Microsoft Fabric, application logic can evaluate these conditions...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "robece-msft",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "published": "2026-12-14T18:45:07+00:00",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Caroline Royster",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Package firewall now supports Python packages",
+      "link": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+      "published": "2026-12-14T18:23:16+00:00",
+      "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python packages appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Announcing general availability of customized Message Trace retention in Exchange Online",
+      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133",
+      "published": "2026-12-14T17:00:00+00:00",
+      "summary": "Customized Message Trace retention in Exchange Online will be generally available on December 30, 2026. This feature allows organizations with specific regulatory or compliance obligations to shorten their Message trace data retention for their tenant. Who should use this feature Customized Message...",
+      "blog": "Exchange Team Blog",
+      "blogId": "Exchange",
+      "author": "The_Exchange_Team",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Exchange"
+    },
+    {
+      "title": "Intune Custom Application Name",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/intune-custom-application-name/m-p/4581970#M23884",
+      "published": "2026-12-14T16:01:49+00:00",
+      "summary": "We are looking for a customised name in company portal for the apps . So we can organisation standard on the Intune and user understandable name on the company portal. We have this feature in MECM console which is missing in Intune On Intune Apps blade, For any app under the App information the...",
+      "blog": "Microsoft Intune",
+      "blogId": "microsoft-intune",
+      "author": "Mahesh_STW",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Intune"
+    },
+    {
+      "title": "OneLake and the Open Lakehouse: Celebrating progress and what's next for Apache Iceberg, Polaris, and Ossie (Incubating)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560",
+      "published": "2026-12-14T15:00:00+00:00",
+      "summary": "Making open data truly open across formats, engines, catalogs, and AI. The future of data and AI is open, and the momentum behind open data technologies has never been stronger. Over the past few years, Apache Iceberg has emerged as a foundational technology for modern data platforms. What started...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "royon",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "New Outlook and Shared Mailboxes",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/new-outlook-and-shared-mailboxes/m-p/4581925#M60504",
+      "published": "2026-12-14T13:24:41+00:00",
+      "summary": "I'm trying to use New Outlook as my main email client now (going to have to impose it on users in due course, so I need to be fully familiar with it!).Got an issue with shared mailboxes (I manage a number of them) - basically, sent and deleted items are going into the mailbox's own folders, not...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "DavidYorkshire",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Claude Enterprise Claims Support for Purview Sensitivity Labels",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/claude-enterprise-claims-support-for-purview-sensitivity-labels/m-p/4581870#M60502",
+      "published": "2026-12-14T10:04:24+00:00",
+      "summary": "Anthropic announced on December 9 that Claude Enterprise supports Microsoft Purview sensitivity labels. That sounds impressive, but what does “support” mean in practice? The new functionality allows administrators to block Claude from processing files with specific sensitivity labels, much like the...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "TonyRedmond",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/plugin-for-microsoft-foundry-is-now-generally-available-in-the/ba-p/4571842",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now generally available in the GitHub Copilot app. It brings agent configuration, project...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "leoyao",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Community"
+    },
+    {
+      "title": "Microsoft designer showing no credits",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/microsoft-designer-showing-no-credits/m-p/4581773#M60501",
+      "published": "2026-12-14T06:26:45+00:00",
+      "summary": "My Microsoft designer account is showing zero credits with a - - next to the credit counter and yet my other Microsoft applications are working absolutely fine",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "Shinkle324",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "After the Semantic Model: Next Steps to AI in Microsoft Fabric",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
+      "published": "2026-12-14T03:22:20+00:00",
+      "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/common-semantic-model-challenges-path-to-ai-ready-data-in/ba-p/4581635",
+      "published": "2026-12-14T02:38:43+00:00",
+      "summary": "The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fabric lakehouse, points Direct Lake semantic models at them, and promises the business two things: consistent numbers across every report, and fewer...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "Office online showing in German despite language being set to English",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/office-online-showing-in-german-despite-language-being-set-to/m-p/4581739#M60500",
+      "published": "2026-12-13T22:14:08+00:00",
+      "summary": "My Microsoft account was created over 20 years ago and at the time, the language was set to German. Eventually I changed it back to English, but it is still showing everything in German. This wasn't an issue until I started trying to use Excel and Word online recently, where everything is in...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "catholiccoug",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
       "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
       "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
       "published": "2026-12-13T20:25:32+00:00",
@@ -307,18 +511,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Azure Network Security"
-    },
-    {
-      "title": "Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/common-semantic-model-challenges-path-to-ai-ready-data-in/ba-p/4581635",
-      "published": "2026-12-13T00:10:07+00:00",
-      "summary": "The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fabric lakehouse, points Direct Lake semantic models at them, and promises the business two things: consistent numbers across every report, and fewer...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
     },
     {
       "title": "Decision models in GitHub Copilot",
@@ -391,18 +583,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Security"
-    },
-    {
-      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
-      "published": "2026-12-11T18:45:25+00:00",
-      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "chenjame",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Sentinel"
     },
     {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
@@ -777,18 +957,6 @@
       "product": "GitHub"
     },
     {
-      "title": "Image generation in GitHub Copilot is generally available",
-      "link": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-      "published": "2026-12-10T17:42:01+00:00",
-      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "Year in Review: Microsoft SQL updates in 2026",
       "link": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
       "published": "2026-12-10T17:37:42+00:00",
@@ -835,18 +1003,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure App Service"
-    },
-    {
-      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-      "published": "2026-12-10T06:51:01+00:00",
-      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on...",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Web IQ Auto: From complex questions to cited evidence",
@@ -2457,54 +2613,6 @@
       "product": "Azure SQL"
     },
     {
-      "title": "PowerPoint captions disappear during slideshow playback on iMac",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/powerpoint-captions-disappear-during-slideshow-playback-on-imac/m-p/4577912#M60418",
-      "published": "2026-11-30T11:07:32+00:00",
-      "summary": "Hello,I’m having an ongoing issue with captions in PowerPoint on an iMac and would appreciate any help.When I returned from annual leave on 23 November, I discovered two problems. First, slides were advancing before their audio had finished playing. A Microsoft support team member remotely...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Tania2110",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
-      "title": "Microsoft Certification Week – 100% Discounted Exam Voucher Opportunity",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/microsoft-certification-week-100-discounted-exam-voucher/m-p/4577867#M60411",
-      "published": "2026-11-30T09:43:28+00:00",
-      "summary": "Microsoft Certification Week offers eligible MAICPP Partners a 100% discounted Microsoft Certification Exam Voucher. What’s Included? 100% discounted certification exam voucher Available for eligible MAICPP Partners An excellent opportunity to validate your Microsoft technical skills Support your...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Viknaraj",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
-      "title": "MS identity and Sharepoint",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/ms-identity-and-sharepoint/m-p/4577860#M60409",
-      "published": "2026-11-30T09:39:54+00:00",
-      "summary": "As I was having trouble accessing Teams, Microsoft’s technical support changed my primary Microsoft identity some time ago – from my work email address to a personal account. Now, when I receive invitations to SharePoint files sent to my work email address, I cannot open them because I am signed in...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "PWEarl",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
-      "title": "How do I speak with a human - Contact with human being Account access",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/how-do-i-speak-with-a-human-contact-with-human-being-account/m-p/4577856#M60408",
-      "published": "2026-11-30T09:30:37+00:00",
-      "summary": "How do I contact a human support person about Home Microsoft 365? I don't remember my password, and I no longer have access to the recovery email address. And I try to answer the 20 questions and it's not good enough. I really, really want to speak with a human. I want to live chat. I need help...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "adrelicata53",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/no-public-doors-shipping-containerized-azure-functions-through-a/ba-p/4577800",
       "published": "2026-11-30T08:02:55+00:00",
@@ -2527,18 +2635,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Windows"
-    },
-    {
-      "title": "Defending against ARTEX with Microsoft Perception",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-      "published": "2026-11-29T18:15:41+00:00",
-      "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog.",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Hari Pulapaka",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
     },
     {
       "title": "Windows 11 Insider Preview Feature Update (26320.10022) won't update or Install",
@@ -3453,18 +3549,6 @@
       "product": "Microsoft Fabric"
     },
     {
-      "title": "Fabric Data Warehouse at Ignite: Built for AI-era analytics",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Data-Warehouse-at-Ignite-Built-for-AI-era-analytics/ba-p/5414274",
-      "published": "2026-11-20T12:03:43+00:00",
-      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. Our telemetry shows that agentic analytics has arrived. Agents query, investigate, iterate, test, and drill...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "tinotereshko",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
-    },
-    {
       "title": "Designing GitHub Actions Runners on Private AKS with a Secured Azure Virtual WAN Hub",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/designing-github-actions-runners-on-private-aks-with-a-secured/ba-p/4574649",
       "published": "2026-11-20T09:40:07+00:00",
@@ -3823,18 +3907,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Planetary Computer"
-    },
-    {
-      "title": "Fabric November 2026 Feature Summary",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-November-2026-Feature-Summary/ba-p/5414311",
-      "published": "2026-11-18T18:37:24+00:00",
-      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. ________________________ Welcome to the November 2026 Microsoft Fabric feature summary! This month’s updates...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "murray-kp",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
     },
     {
       "title": "Announcing preview of new Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
@@ -4977,18 +5049,6 @@
       "product": "Microsoft Fabric"
     },
     {
-      "title": "Microsoft Fabric is Fueling Frontier Transformation",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Microsoft-Fabric-is-Fueling-Frontier-Transformation/ba-p/5422989",
-      "published": "2026-11-17T18:30:00+00:00",
-      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. I am elated to be stepping into an expanded role leading Microsoft Fabric at an important moment for our...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "bogdanc",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
-    },
-    {
       "title": "Power BI at Ignite: Building on the momentum",
       "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-at-Ignite-Building-on-the-momentum/ba-p/5422974",
       "published": "2026-11-17T18:30:00+00:00",
@@ -5383,30 +5443,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Your guide to FinOps for AI at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/finops-blog/your-guide-to-finops-for-ai-at-microsoft-ignite-2026/ba-p/4569117",
-      "published": "2026-11-14T19:38:07+00:00",
-      "summary": "AI has moved from pilots to production, and the questions have changed with it. It is no longer enough to know what AI costs. Leaders want to know whether spend is predictable, who is driving it, and which investments are delivering real business value. That is the job of FinOps for AI: bringing...",
-      "blog": "FinOps",
-      "blogId": "finopsblog",
-      "author": "Fernando_Vasconcellos",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "FinOps"
-    },
-    {
-      "title": "Face recognition is not working",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/face-recognition-is-not-working/m-p/4573493#M45426",
-      "published": "2026-11-14T16:06:13+00:00",
-      "summary": "Dear Windows Insider Community Members,I use a Lenovo Yoga Laptop and am part of the Windows Insider Release Preview, having recently moved from the Beta Program. I am having issues with the Windows Hello face recognition system. The camera isn't working for face recognition; it worked one month...",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "nandutg",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
     }
   ]
 }
