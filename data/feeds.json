@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T05:28:26.689303+00:00",
-  "totalArticles": 442,
+  "lastUpdated": "2026-12-16T20:40:24.107348+00:00",
+  "totalArticles": 444,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,186 @@
   },
   "articles": [
     {
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "published": "2026-12-16T19:42:21+00:00",
+      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Power Query Corner: Understand how your Power Query query runs",
+      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
+      "published": "2026-12-16T19:00:00+00:00",
+      "summary": "About this series This is the second in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what’s changing, why it matters, and how you can put it to work. The customer-feedback analysis in...",
+      "blog": "Power BI Blog",
+      "blogId": "powerbi",
+      "author": "miguel",
+      "solutionArea": "AIBS",
+      "billingType": "License",
+      "product": "Power BI"
+    },
+    {
+      "title": "What Customers Asked of Sovereignty in 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/what-customers-asked-of-sovereignty-in-2026/ba-p/4582776",
+      "published": "2026-12-16T18:56:18+00:00",
+      "summary": "At our Frontier Tour event in Paris this fall, a public-sector leader asked us a question I heard frequently over the year: how can you demonstrate that our AI data does not leave the sovereign boundary? Not \"do you promise.\" Demonstrate That one word sums up 2026 for me. Banks, public agencies and...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "ohadjas",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Infrastructure"
+    },
+    {
+      "title": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary": "A warehouse decision should not have to become a reporting decision. If your team has invested in BigQuery to prepare and manage its data, adopting Power BI should not mean rebuilding that warehouse in another platform—or maintaining a separate copy workflow simply to connect the two. Mirroring for...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "MichaelaIsaacs",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "published": "2026-12-16T17:31:44+00:00",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Kay Venkatrajan",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Announcing the public preview of the NMS connector for Azure Logic Apps Standard",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-the-nms-connector-for-azure/ba-p/4582429",
+      "published": "2026-12-16T17:11:45+00:00",
+      "summary": "When you modernize an integration, you don’t always want to replace the message broker that applications already depend on. For instance, you might want to move order processing to Azure while keeping an existing ActiveMQ Classic queue or build a new workflow that consumes messages from an AMQP 1.0...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "hcamposu",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
+      "title": "Amazon Redshift V2 Connector for Microsoft Data Factory",
+      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
+      "published": "2026-12-16T17:09:29+00:00",
+      "summary": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver. What’s new and why upgrade Microsoft and Amazon Redshift have been collaborating to provide our shared customers with an industry-leading, improved security, connectivity experience. The new driver...",
+      "blog": "Power BI Blog",
+      "blogId": "powerbi",
+      "author": "MichaelaIsaacs",
+      "solutionArea": "AIBS",
+      "billingType": "License",
+      "product": "Power BI"
+    },
+    {
+      "title": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Define-the-outcome-boundaries-and-validation-for-Project-Osmos/ba-p/5462259",
+      "published": "2026-12-16T17:00:00+00:00",
+      "summary": "A retail company lands orders in a Fabric Lakehouse every night. Finance asks for a daily revenue table that reconciles completed orders. An engineer asks Project Osmos to “clean the orders and build a revenue table.” The task finishes, and the table exists, but the next morning, Finance finds...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "achrafc_msft",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "MCP Apps in the GitHub Copilot app",
+      "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "published": "2026-12-16T16:50:08+00:00",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "New IP ranges for GitHub Enterprise Importer",
+      "link": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+      "published": "2026-12-16T16:11:41+00:00",
+      "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition: The post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "link": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "published": "2026-12-16T14:49:35+00:00",
+      "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Inside Azure Linux 4: how we approach security from source to runtime",
+      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/inside-azure-linux-4-how-we-approach-security-from-source-to/ba-p/4562521",
+      "published": "2026-12-16T13:15:15+00:00",
+      "summary": "Azure Linux 4 is generally available. We build, test, sign, and service its operating system packages. On a general-purpose virtual machine (VM), you decide which services are reachable, what activity to audit, and when to apply updates. From upstream source to a running, serviced system. View the...",
+      "blog": "Linux & Open Source",
+      "blogId": "linuxandopensourceblog",
+      "author": "pallakatos",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Linux on Azure"
+    },
+    {
+      "title": "Weekly scheduled AI scans for repositories",
+      "link": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "published": "2026-12-16T11:50:25+00:00",
+      "summary": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Teams Sections Limited to 50",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/teams-sections-limited-to-50/m-p/4582690#M145594",
+      "published": "2026-12-16T09:26:40+00:00",
+      "summary": "Could we please have the option to have more than 50 sections? I order my team chats per business and I'm now limited to 50. Is there a reason there's even a cap for this? Best regards,",
+      "blog": "Microsoft Teams",
+      "blogId": "microsoftteams",
+      "author": "kelvin_bg",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft Teams"
+    },
+    {
+      "title": "Interactive MCP Apps, now in the GitHub Copilot app",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/interactive-mcp-apps-now-in-the-github-copilot-app/ba-p/4582202",
+      "published": "2026-12-16T05:30:00+00:00",
+      "summary": "Developers love connecting the GitHub Copilot app to MCP servers, whether to search docs, query databases, file issues, or reach into the rest of their workflow, and the app keeps adding support for new MCP features. The latest: MCP Apps! An MCP server can now return an interactive UI that renders...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "Pamela_Fox",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Community"
+    },
+    {
       "title": "Secret scanning adds detectors for Datadog and Siemens",
       "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
       "published": "2026-12-16T02:20:04+00:00",
@@ -381,18 +561,6 @@
       "product": "Azure Analytics"
     },
     {
-      "title": "GitHub Enterprise Server 3.23 is now generally available",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-      "published": "2026-12-15T20:55:08+00:00",
-      "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: The post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "From Purview Data Governance to the Fabric OneLake Catalog",
       "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-purview-data-governance-to-the-fabric-onelake-catalog/ba-p/4573422",
       "published": "2026-12-15T20:39:19+00:00",
@@ -427,6 +595,18 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
+    },
+    {
+      "title": "Sorry, we couldn't save your work.",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/sorry-we-couldn-t-save-your-work/m-p/4582495#M60518",
+      "published": "2026-12-15T19:34:37+00:00",
+      "summary": "Device: Windows 11 Affected application: Copilot Notebook/OneNote Error: \"Sorry, we couldn't save your work.\" Troubleshooting completed: Manual sync, application update, and Windows in-place installation Current status: Issue persists after troubleshooting Previous case reference: 7113235395",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "Usmanyaseen",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
     },
     {
       "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
@@ -573,6 +753,18 @@
       "product": "Microsoft Fabric"
     },
     {
+      "title": "Introducing MeetIcons — Say More Without Interrupting",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/introducing-meeticons-say-more-without-interrupting/m-p/4582426#M145592",
+      "published": "2026-12-15T16:46:27+00:00",
+      "summary": "As a professional who regularly leads virtual meetings, I identified an opportunity to make Microsoft Teams meetings more productive, engaging and enjoyable. This inspired me to develop MeetIcons — a dedicated collection of friendly, humorous and professional emojis for meeting moderation, time...",
+      "blog": "Microsoft Teams",
+      "blogId": "microsoftteams",
+      "author": "ayeshazia",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft Teams"
+    },
+    {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "published": "2026-12-15T16:00:00+00:00",
@@ -597,54 +789,6 @@
       "product": "Azure Storage"
     },
     {
-      "title": "GitHub Copilot now supports computer use in cloud sessions",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-      "published": "2026-12-15T15:42:40+00:00",
-      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Pull request artifacts are now in public preview",
-      "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
-      "published": "2026-12-15T15:42:40+00:00",
-      "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-      "link": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-      "published": "2026-12-15T15:42:40+00:00",
-      "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub...",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Copilot Automations: easier sharing and new tools",
-      "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-      "published": "2026-12-15T15:42:40+00:00",
-      "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "From On-Premises to AKS: A GitOps Playbook for Modernizing Apps on Azure",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps/ba-p/4582360",
       "published": "2026-12-15T14:03:45+00:00",
@@ -667,6 +811,18 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
+    },
+    {
+      "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076",
+      "published": "2026-12-15T13:53:31+00:00",
+      "summary": "Today, we are announcing the availability of the Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE). Exchange SE CU1 includes new features, fixes for customer reported issues, and incorporates previously released Security Updates (SUs). CU1 contains Exchange SE security changes...",
+      "blog": "Exchange Team Blog",
+      "blogId": "Exchange",
+      "author": "The_Exchange_Team",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Exchange"
     },
     {
       "title": "Project Pavilion Presence at KubeCon NA 2026",
@@ -919,18 +1075,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
-    },
-    {
-      "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
-      "published": "2026-12-13T20:25:32+00:00",
-      "summary": "Microsoft is introducing a new way to consume Fabric called on-demand billing. This includes a new F0 SKU, enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F SKU with the flexibility of on-demand billing. In addition to the...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "MonicaBoris",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
     },
     {
       "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
@@ -1225,18 +1369,6 @@
       "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588",
       "published": "2026-12-10T21:37:56+00:00",
       "summary": "Update December 7:1. The updated EEMS XML definition file to apply the mitigation automatically is propagated through the WW service. If your server uses EEMS, it will apply the mitigation automatically.2. EOMT script has been now fully updated (and instructions below are updated also). On December...",
-      "blog": "Exchange Team Blog",
-      "blogId": "Exchange",
-      "author": "The_Exchange_Team",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Exchange"
-    },
-    {
-      "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
-      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076",
-      "published": "2026-12-10T21:34:30+00:00",
-      "summary": "Today, we are announcing the availability of the Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE). Exchange SE CU1 includes new features, fixes for customer reported issues, and incorporates previously released Security Updates (SUs). CU1 contains Exchange SE security changes...",
       "blog": "Exchange Team Blog",
       "blogId": "Exchange",
       "author": "The_Exchange_Team",
@@ -2637,18 +2769,6 @@
       "product": "Microsoft 365"
     },
     {
-      "title": "M365 Developer Sandbox Support?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/m365-developer-sandbox-support/m-p/4578062#M60423",
-      "published": "2026-11-30T21:59:49+00:00",
-      "summary": "Hi All, My legacy sandbox is on its final renewal, I've stood up a new sandbox ready to migrate what I am testing across but very first login it looks like CA is blocking from setting up MFA to start using the service. Does anyone know how to contact the M365 Developer Support Team? Live support...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Miike",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "Join us for the vector data support preview in Microsoft Planetary Computer Pro",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-for-the-vector-data-support-preview-in-microsoft/ba-p/4574190",
       "published": "2026-11-30T21:46:30+00:00",
@@ -2827,18 +2947,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Visual Studio"
-    },
-    {
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "published": "2026-11-30T16:00:00+00:00",
-      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on...",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Jonathan Evans",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Validating private edge IoT and local AI on Azure Local before hardware arrives",
@@ -3487,18 +3595,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Azure DevOps"
-    },
-    {
-      "title": "Tune the performance of your medallion pipeline in Fabric Data Warehouse",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Tune-the-performance-of-your-medallion-pipeline-in-Fabric-Data/ba-p/5377545",
-      "published": "2026-11-23T18:00:00+00:00",
-      "summary": "Coauthor - Artur Vieira Part 5 of a series on medallion architecture with Fabric Data Warehouse Measure first, then tune the layer that is actually slow The first four posts covered how to choose a pattern, build the Bronze, Silver, and Gold layers, establish operating rules, and secure each layer...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "Scirqueira",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
     },
     {
       "title": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
@@ -4953,18 +5049,6 @@
       "product": "Azure Integration"
     },
     {
-      "title": "Azure API Management Applications feature now available in public preview to all customers",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-applications-feature-now-available-in/ba-p/4573993",
-      "published": "2026-11-17T19:03:29+00:00",
-      "summary": "We are excited to announce that the Applications feature in Azure API Management is now available in public preview to all customers, with no sign-up or registration required. Applications introduce a streamlined, application-centric approach to managing API consumption, helping organizations...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
       "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-the-configuration-manager-connector-for-azure-arc/ba-p/4569994",
       "published": "2026-11-17T18:52:52+00:00",
@@ -5527,66 +5611,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Governance"
-    },
-    {
-      "title": "Engineering an Agentic Scheduler",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/engineering-an-agentic-scheduler/ba-p/4564637",
-      "published": "2026-11-16T15:05:10+00:00",
-      "summary": "Authors: Gabriel Sze and Weixian Zhang 1. Engineering an Agentic Scheduler Moving from low-code to pro-code AI development brings greater flexibility and control, but also raises an important engineering question: how do we give AI the freedom to reason while ensuring its decisions remain reliable,...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "gabrielsze",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Community"
-    },
-    {
-      "title": "Unlock multi-region HPC capabilities with Azure CycleCloud",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/unlock-multi-region-hpc-capabilities-with-azure-cyclecloud/ba-p/4573517",
-      "published": "2026-11-16T14:03:28+00:00",
-      "summary": "As HPC workloads grow, organizations need the flexibility to access more compute capacity without adding complexity to how they manage data. Expanding across regions can unlock new resources, but moving data between environments often introduces additional operational overhead. The Azure CycleCloud...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "wolfgangdesalvador",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure HPC"
-    },
-    {
-      "title": "File Explorer \"Can't find the specified file\" on folder creation/rename (Build 26300.9974)",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/file-explorer-quot-can-t-find-the-specified-file-quot-on-folder/m-p/4573695#M45437",
-      "published": "2026-11-16T09:34:45+00:00",
-      "summary": "After updating to Windows 11 Build 26300.9974, File Explorer consistently fails when creating or renaming folders via the GUI, displaying the error: \"Can't find the specified file.\" Simultaneously, special user folders (Desktop, Documents, Downloads, Pictures, Music, Videos) disappeared from the...",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "zibym",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
-    },
-    {
-      "title": "Designing a Reliable AI Workflow on Azure: Production Lessons from Translation Automation",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/designing-a-reliable-ai-workflow-on-azure-production-lessons/ba-p/4571175",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "Many teams can build an AI prototype that works. A trigger arrives, the model produces a plausible response, and the demo ends with the expected file or message. But what happens when that prototype becomes a workflow that other people depend on? Imagine an AI-assisted process that prepares a...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "MinseokSong",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Community"
-    },
-    {
-      "title": "WDAC + Managed Installer + Autopilot pre-provisioning: Issues and best practices",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/wdac-managed-installer-autopilot-pre-provisioning-issues-and/m-p/4573654#M23833",
-      "published": "2026-11-16T06:16:59+00:00",
-      "summary": "Hi AllI'd like to know how others handle the timing of WDAC (App Control for Business) enforcement with Autopilot pre-provisioning in production.EnvironmentWindows 11, managed by Intune, [Entra joined]Autopilot pre-provisioning done by IT build engineersESP has required (blocking) Win32 apps and...",
-      "blog": "Microsoft Intune",
-      "blogId": "microsoft-intune",
-      "author": "Raj-A-gooner",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Intune"
     }
   ]
 }
