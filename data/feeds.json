@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T09:17:05.862419+00:00",
-  "totalArticles": 430,
+  "lastUpdated": "2026-12-16T05:28:26.689303+00:00",
+  "totalArticles": 442,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,402 @@
   },
   "articles": [
     {
+      "title": "Secret scanning adds detectors for Datadog and Siemens",
+      "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+      "published": "2026-12-16T02:20:04+00:00",
+      "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "published": "2026-12-16T02:12:13+00:00",
+      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/inside-acr-artifact-cache-minimizing-upstream-work/ba-p/4582548",
+      "published": "2026-12-16T00:46:36+00:00",
+      "summary": "By: Akash Singhal, Kiran Challa, Luis Dieguez, Nathan Anderson Introduction When a customer pulls an image directly from an upstream registry, the upstream performs the work needed to satisfy that pull. Pulling the same un-cached image through ACR Artifact Cache should not multiply that work just...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "akashsinghal",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "published": "2026-12-15T21:59:30+00:00",
+      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "published": "2026-12-15T21:31:11+00:00",
+      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Power BI September 2026 Feature Summary",
+      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
+      "published": "2026-12-15T21:13:54+00:00",
+      "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, modeling, data connectivity, developer enhancements, and mobile...",
+      "blog": "Power BI Blog",
+      "blogId": "powerbi",
+      "author": "murray-kp",
+      "solutionArea": "AIBS",
+      "billingType": "License",
+      "product": "Power BI"
+    },
+    {
+      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+      "published": "2026-12-15T21:10:27+00:00",
+      "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "After the Semantic Model: Next Steps to AI in Microsoft Fabric",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
+      "published": "2026-12-15T21:04:28+00:00",
+      "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "GitHub Enterprise Server 3.23 is now generally available",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+      "published": "2026-12-15T20:55:08+00:00",
+      "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: The post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "From Purview Data Governance to the Fabric OneLake Catalog",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-purview-data-governance-to-the-fabric-onelake-catalog/ba-p/4573422",
+      "published": "2026-12-15T20:39:19+00:00",
+      "summary": "Paul Singh: PaulSingh and Rafia Aqil: Rafia_Aqil What is changing, What is available today, and How to transition without losing GOVERNANCE outcomes! Microsoft's data governance story is moving closer to the data. In Microsoft Fabric, the OneLake catalog is now the primary experience for...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
+      "published": "2026-12-15T20:00:00+00:00",
+      "summary": "Most organizations don't have one data estate. They have several. Tables live in AWS Glue, Google Cloud Storage and Azure Data Lake Storage, and each estate is governed by a different catalog - Dremio Catalog, AWS Glue Data Catalog, Google Lakehouse Runtime Catalog, or one of the many catalogs...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "ravra",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308",
+      "published": "2026-12-15T19:52:49+00:00",
+      "summary": "In 2026, the Microsoft Fabric and Power BI blogs documented a remarkable year of product innovation. From agentic analytics and real-time intelligence to more governed data, modernized integration, and new ways to build applications and reports, our product teams delivered outstanding work. To...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "murray-kp",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "published": "2026-12-15T19:15:00+00:00",
+      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Ran Rosin",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Power BI December 2026 Feature Summary",
+      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+      "published": "2026-12-15T18:50:48+00:00",
+      "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This month, you’ll find a wide range of reporting enhancements, including...",
+      "blog": "Power BI Blog",
+      "blogId": "powerbi",
+      "author": "murray-kp",
+      "solutionArea": "AIBS",
+      "billingType": "License",
+      "product": "Power BI"
+    },
+    {
+      "title": "Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/",
+      "published": "2026-12-15T18:05:00+00:00",
+      "summary": "Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client secrets or hard-coded redirect URIs. The post Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs appeared first on Aspire...",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "Eric Erhardt",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": ".NET Aspire"
+    },
+    {
+      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+      "published": "2026-12-15T18:05:00+00:00",
+      "summary": "Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on...",
+      "blog": ".NET Blog",
+      "blogId": "dotnetblog",
+      "author": "Luis Quintanilla",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": ".NET"
+    },
+    {
+      "title": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "The Power BI semantic model has long been the heart of modern analytics. As natural-language querying becomes a practical way for people to explore data, that model has another role: providing business context to AI. Figure: A governed Power BI semantic model supports four conversational...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "farhansoomro",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+      "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "In Power BI's next chapter, we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refine...",
+      "blog": "Power BI Blog",
+      "blogId": "powerbi",
+      "author": "elenadrakulms",
+      "solutionArea": "AIBS",
+      "billingType": "License",
+      "product": "Power BI"
+    },
+    {
+      "title": "What’s New in Azure Boost — Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/what-s-new-in-azure-boost-ignite-2026/ba-p/4582230",
+      "published": "2026-12-15T17:54:48+00:00",
+      "summary": "AI applications thrive on fast networking, storage, and efficient data movement alongside powerful compute. Azure Boost provides a foundational layer of infrastructure-level acceleration, offloading virtualization, networking, and storage operations to purpose-built hardware and software. This...",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "Max_Uritsky",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Compute"
+    },
+    {
+      "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060",
+      "published": "2026-12-15T17:19:58+00:00",
+      "summary": "As organizations accelerate cloud and AI adoption, controlling privileged access securely, without slowing work, is a top priority. Microsoft Entra Privileged Identity Management (PIM) helps teams do both, providing time-bound, just-in-time permissions so elevated access is available only when the...",
+      "blog": "Microsoft Entra",
+      "blogId": "microsoft-entra-blog",
+      "author": "MattSteele",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Entra"
+    },
+    {
+      "title": "OneDrive Office Hours | December 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/onedrive-office-hours-december-2026/ba-p/4545703",
+      "published": "2026-12-15T17:17:57+00:00",
+      "summary": "Get ready for the December OneDrive Customer Office Hours! This session creates space for open conversation around the latest updates and how they support the way you use your files every day. In this month’s session, we’ll walk through what’s new and open the floor for questions, feedback, and...",
+      "blog": "OneDrive Blog",
+      "blogId": "onedriveblog",
+      "author": "sophiapeng",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "OneDrive"
+    },
+    {
+      "title": "CI/CD for prompt agents in Microsoft Foundry",
+      "link": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+      "published": "2026-12-15T17:00:08+00:00",
+      "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live. The post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Bala Venkataraman",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure AI Foundry"
+    },
+    {
+      "title": "Hollow Core Fiber in Azure’s network: Delivering in 2026 and scaling what’s next",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/hollow-core-fiber-in-azure-s-network-delivering-in-2026-and/ba-p/4582365",
+      "published": "2026-12-15T17:00:00+00:00",
+      "summary": "Meeting the next wave of cloud and AI demand requires more than adding compute. Customers need a network with the capacity to grow alongside them and the performance to keep their applications responsive. That’s why we’re investing in HCF, not just as a technology breakthrough, but as a capability...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "frrey",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Networking"
+    },
+    {
+      "title": "One stream to many tables: Simplifying event routing with Schema-aware Eventstreams (Preview)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-stream-to-many-tables-Simplifying-event-routing-with-Schema/ba-p/5466591",
+      "published": "2026-12-15T17:00:00+00:00",
+      "summary": "If you build streaming pipelines, you've likely encountered streams that carry multiple types of events. An IoT gateway sends thermostat readings, badge scans, and occupancy counts. An order management system emits orders, payments, and shipment updates. A master data change feed carries...",
+      "blog": "Microsoft Fabric Blog",
+      "blogId": "microsoftfabricblog",
+      "author": "arindamc",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Microsoft Fabric"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published": "2026-12-15T16:00:00+00:00",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Felipe Oviedo",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Dynamic scale-out for massive object stores and growing workloads",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028",
+      "published": "2026-12-15T15:55:28+00:00",
+      "summary": "Cloud workloads rarely grow predictably. Data platforms expand, traffic shifts, and AI pipelines can move rapidly from experimentation to production. Azure Blob Storage has long scaled to support that growth, and today we are updating the published scalability targets to reflect how the service...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "alijamil",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Storage"
+    },
+    {
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "published": "2026-12-15T15:42:40+00:00",
+      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Pull request artifacts are now in public preview",
+      "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "published": "2026-12-15T15:42:40+00:00",
+      "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "link": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "published": "2026-12-15T15:42:40+00:00",
+      "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Copilot Automations: easier sharing and new tools",
+      "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "published": "2026-12-15T15:42:40+00:00",
+      "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "From On-Premises to AKS: A GitOps Playbook for Modernizing Apps on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps/ba-p/4582360",
+      "published": "2026-12-15T14:03:45+00:00",
+      "summary": "Why this post: Moving an application from an on-premises Kubernetes cluster or a set of virtual machines to Azure Kubernetes Service (AKS) is rarely a lift-and-shift. In most enterprises the target is a shared, governed container platform that already has opinions about identity, networking,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "shwetayadav",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
+      "title": "Secure by design: Stay in control of ISV app access – Part 2",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/",
+      "published": "2026-12-15T14:00:30+00:00",
+      "summary": "With this three-part Secure by design series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside the Microsoft 365 consuming tenant, under your policies, your identities, and your audit log. We take you through the full path:...",
+      "blog": "Microsoft 365 Developer Blog",
+      "blogId": "m365devblog",
+      "author": "Steve Pucelik",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Project Pavilion Presence at KubeCon NA 2026",
+      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/project-pavilion-presence-at-kubecon-na-2026/ba-p/4582343",
+      "published": "2026-12-15T12:23:37+00:00",
+      "summary": "KubeCon + CloudNativeCon North America 2026 brought the cloud native community together in Salt Lake City from November 9 to 12. Microsoft-supported open source projects showed up in force in the Project Pavilion, where maintainers, contributors and users could connect directly. Below, the project...",
+      "blog": "Linux & Open Source",
+      "blogId": "linuxandopensourceblog",
+      "author": "lexinadolski",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Linux on Azure"
+    },
+    {
       "title": "Getting started with Azure Notification Hubs (ANH), a push notification service",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/getting-started-with-azure-notification-hubs-anh-a-push/ba-p/4580252",
       "published": "2026-12-15T05:30:00+00:00",
@@ -297,6 +693,54 @@
       "product": "Azure Community"
     },
     {
+      "title": "Migrating Azure Cosmos DB Across Regions",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/migrating-azure-cosmos-db-across-regions/ba-p/4564983",
+      "published": "2026-12-15T03:03:08+00:00",
+      "summary": "What this article delivers? A decision-oriented, implementation-ready walkthrough based on a hands-on Azure Cosmos DB for NoSQL lab. It corrects the online copy sequence, includes the required Azure CLI snippets, and separates migration duration from application cutover downtime. Regional migration...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/common-semantic-model-challenges-path-to-ai-ready-data-in/ba-p/4581635",
+      "published": "2026-12-15T02:41:52+00:00",
+      "summary": "The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fabric lakehouse, points Direct Lake semantic models at them, and promises the business two things: consistent numbers across every report, and fewer...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Analytics"
+    },
+    {
+      "title": "Foundry Local and ONNX Runtime repository update",
+      "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
+      "published": "2026-12-15T02:05:21+00:00",
+      "summary": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local and ONNX Runtime repository update appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Natalie Kershaw, Emma Ning",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure AI Foundry"
+    },
+    {
+      "title": "Errors that require them to re-sign in to Microsoft 365 accounts.",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/errors-that-require-them-to-re-sign-in-to-microsoft-365-accounts/m-p/4582141#M60513",
+      "published": "2026-12-15T01:51:56+00:00",
+      "summary": "We would like to understand why many user in our organization are consistently encountering authentication errors that require them to sign in to their Microsoft 365 accounts.",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "mkf_50623",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
       "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
       "published": "2026-12-14T22:16:01+00:00",
@@ -307,18 +751,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Sentinel"
-    },
-    {
-      "title": "npm to end direct publishing with bypass-2FA tokens",
-      "link": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
-      "published": "2026-12-14T20:10:38+00:00",
-      "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
@@ -357,16 +789,16 @@
       "product": "Microsoft Security"
     },
     {
-      "title": "Package firewall now supports Python packages",
-      "link": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
-      "published": "2026-12-14T18:23:16+00:00",
-      "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python packages appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
+      "title": "Gophers, meet Aspire: the Go AppHost",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-go-apphost/",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Aspire 17 promotes the Go AppHost to preview. Tour the starter, see why the generated SDK feels like Go, debug the AppHost and API in VS Code, and tell us what still feels un-Go-like. The post Gophers, meet Aspire: the Go AppHost appeared first on Aspire Blog.",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "David Pine",
       "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
+      "billingType": "PAYGO",
+      "product": ".NET Aspire"
     },
     {
       "title": "Announcing general availability of customized Message Trace retention in Exchange Online",
@@ -393,6 +825,18 @@
       "product": "Microsoft Intune"
     },
     {
+      "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+      "link": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+      "published": "2026-12-14T16:00:18+00:00",
+      "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now generally available in the GitHub Copilot app. It brings agent configuration, project...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Leo Yao",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure AI Foundry"
+    },
+    {
       "title": "OneLake and the Open Lakehouse: Celebrating progress and what's next for Apache Iceberg, Polaris, and Ossie (Incubating)",
       "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560",
       "published": "2026-12-14T15:00:00+00:00",
@@ -412,6 +856,18 @@
       "blog": "Microsoft 365 Blog",
       "blogId": "Microsoft-365",
       "author": "DavidYorkshire",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "GitHub Copilot meets Microsoft IQ!",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+      "published": "2026-12-14T10:36:31+00:00",
+      "summary": "What if your coding assistant understood not only your repository, but also the business behind it? Today, with Microsoft IQ, and Work IQ in particular, GitHub Copilot can securely bring requirements, conversations, and decisions stored in Microsoft 365 directly into an AI-assisted development...",
+      "blog": "Microsoft 365 Developer Blog",
+      "blogId": "m365devblog",
+      "author": "Paolo Pialorsi, Patrick Chanezon",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
@@ -453,30 +909,6 @@
       "product": "Microsoft 365"
     },
     {
-      "title": "After the Semantic Model: Next Steps to AI in Microsoft Fabric",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
-      "published": "2026-12-14T03:22:20+00:00",
-      "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
-    },
-    {
-      "title": "Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/common-semantic-model-challenges-path-to-ai-ready-data-in/ba-p/4581635",
-      "published": "2026-12-14T02:38:43+00:00",
-      "summary": "The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fabric lakehouse, points Direct Lake semantic models at them, and promises the business two things: consistent numbers across every report, and fewer...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
-    },
-    {
       "title": "Office online showing in German despite language being set to English",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365/office-online-showing-in-german-despite-language-being-set-to/m-p/4581739#M60500",
       "published": "2026-12-13T22:14:08+00:00",
@@ -513,16 +945,28 @@
       "product": "Azure Network Security"
     },
     {
-      "title": "Decision models in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-      "published": "2026-12-12T20:14:56+00:00",
-      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
+      "title": "Upvote request: read tracking for messages and files in groups and channels",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/upvote-request-read-tracking-for-messages-and-files-in-groups/m-p/4581555#M145588",
+      "published": "2026-12-12T06:40:28+00:00",
+      "summary": "I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and government offices, where proof a document was received can decide a case or deadline. Please...",
+      "blog": "Microsoft Teams",
+      "blogId": "microsoftteams",
+      "author": "JustinLee2490",
       "solutionArea": "CAIP",
       "billingType": "License",
-      "product": "GitHub"
+      "product": "Microsoft Teams"
+    },
+    {
+      "title": "Year in Review: Azure Cosmos DB in 2026",
+      "link": "https://devblogs.microsoft.com/cosmosdb/year-in-review-azure-cosmos-db-in-2026/",
+      "published": "2026-12-12T05:12:01+00:00",
+      "summary": "2026 was a big year for Azure Cosmos DB. We published 88 posts on this blog, took 17 capabilities to general availability, and opened more than a dozen new previews. Along the way we met many of you at Azure Cosmos DB Conf in April, Microsoft Build in June, both FabCons (Atlanta and Barcelona), and...",
+      "blog": "Azure Cosmos DB Blog",
+      "blogId": "cosmosdbblog",
+      "author": "Mark Brown",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Cosmos DB"
     },
     {
       "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -535,30 +979,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Security"
-    },
-    {
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-      "published": "2026-12-12T00:36:06+00:00",
-      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Improvements to GitHub Copilot usage reporting",
-      "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-      "published": "2026-12-12T00:11:13+00:00",
-      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Announcing Public Preview of VM adaptive placement",
@@ -849,18 +1269,6 @@
       "product": "Microsoft Security"
     },
     {
-      "title": "Dynamic scale-out for massive object stores and growing workloads",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028",
-      "published": "2026-12-10T20:29:22+00:00",
-      "summary": "Cloud workloads rarely grow predictably. Data platforms expand, traffic shifts, and AI pipelines can move rapidly from experimentation to production. Azure Blob Storage has long scaled to support that growth, and today we are updating the published scalability targets to reflect how the service...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "alijamil",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
-    },
-    {
       "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
       "link": "https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/",
       "published": "2026-12-10T20:00:03+00:00",
@@ -871,42 +1279,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
-    },
-    {
-      "title": "Issue statuses and repository boards preview improvements",
-      "link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
-      "published": "2026-12-10T19:43:04+00:00",
-      "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "published": "2026-12-10T19:34:24+00:00",
-      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Issue artifacts are now generally available",
-      "link": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-      "published": "2026-12-10T18:37:50+00:00",
-      "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Anticipating complexity without overengineering your .NET applications",
@@ -933,34 +1305,10 @@
       "product": "Azure Messaging"
     },
     {
-      "title": "View and remove organization access to your npm packages",
-      "link": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
-      "published": "2026-12-10T17:57:14+00:00",
-      "summary": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante… The post View and remove organization access to your npm packages appeared first on The GitHub...",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "link": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-      "published": "2026-12-10T17:56:49+00:00",
-      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "Year in Review: Microsoft SQL updates in 2026",
       "link": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
       "published": "2026-12-10T17:37:42+00:00",
-      "summary": "That’s a wrap (almost) on 2026! I’m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first every SQLCon, but also because that’s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off...",
+      "summary": "That’s a wrap (almost) on 2026! I’m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first ever SQLCon, but also because that’s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off...",
       "blog": "Azure SQL Dev Corner",
       "blogId": "azuresqlblog",
       "author": "Anna Hoffman",
@@ -2169,18 +2517,6 @@
       "product": "Azure Arc"
     },
     {
-      "title": "OneDrive Office Hours | December 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/onedrive-office-hours-december-2026/ba-p/4545703",
-      "published": "2026-12-01T18:27:30+00:00",
-      "summary": "Get ready for the December OneDrive Customer Office Hours! This session creates space for open conversation around the latest updates and how they support the way you use your files every day. In this month’s session, we’ll walk through what’s new and open the floor for questions, feedback, and...",
-      "blog": "OneDrive Blog",
-      "blogId": "onedriveblog",
-      "author": "sophiapeng",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "OneDrive"
-    },
-    {
       "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
       "link": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
       "published": "2026-12-01T18:00:00+00:00",
@@ -2203,18 +2539,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Intune"
-    },
-    {
-      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-      "published": "2026-12-01T17:00:00+00:00",
-      "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on...",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Rob Lefferts",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
     },
     {
       "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
@@ -2589,18 +2913,6 @@
       "product": "Azure Storage"
     },
     {
-      "title": "PowerPoint captions disappear during slideshow playback on iMac",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/powerpoint-captions-disappear-during-slideshow-playback-on-imac/m-p/4577935#M60419",
-      "published": "2026-11-30T12:14:57+00:00",
-      "summary": "Hello,I’m having an ongoing issue with captions in PowerPoint on an iMac and would appreciate any help.When I returned from annual leave on 23 November, I discovered two problems. First, slides were advancing before their audio had finished playing. A Microsoft support team member remotely...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Tania2110",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "Your server wasn’t slow, it was waiting. We fixed it with this paper",
       "link": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
       "published": "2026-11-30T11:47:37+00:00",
@@ -2803,18 +3115,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure App Service"
-    },
-    {
-      "title": "Art of play in the age of AI",
-      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-      "published": "2026-11-25T16:00:00+00:00",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Cassidy Williams",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Do inconsistent docs hurt AI coding agents?",
@@ -3273,18 +3573,6 @@
       "product": "Windows"
     },
     {
-      "title": "Scalar User-defined functions (UDFs) in Microsoft Fabric Data Warehouse (Generally Available)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Scalar-User-defined-functions-UDFs-in-Microsoft-Fabric-Data/ba-p/5399753",
-      "published": "2026-11-23T15:19:07+00:00",
-      "summary": "T-SQL scalar user-defined functions (UDFs) are now generally available in Microsoft Fabric Data Warehouse and the SQL analytics endpoint. During preview, scalar UDFs gained support for procedural T-SQL and additional query shapes through Expression Block inlining, a technology built to run...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "SMATIN",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
-    },
-    {
       "title": "Control hybrid path selection with route maps in Azure Route Server",
       "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/control-hybrid-path-selection-with-route-maps-in-azure-route/ba-p/4575141",
       "published": "2026-11-23T13:58:42+00:00",
@@ -3537,18 +3825,6 @@
       "product": "Azure Integration"
     },
     {
-      "title": "On-premises data gateway November 2026 release",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-November-2026-release/ba-p/5430005",
-      "published": "2026-11-20T12:45:00+00:00",
-      "summary": "The November 2026 release of the on-premises data gateway (version 3000.342) continues our commitment to secure, reliable and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release focuses on strengthening gateway security, improving performance and...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "goupadhy",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
-    },
-    {
       "title": "Designing GitHub Actions Runners on Private AKS with a Secured Azure Virtual WAN Hub",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/designing-github-actions-runners-on-private-aks-with-a-secured/ba-p/4574649",
       "published": "2026-11-20T09:40:07+00:00",
@@ -3585,18 +3861,6 @@
       "product": "Azure HPC"
     },
     {
-      "title": "Build trusted autonomous agents for your team with Microsoft Foundry",
-      "link": "https://devblogs.microsoft.com/foundry/build-trusted-autonomous-agents-for-your-team-with-microsoft-foundry/",
-      "published": "2026-11-19T19:53:30+00:00",
-      "summary": "Enterprises are all-in on AI agents, but the ROI hasn’t followed. What’s holding those agents back isn’t capability. Today’s agents can do remarkable work on their own. They can solve math problems that stumped mathematicians for decades, build functional operating systems from scratch, and teach...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Amanda Foster",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure AI Foundry"
-    },
-    {
       "title": "Azure Infrastructure for Agentic AI",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/azure-infrastructure-for-agentic-ai/ba-p/4574616",
       "published": "2026-11-19T18:29:01+00:00",
@@ -3631,18 +3895,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Events"
-    },
-    {
-      "title": "Run proactive operations with Real-Time Intelligence in Microsoft Fabric",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Run-proactive-operations-with-Real-Time-Intelligence-in/ba-p/5414256",
-      "published": "2026-11-19T17:48:25+00:00",
-      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. AI is changing how every organization works. For most teams, the hard question isn't whether to use AI. It's...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "kimani",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
     },
     {
       "title": "Azure DevOps integration with the GitHub Copilot app (public preview)",
@@ -3921,30 +4173,6 @@
       "product": "Azure Compute"
     },
     {
-      "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
-      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
-      "published": "2026-11-18T17:00:54+00:00",
-      "summary": "What is new for hosted agents in Foundry Agent Service at Ignite 2026: shared subnet IPs, private CA trust, network egress controls, deployment to your own AKS clusters, resilient execution and memory snapshots. The post Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Muzz Imam, Eamon O'Reilly",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure AI Foundry"
-    },
-    {
-      "title": "Browser Automation Tool in Microsoft Foundry : Ignite’26 Announcements",
-      "link": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
-      "published": "2026-11-18T17:00:47+00:00",
-      "summary": "Enterprise-ready cloud browsers for every Foundry agent: MCP action batching, Live View and Take control, session recording, VNet injection, browser proxy, profile reuse, secret management, and CAPTCHA handling. The post Browser Automation Tool in Microsoft Foundry : Ignite’26 Announcements...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Nandini Muralidharan, Abhinav Premsekhar",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure AI Foundry"
-    },
-    {
       "title": "Shrinking the trusted computing base for sensitive cloud workloads",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/shrinking-the-trusted-computing-base-for-sensitive-cloud/ba-p/4573926",
       "published": "2026-11-18T17:00:03+00:00",
@@ -4017,18 +4245,6 @@
       "product": "Confidential Computing"
     },
     {
-      "title": "Frontier Tuning opens to more customers, with new tools for your teams",
-      "link": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/",
-      "published": "2026-11-18T16:00:06+00:00",
-      "summary": "Frontier Tuning is expanding its private preview, giving makers, developers, and subject-matter experts new tools to tune AI for specialized work using their organization’s own expertise and standards. See what’s new, how EY is putting Frontier Tuning to work, and how your organization can join the...",
-      "blog": "Microsoft 365 Developer Blog",
-      "blogId": "m365devblog",
-      "author": "Ranveer Chandra",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "C-ACI: Security Practices for Healthcare and Financial Services",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/c-aci-security-practices-for-healthcare-and-financial-services/ba-p/4573344",
       "published": "2026-11-18T15:52:44+00:00",
@@ -4087,18 +4303,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Storage"
-    },
-    {
-      "title": "SPFx Dev Skills for SPFx 1.24.1: tested across agents and models",
-      "link": "https://devblogs.microsoft.com/microsoft365dev/spfx-dev-skills-for-spfx-1-24-1-tested-across-agents-and-models/",
-      "published": "2026-11-18T11:56:00+00:00",
-      "summary": "SPFx Dev Skills v1.1.2 adds support for SPFx v1.24.1 and React 18 migration. Across 105 evaluation runs, the updated skill improved upgrade quality for every agent and model combination we tested, with 6 of 7 reaching a 100% mean score. The post SPFx Dev Skills for SPFx 1.24.1: tested across agents...",
-      "blog": "Microsoft 365 Developer Blog",
-      "blogId": "m365devblog",
-      "author": "Vesa Juvonen, Waldek Mastykarz",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
     },
     {
       "title": "Addressing Java4Shell CVE-2026-114938: upgrade guidance and Azure WAF mitigations",
@@ -4557,18 +4761,6 @@
       "product": "Azure App Service"
     },
     {
-      "title": "Modernize more Windows applications with Managed Instance on Azure App Service",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/modernize-more-windows-applications-with-managed-instance-on/ba-p/4573885",
-      "published": "2026-11-17T20:06:41+00:00",
-      "summary": "For many organizations, the hardest part of modernizing a Windows web application isn't moving the code. It's understanding the dependencies that tie the application to its current server: installed components, registry settings, Windows services, network shares, and other operating system...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "apwestgarth",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
-    },
-    {
       "title": "You can't code-review a prompt: redact PII in Azure Monitor logs",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/you-can-t-code-review-a-prompt-redact-pii-in-azure-monitor-logs/ba-p/4572693",
       "published": "2026-11-17T20:06:25+00:00",
@@ -4675,18 +4867,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Compute"
-    },
-    {
-      "title": "App Service Ignite 2026 Updates",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/app-service-ignite-2026-updates/ba-p/4572673",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Building an app is only part of the job. Keeping it current, making it useful to agents, and figuring out what went wrong should not mean taking on more infrastructure work. The latest Azure App Service updates carry that thread from your first deployment to everyday production operations. Here are...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Byron Tardif",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
     },
     {
       "title": "Introducing Azure Baseline Security Mode: A simpler path to secure-by-default Azure environments",
@@ -5037,18 +5217,6 @@
       "product": "Azure Cosmos DB"
     },
     {
-      "title": "Build and operate intelligent apps with Microsoft Fabric: New capabilities at Ignite 2026",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-and-operate-intelligent-apps-with-Microsoft-Fabric-New/ba-p/5423020",
-      "published": "2026-11-17T18:30:00+00:00",
-      "summary": "If you haven’t already, read Arun Ulag’s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric. AI-powered development tools are making it faster than ever to build applications. But moving from prototype to...",
-      "blog": "Microsoft Fabric Blog",
-      "blogId": "microsoftfabricblog",
-      "author": "shireesht",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Microsoft Fabric"
-    },
-    {
       "title": "Power BI at Ignite: Building on the momentum",
       "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-at-Ignite-Building-on-the-momentum/ba-p/5422974",
       "published": "2026-11-17T18:30:00+00:00",
@@ -5385,18 +5553,6 @@
       "product": "Azure HPC"
     },
     {
-      "title": "From Purview Data Governance to the Fabric OneLake Catalog",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-purview-data-governance-to-the-fabric-onelake-catalog/ba-p/4573422",
-      "published": "2026-11-16T13:38:38+00:00",
-      "summary": "Paul Singh: PaulSingh and Rafia Aqil: Rafia_Aqil What is changing, What is available today, and How to transition without losing GOVERNANCE outcomes! Microsoft's data governance story is moving closer to the data. In Microsoft Fabric, the OneLake catalog is now the primary experience for...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
-    },
-    {
       "title": "File Explorer \"Can't find the specified file\" on folder creation/rename (Build 26300.9974)",
       "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/file-explorer-quot-can-t-find-the-specified-file-quot-on-folder/m-p/4573695#M45437",
       "published": "2026-11-16T09:34:45+00:00",
@@ -5431,18 +5587,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Intune"
-    },
-    {
-      "title": "Deploying an AI Application on Azure Container Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/deploying-an-ai-application-on-azure-container-apps/ba-p/4572612",
-      "published": "2026-11-15T09:51:38+00:00",
-      "summary": "AI applications often start as prototypes running locally on a developer’s machine. A Streamlit application may work perfectly in a development environment, but making it accessible to users introduces a different set of infrastructure and operational considerations. From an infrastructure...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Devi_Priya",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
     }
   ]
 }
