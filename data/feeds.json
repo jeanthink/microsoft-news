@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T17:13:28.264995+00:00",
-  "totalArticles": 346,
+  "lastUpdated": "2026-12-19T16:22:20.429332+00:00",
+  "totalArticles": 328,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,66 @@
   },
   "articles": [
     {
+      "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops/ba-p/4583731",
+      "published": "2026-12-19T00:03:16+00:00",
+      "summary": "Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for you and keeps it fresh every day. FinOps (short for \"financial operations\")...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "puneetguptams",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
+    },
+    {
+      "title": "Microsoft 365 restoration",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/microsoft-365-restoration/m-p/4583715#M60545",
+      "published": "2026-12-18T20:38:30+00:00",
+      "summary": "Hello, Since I routed my domain name throught Google Workspace and used the \"onmicrosoft.com\" domain i've not been able to retore my subscription, for some reason there doesn't seem to be an easy \"renew\" button and I'm left without my former inbox...I would like actually to reroute my domain back...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "Monica Williams",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "published": "2026-12-18T19:18:01+00:00",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "published": "2026-12-18T19:13:01+00:00",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Gemini Helium in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "published": "2026-12-18T18:58:43+00:00",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
       "title": "Accelerating the transition to stronger cryptography",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
       "published": "2026-12-18T17:00:00+00:00",
@@ -465,6 +525,18 @@
       "product": "Microsoft Security"
     },
     {
+      "title": "Before you upload a Win32 app: prove install, detection and uninstall in Windows Sandbox",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/before-you-upload-a-win32-app-prove-install-detection-and/m-p/4583420#M23895",
+      "published": "2026-12-17T21:02:29+00:00",
+      "summary": "An installer that exits 0 is not a tested Win32 package. Intune runs your install command and then asks a detection rule whether the app is there. Either half can be wrong on its own, and the uninstall is a third thing that usually gets no test at all.Windows Sandbox gives you a throwaway machine...",
+      "blog": "Microsoft Intune",
+      "blogId": "microsoft-intune",
+      "author": "brycesanders",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Intune"
+    },
+    {
       "title": "Rerun checks and manage reviews from pull request Overview",
       "link": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
       "published": "2026-12-17T20:17:50+00:00",
@@ -597,18 +669,6 @@
       "product": "Microsoft Fabric"
     },
     {
-      "title": "Secret risk assessments now show enterprise public leaks",
-      "link": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
-      "published": "2026-12-17T16:46:51+00:00",
-      "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is… The post Secret risk assessments now show enterprise public leaks appeared first on The GitHub...",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "Pause Screen Function on Teams",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/pause-screen-function-on-teams/m-p/4583360#M145598",
       "published": "2026-12-17T16:38:29+00:00",
@@ -619,18 +679,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft Teams"
-    },
-    {
-      "title": "GitHub Code Quality checks billing before you enable it",
-      "link": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
-      "published": "2026-12-17T16:20:31+00:00",
-      "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi… The post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "A Closed Loop Is Not Enough: The 3+2 Architecture for Agentic Network Operations",
@@ -715,18 +763,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
-    },
-    {
-      "title": "GitHub Copilot is now generally available in Xcode",
-      "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-      "published": "2026-12-17T01:09:56+00:00",
-      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Planning your IPv6 journey on Azure",
@@ -2577,18 +2613,6 @@
       "product": "Azure Infrastructure"
     },
     {
-      "title": "I can’t open word document via OneNote",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/i-can-t-open-word-document-via-onenote/m-p/4579553#M60464",
-      "published": "2026-12-05T17:30:29+00:00",
-      "summary": "Hi there! I have OneNote on my iPad where I take my notes for studies. I attach there .pptx, .pdf and .doc documents also and work with them. Everything was working fine, but suddenly when I tried to open a Word document it redirected me to Safari to app.adjust.com and pop-up window for downloading...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "JirkaH",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "What's new in Microsoft Entra: December 2026",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459",
       "published": "2026-12-04T20:49:59+00:00",
@@ -4195,246 +4219,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "FinOps"
-    },
-    {
-      "title": "Surviving the Storage Apocalypse with Everpure Cloud Azure Native",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/surviving-the-storage-apocalypse-with-everpure-cloud-azure/ba-p/4573036",
-      "published": "2026-11-19T14:30:00+00:00",
-      "summary": "Unless you have spent the last two years in a cave without Internet access or television, you know firsthand how impactful AI has been on every aspect of our industry and society in general. One of the impacts that has gained traction in Industry articles, blogs, and newsletters is the impact that...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "karautenMSFT",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
-    },
-    {
-      "title": "Modernizing On-premises Backup to Cyber Resilience with Rubrik and Azure Storage",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/modernizing-on-premises-backup-to-cyber-resilience-with-rubrik/ba-p/4573035",
-      "published": "2026-11-19T14:15:00+00:00",
-      "summary": "Unless you have spent the last two years in a cave without Internet access or television, you know firsthand how impactful AI has been on every aspect of our industry and society in general. One of the impacts that has gained traction in Industry articles, blogs, and newsletters is the impact that...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "karautenMSFT",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
-    },
-    {
-      "title": "Stop Paying More for Legacy Scale-Out NAS. Modernize to Azure with Qumulo.",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/stop-paying-more-for-legacy-scale-out-nas-modernize-to-azure/ba-p/4573030",
-      "published": "2026-11-19T14:00:00+00:00",
-      "summary": "Move petabytes of enterprise file data to Azure without a big-bang migration and without moving every workload. Unless you have spent the last two years in a cave without Internet access or television, you know firsthand how impactful AI has been on every aspect of our industry and society in...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "karautenMSFT",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
-    },
-    {
-      "title": "From ChatOps to Agentic Ops: What MCP Changes—and What It Doesn’t",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-chatops-to-agentic-ops-what-mcp-changes-and-what-it-doesn-t/ba-p/4574810",
-      "published": "2026-11-19T13:28:17+00:00",
-      "summary": "Most teams already run a form of ChatOps today. During incidents or change windows, people jump into chat, run known commands, check dashboards, and coordinate in real time. It works because it centralizes communication and keeps operational actions visible. But the model has a ceiling. Modern...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "abhilashasr",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Photos Not Working",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/photos-not-working/m-p/4574782#M45447",
-      "published": "2026-11-19T12:26:52+00:00",
-      "summary": "After updating Windows the Photos app, it cannot be found on the PC, and it cannot be launched from the Store. I had the app on my computer, but now it’s nowhere to be found. In the Store, it shows asThe application isn't even in the list of installed apps in Settings.I had it installed, so it...",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "HAFISKA1411",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
-    },
-    {
-      "title": "From Events to Decisions: Real-Time Logistics with Microsoft Fabric and Microsoft-Decision-1.1",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-events-to-decisions-real-time-logistics-with-microsoft/ba-p/4574666",
-      "published": "2026-11-19T09:44:55+00:00",
-      "summary": "In logistics, every single shipment carries inherent risks. When delivery timelines are tied to contractual outcomes, or regulatory implications, that adds to the complexity of how the shipment provider should handle it. Often, such agencies implement rule-based systems to deal with cases that...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Dipankan",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Analytics"
-    },
-    {
-      "title": "Citrix DaaS™ Profiles Flex: Profiles that outlive the desktop",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/citrix-daas-profiles-flex-profiles-that-outlive-the-desktop/ba-p/4574224",
-      "published": "2026-11-19T05:27:25+00:00",
-      "summary": "Desktops are temporary, but a user's work shouldn't be. Virtual desktops are routinely reassigned, reimaged, and reprovisioned, yet users still expect their settings, files, and personalized experience to be there every time they sign in. Citrix DaaS Profiles Flex, an add-on to Citrix DaaS Flex,...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "Vybava_Ramadoss",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
-    },
-    {
-      "title": "What your Service Bus messages can tell you about your business",
-      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/what-your-service-bus-messages-can-tell-you-about-your-business/ba-p/4574630",
-      "published": "2026-11-19T02:19:54+00:00",
-      "summary": "Which business decisions could benefit from the information already moving through your applications? The messages exchanged through Azure Service Bus can carry details that matter beyond the application receiving them. Connecting Service Bus to Microsoft Fabric lets you analyze those details...",
-      "blog": "Messaging on Azure",
-      "blogId": "messagingonazureblog",
-      "author": "EldertGrootenboer",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Messaging"
-    },
-    {
-      "title": "Beyond the pilot: Scaling Azure SRE Agent across your enterprise",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/beyond-the-pilot-scaling-azure-sre-agent-across-your-enterprise/ba-p/4573349",
-      "published": "2026-11-19T00:08:29+00:00",
-      "summary": "For organizations modernizing with AI, deploying a successful first agent is only the beginning. The real test is moving from a pilot into the core workflows that keep the business running, such as incident response, change management, and on-call operations. That shift brings new questions into...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Cary_Chai",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
-    },
-    {
-      "title": "Protect Your AI Models and Data at Edge: Confidential Computing on Azure Local",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/protect-your-ai-models-and-data-at-edge-confidential-computing/ba-p/4572241",
-      "published": "2026-11-18T23:14:14+00:00",
-      "summary": "AI is no longer confined to the cloud. It's running on factory floors, in hospitals, at energy sites and in sovereign datacenters, often on hardware far from an Azure region. That's exactly where your most valuable assets, your AI models and your data, need protection the most. At Microsoft Ignite,...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Dona_Mukherjee",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Arc"
-    },
-    {
-      "title": "Skills over MCP are now available in VS Code",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/skills-over-mcp-are-now-available-in-vs-code/ba-p/4574580",
-      "published": "2026-11-18T22:41:23+00:00",
-      "summary": "VS Code 1.147+ can now load agent skills straight from an MCP server! If your team runs an MCP server, you can ship skills from the same server as your tools, so every agent reads the same copy and gets updates the moment you deploy. Those skills can help models use your tools optimally and equip...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "Pamela_Fox",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Community"
-    },
-    {
-      "title": "Sending From Email Aliases – General Availability",
-      "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/sending-from-email-aliases-general-availability/ba-p/4562543",
-      "published": "2026-11-18T21:11:05+00:00",
-      "summary": "Today we are announcing the General Availability (GA) of Sending from Aliases for Exchange Online. This was a highly requested feature that now empowers users to send emails from any alias (proxy address) associated with their mailbox, not just their primary SMTP address. Read on to learn how it...",
-      "blog": "Exchange Team Blog",
-      "blogId": "Exchange",
-      "author": "The_Exchange_Team",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Exchange"
-    },
-    {
-      "title": "Join us in using AI Workflow Preview Feature in Microsoft Planetary Computer Pro",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-in-using-ai-workflow-preview-feature-in-microsoft/ba-p/4571817",
-      "published": "2026-11-18T20:56:36+00:00",
-      "summary": "The adoption of models continues to grow across industries. As highlighted in a prior blog post, we’ve released a range of geospatial AI models designed to extract valuable insights from satellite imagery. While these models are accessible through Microsoft Foundry, operationalizing these models...",
-      "blog": "Planetary Computer",
-      "blogId": "microsoft-planetary-computer-blog",
-      "author": "nelsontam",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Planetary Computer"
-    },
-    {
-      "title": "Inside the architecture: How connectors work with Azure Functions",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/inside-the-architecture-how-connectors-work-with-azure-functions/ba-p/4573939",
-      "published": "2026-11-18T20:43:32+00:00",
-      "summary": "Say you run a shared support inbox. Each time a customer writes in, you want a function to read the email, pick out the important parts, and post a summary in your team's Teams channel. The business logic might be twenty lines. The rest is authorization, change detection, event delivery, and a...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "swapnil_nagar",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Lantern: agentic AI for records and provenance on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/lantern-agentic-ai-for-records-and-provenance-on-azure/ba-p/4572947",
-      "published": "2026-11-18T20:41:36+00:00",
-      "summary": "Author: Warren Kahn, Senior Solution Engineer, MicrosoftVersion: 3.5.10, 12 November 2026Written for: Architects and technical leaders at museums, libraries and archives, auction houses, banks, land registries and manufacturers with product passports, and the partners who build for themReading...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "WarrenZA",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Enable and manage Gateway API on Azure Portal",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/enable-and-manage-gateway-api-on-azure-portal/ba-p/4574567",
-      "published": "2026-11-18T20:32:19+00:00",
-      "summary": "Gateway API is the long-term Kubernetes standard for ingress and L7 traffic management. Compared with the traditional Ingress resource, Gateway API separates infrastructure entry points from routing configuration, giving platform and application teams clearer ownership boundaries and a more...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "mjranda",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
-    },
-    {
-      "title": "Advancing agentic operations on Azure at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/advancing-agentic-operations-on-azure-at-ignite-2026/ba-p/4573831",
-      "published": "2026-11-18T20:04:49+00:00",
-      "summary": "AI is fundamentally changing what IT teams operate in the cloud and how they operate it. As organizations put more AI agents to work, IT teams face two challenges. They need to manage workloads that behave differently from traditional applications while finding better ways to keep systems they...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Brendan Burns",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Announcing HL7 General Availability and MLLP Connector Public Preview in Azure Logic Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-hl7-general-availability-and-mllp-connector-public/ba-p/4574174",
-      "published": "2026-11-18T19:29:18+00:00",
-      "summary": "Healthcare organizations run on HL7 v2.x. Admissions, lab results, orders and billing still move between EHR, LIS, RIS and HIS systems as pipe-delimited messages over long-lived TCP connections, and many of those interfaces have been running on BizTalk Server and the BizTalk Accelerator for HL7...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "hcamposu",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "Join us for the GeoStats preview in Microsoft Planetary Computer Pro",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-for-the-geostats-preview-in-microsoft-planetary-computer/ba-p/4573856",
-      "published": "2026-11-18T19:02:15+00:00",
-      "summary": "An agricultural lender monitoring a portfolio of farms wants a weekly view of vegetation conditions so its risk team can identify fields that need attention. Satellite imagery contains that signal, but reviewing imagery field by field does not scale. Turning millions of raster pixels into...",
-      "blog": "Planetary Computer",
-      "blogId": "microsoft-planetary-computer-blog",
-      "author": "BrentEHarris",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Planetary Computer"
-    },
-    {
-      "title": "Announcing preview of new Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-preview-of-new-azure-dh-ehasv8-vms-based-on-6th-gen/ba-p/4573295",
-      "published": "2026-11-18T18:06:46+00:00",
-      "summary": "We are excited to announce the preview of the new Azure DHasv8, DHalsv8 and EHasv8-series virtual machines (VMs), powered by 6th Generation AMD EPYC™ (“Venice”) processors. Designed for the next generation of cloud applications, these VMs deliver expanded compute and memory scalability, enhanced...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "ArpitaChatterjee",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Compute"
     }
   ]
 }
