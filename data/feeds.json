@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T16:37:09.237562+00:00",
-  "totalArticles": 315,
+  "lastUpdated": "2026-12-21T20:40:28.466240+00:00",
+  "totalArticles": 308,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,102 @@
   },
   "articles": [
     {
+      "title": "Issue timeline preview on by default and draft issue status",
+      "link": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "published": "2026-12-21T18:07:50+00:00",
+      "summary": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Highlights from Git 2.98",
+      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published": "2026-12-21T17:30:16+00:00",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Elijah Newren",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+      "published": "2026-12-21T16:48:41+00:00",
+      "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Microsoft Security Research",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Ashley Wolf",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "published": "2026-12-21T14:43:59+00:00",
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Inside Azure Linux 4: how we approach security from source to runtime",
+      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/inside-azure-linux-4-how-we-approach-security-from-source-to/ba-p/4562521",
+      "published": "2026-12-21T11:09:17+00:00",
+      "summary": "Azure Linux 4 is generally available. We build, test, sign, and service its operating system packages. On a general-purpose virtual machine (VM), you decide which services are reachable, what activity to audit, and when to apply updates. From upstream source to a running, serviced system. View the...",
+      "blog": "Linux & Open Source",
+      "blogId": "linuxandopensourceblog",
+      "author": "pallakatos",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Linux on Azure"
+    },
+    {
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "published": "2026-12-21T08:46:08+00:00",
+      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "AS2 messages using a Premium integration account and private access to KeyVault",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/as2-messages-using-a-premium-integration-account-and-private/ba-p/4583742",
+      "published": "2026-12-21T03:30:09+00:00",
+      "summary": "Why this matters B2B teams that exchange AS2 messages usually want two things: Messages signed with a private certificate whose private key never leaves Azure Key Vault. A locked-down network: Key Vault with public access disabled, and workflows that reach their B2B artifacts over a private...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "praveensri",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Integration"
+    },
+    {
       "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492",
       "published": "2026-12-19T21:07:20+00:00",
@@ -513,18 +609,6 @@
       "product": "GitHub"
     },
     {
-      "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-      "published": "2026-12-17T21:38:38+00:00",
-      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub...",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "How Project Hyenas found a missing reference in ksmbd",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
       "published": "2026-12-17T21:07:16+00:00",
@@ -547,18 +631,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Intune"
-    },
-    {
-      "title": "Rerun checks and manage reviews from pull request Overview",
-      "link": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
-      "published": "2026-12-17T20:17:50+00:00",
-      "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. The post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Ignite 2026: What’s new in endpoint security",
@@ -655,18 +727,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
-    },
-    {
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "published": "2026-12-17T17:45:23+00:00",
-      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Plan your Fabric governance architecture with policies (Preview)",
@@ -955,18 +1015,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
-    },
-    {
-      "title": "Inside Azure Linux 4: how we approach security from source to runtime",
-      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/inside-azure-linux-4-how-we-approach-security-from-source-to/ba-p/4562521",
-      "published": "2026-12-16T13:15:15+00:00",
-      "summary": "Azure Linux 4 is generally available. We build, test, sign, and service its operating system packages. On a general-purpose virtual machine (VM), you decide which services are reachable, what activity to audit, and when to apply updates. From upstream source to a running, serviced system. View the...",
-      "blog": "Linux & Open Source",
-      "blogId": "linuxandopensourceblog",
-      "author": "pallakatos",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Linux on Azure"
     },
     {
       "title": "Teams Sections Limited to 50",
@@ -1761,6 +1809,18 @@
       "product": "Azure App Service"
     },
     {
+      "title": "Why have to manually relog into Office365 even though I told it to remember me?",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/why-have-to-manually-relog-into-office365-even-though-i-told-it/m-p/4581162#M60489",
+      "published": "2026-12-10T22:52:09+00:00",
+      "summary": "I use USC.edu NetID, with Duo Mobile app's 3 digits # codes to approve, to log into https://www.usc.edu/office365 web site for its e-mails, Calendar, MS Teams, etc. I tell Chrome to always remember my login so I don't have to keep manually logging in with its Duo Mobile's iPhone iOS app's approval....",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "AntDude",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
       "title": "Released: December 2026 Exchange Server Security Updates",
       "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442",
       "published": "2026-12-10T22:11:45+00:00",
@@ -2157,30 +2217,6 @@
       "product": ".NET"
     },
     {
-      "title": "Secure your repository in two minutes with gh secure",
-      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "published": "2026-12-08T20:06:26+00:00",
-      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Xavier René-Corail",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "ClickFix campaign targets crypto users with AI coding agent",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-      "published": "2026-12-08T19:31:32+00:00",
-      "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security...",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Microsoft Security Research",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
-    },
-    {
       "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
       "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
       "published": "2026-12-08T18:00:00+00:00",
@@ -2409,18 +2445,6 @@
       "product": "Azure AI Foundry"
     },
     {
-      "title": "Locked out of business account & can't pay invoice",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/locked-out-of-business-account-can-t-pay-invoice/m-p/4580060#M60469",
-      "published": "2026-12-07T20:53:34+00:00",
-      "summary": "I am locked out of my business account and am getting emails that I have an unpaid invoice. My credit card was hacked and I got a new one but, since I can't logon, I can't update the credit card. Every time I call the support number they cut me off.",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "TomBenjey",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "More precise scanning, simpler protection: What’s new in Microsoft Defender for Storage",
       "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/more-precise-scanning-simpler-protection-what-s-new-in-microsoft/ba-p/4579978",
       "published": "2026-12-07T20:26:19+00:00",
@@ -2515,18 +2539,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Integration"
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "published": "2026-12-07T16:54:29+00:00",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The...",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "GitHub Staff",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Unity Catalog Meets OneLake:A Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents",
@@ -3964,102 +3976,6 @@
       "blog": "Windows Insider",
       "blogId": "WindowsInsiderProgram",
       "author": "Turikurit",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
-    },
-    {
-      "title": "Hosted agents in your own virtual network: five checks when the Agents page times out",
-      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup/",
-      "published": "2026-11-21T18:12:21+00:00",
-      "summary": "The five questions teams ask most when they run hosted agents in their own virtual network: which subnet is the agent subnet, why listing agents times out, why a TLS-inspecting firewall still breaks after you add your CA, how peered VNets and DNS fit, and why a subnet stays in use after you delete...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Muzz Imam",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure AI Foundry"
-    },
-    {
-      "title": "Implement Virtual WAN Secure Hub with Customer-Owned Public IPs for Firewall using AVM",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/implement-virtual-wan-secure-hub-with-customer-owned-public-ips/ba-p/4575390",
-      "published": "2026-11-21T10:27:54+00:00",
-      "summary": "Azure Virtual WAN provides a managed networking architecture that simplifies connectivity between virtual networks, branch locations, VPN connections, and ExpressRoute connections. At the centre of this architecture is the Virtual Hub, which provides managed connectivity and routing. When Azure...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Seema_gupta",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Azure API Management Premium v2 now supports private CNAME records",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-premium-v2-now-supports-private-cname/ba-p/4575312",
-      "published": "2026-11-20T22:33:28+00:00",
-      "summary": "We’re excited to announce support for private CNAME records in Azure API Management Premium v2, providing greater flexibility for customers deploying API gateways in private network environments. Organizations increasingly rely on private networking to securely expose APIs to internal applications,...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "How to Chunk Documents in Azure SQL Database for RAG",
-      "link": "https://devblogs.microsoft.com/azure-sql/how-to-chunk-documents-in-azure-sql-database-for-rag/",
-      "published": "2026-11-20T22:23:17+00:00",
-      "summary": "Quick answer Azure SQL Database can split text into fixed-size chunks using AI_GENERATE_CHUNKS, with the OVERLAP percentage controlling repeated text between chunks. Store embeddings generated through an external Azure OpenAI endpoint in VECTOR columns, then retrieve passages with VECTOR_DISTANCE...",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Dhruv Malik",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure SQL"
-    },
-    {
-      "title": "Advancing confidential computing with Intel TDX: more performance, more resiliency",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/advancing-confidential-computing-with-intel-tdx-more-performance/ba-p/4572307",
-      "published": "2026-11-20T20:42:21+00:00",
-      "summary": "Authored with Simran Parkhe, Nati Alayev, Sarah Stephenson Introduction Today at Ignite, we presented an industry-first demonstration of TEE Device Interface Security Protocol (TDISP) with Azure Boost, showcasing up to 400 Gbps of network bandwidth. We also released improvements across our...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "michamcr",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Confidential Computing"
-    },
-    {
-      "title": "Copilot Code Reviews for Azure Repos is generally available",
-      "link": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
-      "published": "2026-11-20T18:41:47+00:00",
-      "summary": "Copilot Code Review for Azure Repos is now generally available. Use GitHub Copilot to review pull requests, identify issues, and suggest code changes. The post Copilot Code Reviews for Azure Repos is generally available appeared first on Azure DevOps Blog.",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Dan Hellem",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Azure DevOps"
-    },
-    {
-      "title": "AI is Changing the Cross-Platform Decision Matrix",
-      "link": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/",
-      "published": "2026-11-20T18:00:00+00:00",
-      "summary": "AI agents rebuilt a .NET MAUI app with platform UI in days. See what that cost to build, what it costs to maintain, and what changed at runtime, so you can weigh the same choice for your app. The post AI is Changing the Cross-Platform Decision Matrix appeared first on .NET Blog.",
-      "blog": ".NET Blog",
-      "blogId": "dotnetblog",
-      "author": "David Ortinau",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": ".NET"
-    },
-    {
-      "title": "Lock Screen Custom wallpaper from folder",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/lock-screen-custom-wallpaper-from-folder/m-p/4575261#M45463",
-      "published": "2026-11-20T17:54:04+00:00",
-      "summary": "I am not able to set custom wallpaper(slideshow) on lock screen form a folder , but same folder i use for inside is working.My Windows : version dev os build 29708.1003 Thank you for your help",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "sangwan_nitish",
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Windows"
