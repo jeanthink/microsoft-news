@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T20:40:28.466240+00:00",
-  "totalArticles": 308,
+  "lastUpdated": "2026-12-22T18:36:33.108733+00:00",
+  "totalArticles": 317,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,102 @@
   },
   "articles": [
     {
+      "title": "Secret scanning adds a detector for Confluent",
+      "link": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "published": "2026-12-22T17:07:53+00:00",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Public monitoring adds alerts for generic patterns",
+      "link": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "published": "2026-12-22T17:03:34+00:00",
+      "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Tobias Tschuemperlin",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "published": "2026-12-22T02:00:00+00:00",
+      "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Ron Pessner",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Email notification fixes on github.com",
+      "link": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "published": "2026-12-21T22:29:48+00:00",
+      "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "published": "2026-12-21T22:00:36+00:00",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "Azure Functions Hosted Skills, Meet The Squish",
+      "link": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+      "published": "2026-12-21T20:00:00+00:00",
+      "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic.",
+      "blog": "Microsoft Developers Blog",
+      "blogId": "msdevblog",
+      "author": "Matt Soucoup",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Microsoft Dev"
+    },
+    {
+      "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
+      "published": "2026-12-21T18:07:59+00:00",
+      "summary": "Welcome to Part 1 of our holiday how-to series. First up: enforce least-privilege access. Year-end brings role changes, new projects, and contractors rolling off. Each change means a ticket and a manual grant, and old access often never gets removed. Microsoft's 2026 Secure Access report found 24%...",
+      "blog": "Microsoft Entra",
+      "blogId": "microsoft-entra-blog",
+      "author": "Yash_Singh",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Entra"
+    },
+    {
       "title": "Issue timeline preview on by default and draft issue status",
       "link": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
       "published": "2026-12-21T18:07:50+00:00",
@@ -295,6 +391,30 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
+    },
+    {
+      "title": "QR scanning, photo effects, and live filters in CameraView v9",
+      "link": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+      "published": "2026-12-21T18:05:00+00:00",
+      "summary": "Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog.",
+      "blog": ".NET Blog",
+      "blogId": "dotnetblog",
+      "author": "Shaun Lawrence",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": ".NET"
+    },
+    {
+      "title": "Secure by design: Share smart, govern with confidence with SharePoint Embedded – Part 3",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-share-smart-govern-with-confidence-with-sharepoint-embedded-part-3/",
+      "published": "2026-12-21T18:00:26+00:00",
+      "summary": "With this three-part series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside your own Microsoft 365 tenant, under your policies, your identities and your audit log. We take you through the full path: container types,...",
+      "blog": "Microsoft 365 Developer Blog",
+      "blogId": "m365devblog",
+      "author": "Steve Pucelik, Marc Windle",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
     },
     {
       "title": "Highlights from Git 2.98",
@@ -309,13 +429,25 @@
       "product": "GitHub"
     },
     {
+      "title": "Best practices: Hunt for data loss prevention behaviors in Microsoft Defender",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838",
+      "published": "2026-12-21T17:00:00+00:00",
+      "summary": "Co-author: Michal Ling Security teams receive an abundance of signals. Triaging those signals to understand which activity requires immediate attention, which provides useful context, and where analysts should focus first is the challenge. DLP signals add essential visibility into how sensitive...",
+      "blog": "Microsoft Defender XDR",
+      "blogId": "MicrosoftThreatProtectionBlog",
+      "author": "RyanSmithMSFT",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Defender XDR"
+    },
+    {
       "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
       "published": "2026-12-21T16:48:41+00:00",
       "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft...",
       "blog": "Microsoft Security DevBlog",
       "blogId": "securitydevblog",
-      "author": "Microsoft Security Research",
+      "author": "Andres Ramos",
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Security"
@@ -405,6 +537,30 @@
       "product": "Azure App Service"
     },
     {
+      "title": "Disable Preview Features on the Foundry Project API",
+      "link": "https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/",
+      "published": "2026-12-18T23:55:03+00:00",
+      "summary": "Microsoft Foundry resource administrators can now block preview calls to the Foundry project API. For teams that need to keep production or regulated workloads on GA capabilities, hiding previews in the portal isn’t enough. Applications can still call preview APIs through SDKs, REST clients, or...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Dan Taylor",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure AI Foundry"
+    },
+    {
+      "title": "Making Plural Words Singular in T-SQL",
+      "link": "https://devblogs.microsoft.com/azure-sql/tsql-singularize/",
+      "published": "2026-12-18T21:28:36+00:00",
+      "summary": "I wanted database in a job description to match databases on a résumé. That one little s led to a 160-line T-SQL function and a few surprises about English. The post Making Plural Words Singular in T-SQL appeared first on Azure SQL Dev Corner.",
+      "blog": "Azure SQL Dev Corner",
+      "blogId": "azuresqlblog",
+      "author": "Jerry Nixon",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure SQL"
+    },
+    {
       "title": "Microsoft 365 restoration",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365/microsoft-365-restoration/m-p/4583715#M60545",
       "published": "2026-12-18T20:38:30+00:00",
@@ -489,18 +645,6 @@
       "product": "GitHub"
     },
     {
-      "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "Welcome to Part 1 of our holiday how-to series. First up: enforce least-privilege access. Year-end brings role changes, new projects, and contractors rolling off. Each change means a ticket and a manual grant, and old access often never gets removed. Microsoft's 2026 Secure Access report found 24%...",
-      "blog": "Microsoft Entra",
-      "blogId": "microsoft-entra-blog",
-      "author": "Yash_Singh",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Entra"
-    },
-    {
       "title": "On-premises data gateway December 2026 release",
       "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
       "published": "2026-12-18T15:00:00+00:00",
@@ -511,30 +655,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Microsoft Fabric"
-    },
-    {
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "link": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "published": "2026-12-18T13:37:18+00:00",
-      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "Separate policy for Copilot in GitHub Mobile",
-      "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "published": "2026-12-18T13:32:36+00:00",
-      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "LinkedIn Content Removed from Microsoft 365 User Profile Card",
@@ -573,30 +693,6 @@
       "product": "Azure App Service"
     },
     {
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "published": "2026-12-18T00:58:37+00:00",
-      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "GitHub Copilot app versions now available in the usage metrics API",
-      "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-      "published": "2026-12-18T00:46:43+00:00",
-      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
       "published": "2026-12-17T23:34:10+00:00",
@@ -607,6 +703,42 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "GitHub"
+    },
+    {
+      "title": "When your next development project can’t wait",
+      "link": "https://devblogs.microsoft.com/visualstudio/when-your-next-development-project-cant-wait/",
+      "published": "2026-12-17T23:30:25+00:00",
+      "summary": "It’s late Thursday afternoon when a colleague asks if you can investigate a proposed application enhancement before Monday’s project meeting. You know the codebase well, have a few ideas you’d like to further examine, and could probably put together a proof of concept in just a few hours. But your...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "James Rempt",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Visual Studio"
+    },
+    {
+      "title": "Announcing database branching for the Azure Cosmos DB Emulator in public preview!",
+      "link": "https://devblogs.microsoft.com/cosmosdb/announcing-database-branching-for-the-azure-cosmos-db-emulator-in-public-preview/",
+      "published": "2026-12-17T21:20:42+00:00",
+      "summary": "In AI Agents: Meet the Azure Cosmos DB vNext Emulator, we looked at how a coding agent can start the emulator, load some data and test its changes. What happens when you have two agents working on the same application at the same time? Suppose you ask one agent to apply a 10% discount to […] The...",
+      "blog": "Azure Cosmos DB Blog",
+      "blogId": "cosmosdbblog",
+      "author": "Theo van Kraay",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure Cosmos DB"
+    },
+    {
+      "title": "Announcing TypeScript 7.1",
+      "link": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "published": "2026-12-17T21:19:39+00:00",
+      "summary": "Today we’re excited to announce the release of TypeScript 7.1! If you’re not familiar with TypeScript, it’s a language that builds on JavaScript by adding syntax for types. Using TypeScript’s compiler and type-checker (tsc) allows you to catch bugs early by checking your code for common issues like...",
+      "blog": "TypeScript Blog",
+      "blogId": "typescriptblog",
+      "author": "Daniel Rosenwasser",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "TypeScript"
     },
     {
       "title": "How Project Hyenas found a missing reference in ksmbd",
@@ -631,6 +763,18 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Intune"
+    },
+    {
+      "title": "Containers without Docker Desktop: Podman, WSLc, and Aspire",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-containers-without-docker/",
+      "published": "2026-12-17T21:00:00+00:00",
+      "summary": "You don't need Docker Desktop to run containers. Learn how Podman and WSL containers (WSLc) compare, how to use either one to build containerized apps with Aspire, and how the Aspire dashboard and CLI fill the tooling gap. The post Containers without Docker Desktop: Podman, WSLc, and Aspire...",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "James Newton-King",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": ".NET Aspire"
     },
     {
       "title": "Ignite 2026: What’s new in endpoint security",
@@ -693,6 +837,30 @@
       "product": "Microsoft Fabric"
     },
     {
+      "title": "Hyperscale legacy pricing has ended: all provisioned databases now use current pricing",
+      "link": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/",
+      "published": "2026-12-17T18:53:03+00:00",
+      "summary": "In November 2023, we announced lower, simplified pricing for Azure SQL Database Hyperscale. As part of that change, Hyperscale single databases with provisioned compute created before December 15, 2023 kept their legacy rates for up to three years. That period ended on December 14, 2026. As of...",
+      "blog": "Azure SQL Dev Corner",
+      "blogId": "azuresqlblog",
+      "author": "Anna Hoffman",
+      "solutionArea": "AIBS",
+      "billingType": "PAYGO",
+      "product": "Azure SQL"
+    },
+    {
+      "title": "Upcoming security change to Microsoft Graph PowerShell interactive sign-in",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/",
+      "published": "2026-12-17T18:31:52+00:00",
+      "summary": "Microsoft is strengthening browser-based interactive sign-in for the default Microsoft Graph PowerShell application. Starting February 23, 2027, we will require a secure browser response that restricts authorization codes from being returned in localhost URL query strings. If you use Microsoft...",
+      "blog": "Microsoft 365 Developer Blog",
+      "blogId": "m365devblog",
+      "author": "Gavin Barron, Fei Guo",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
       "title": "moving mail to Outlook pst file",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365/moving-mail-to-outlook-pst-file/m-p/4583397#M60536",
       "published": "2026-12-17T18:13:08+00:00",
@@ -715,6 +883,18 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure HPC"
+    },
+    {
+      "title": "What’s new for AI in .NET 11",
+      "link": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+      "published": "2026-12-17T18:05:00+00:00",
+      "summary": "The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP. The post What’s new for AI in .NET 11 appeared first on .NET Blog.",
+      "blog": ".NET Blog",
+      "blogId": "dotnetblog",
+      "author": "Luis Quintanilla",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": ".NET"
     },
     {
       "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
@@ -1389,10 +1569,10 @@
       "product": "Azure Analytics"
     },
     {
-      "title": "Foundry Local and ONNX Runtime repository update",
+      "title": "Foundry Local, ONNX Runtime, and Olive repository update",
       "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
       "published": "2026-12-15T02:05:21+00:00",
-      "summary": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local and ONNX Runtime repository update appeared first on Microsoft Foundry Blog.",
+      "summary": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local, ONNX Runtime, and Olive repository update appeared first on Microsoft Foundry Blog.",
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Natalie Kershaw, Emma Ning",
@@ -1881,18 +2061,6 @@
       "product": "Microsoft Fabric"
     },
     {
-      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-      "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-      "published": "2026-12-10T20:37:18+00:00",
-      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security...",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Microsoft Security Team",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
-    },
-    {
       "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
       "link": "https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/",
       "published": "2026-12-10T20:00:03+00:00",
@@ -2083,18 +2251,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure App Service"
-    },
-    {
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "published": "2026-12-09T17:01:50+00:00",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub...",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Shilpa Kumari",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "How do I join a scheduled invite MS teams meeting?",
@@ -3489,18 +3645,6 @@
       "product": "Microsoft Dev"
     },
     {
-      "title": "Action required: Update app-only permissions for SharePoint tenant App Catalog writes",
-      "link": "https://devblogs.microsoft.com/microsoft365dev/action-required-update-app-only-permissions-for-sharepoint-tenant-app-catalog-writes/",
-      "published": "2026-11-25T09:01:55+00:00",
-      "summary": "Starting January 31, 2027, app-only solutions that write to the SharePoint tenant App Catalog will require the SharePointTenantSettings.ReadWrite.All application permission. Review and update your CI/CD pipelines, unattended scripts, and other automated deployment processes before the deadline. The...",
-      "blog": "Microsoft 365 Developer Blog",
-      "blogId": "m365devblog",
-      "author": "SharePoint team",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "Measuring Freshness for Web Grounding",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/measuring-freshness-for-web-grounding/ba-p/4576396",
       "published": "2026-11-25T05:15:00+00:00",
@@ -3655,18 +3799,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Microsoft Dev"
-    },
-    {
-      "title": "Choose the right document platform for your app: SharePoint Embedded",
-      "link": "https://devblogs.microsoft.com/microsoft365dev/choose-the-right-document-platform-for-your-app-sharepoint-embedded/",
-      "published": "2026-11-24T14:00:41+00:00",
-      "summary": "Choosing a document platform is an architectural decision—not simply a storage decision. SharePoint Embedded is designed for applications that need Microsoft 365-grade file and document capabilities while keeping the user experience, business logic, and navigation inside the application. What...",
-      "blog": "Microsoft 365 Developer Blog",
-      "blogId": "m365devblog",
-      "author": "Steve Pucelik",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
     },
     {
       "title": "Why Autonomous Networks Stall Before Level 4",
@@ -3955,30 +4087,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Community"
-    },
-    {
-      "title": "Rotating credentials in Azure API Management",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/rotating-credentials-in-azure-api-management/ba-p/4575478",
-      "published": "2026-11-22T17:49:19+00:00",
-      "summary": "Credentials covered Subscription keys Named values that contain secrets Backend credentials (headers, query parameters, client certificates) OAuth 2.0 and OpenID Connect client secrets Connection strings (for example, Event Hubs loggers) Credentials written directly into policies How to rotate...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "vladvino",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Integration"
-    },
-    {
-      "title": "Early Windows Insider Pro license (2014-2015) - activation on new PC",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/early-windows-insider-pro-license-2014-2015-activation-on-new-pc/m-p/4575501#M45464",
-      "published": "2026-11-22T05:21:40+00:00",
-      "summary": "Hello, I participated in the Windows Insider Program around 2014-2015 and received digital activation for Windows Pro. My old laptop has been running Windows Pro for years without a separate product key. I now have a new Xiaomi laptop with Windows 11 Pro, but activation fails with error 0xC004F034....",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "Turikurit",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
     }
   ]
 }
