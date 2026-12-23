@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T18:36:33.108733+00:00",
-  "totalArticles": 317,
+  "lastUpdated": "2026-12-23T18:31:16.376871+00:00",
+  "totalArticles": 309,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,102 @@
   },
   "articles": [
     {
+      "title": "Finding inactive licensed users in Graph: why signInActivity is empty and which date to trust",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/finding-inactive-licensed-users-in-graph-why-signinactivity-is/m-p/4584791#M60570",
+      "published": "2026-12-23T10:20:57+00:00",
+      "summary": "A common renewal task: list licensed users who have not signed in for 90 days. The Graph part looks simple and has a few traps.PrerequisitessignInActivity requires a Microsoft Entra ID P1 or P2 license in the tenant and the AuditLog.Read.All permission (plus User.Read.All). Without P1 or P2, do not...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "Ugur_Koc",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Rolling back a bad Intune policy change: what the audit log gives you and what it doesn't",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/rolling-back-a-bad-intune-policy-change-what-the-audit-log-gives/m-p/4584788#M23908",
+      "published": "2026-12-23T10:09:36+00:00",
+      "summary": "A change goes out on a Friday, devices start failing compliance on Monday, and the question is: what did this policy look like last week?Intune has no per-policy version history and no recycle bin, so \"roll back\" really means \"put a saved earlier version back\". Here is what I have found works, and...",
+      "blog": "Microsoft Intune",
+      "blogId": "microsoft-intune",
+      "author": "Ugur_Koc",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Intune"
+    },
+    {
+      "title": "Onboarding Applications to Azure at Scale",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/onboarding-applications-to-azure-at-scale/ba-p/4584160",
+      "published": "2026-12-23T09:45:51+00:00",
+      "summary": "The problem: every new application is a ticket queue In most enterprises, the Azure platform is in good shape. The management groups, policies, hub networking and identity foundation are already in place. The bottleneck shows up later, when application teams start arriving. Each new application...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "AbhishekShaw",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure Infrastructure"
+    },
+    {
+      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+      "published": "2026-12-23T07:49:07+00:00",
+      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
+      "blog": "Azure Network Security",
+      "blogId": "azurenetworksecurityblog",
+      "author": "yuvalpery",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Azure Network Security"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published": "2026-12-23T03:35:12+00:00",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first...",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Vaibhav Krishna",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published": "2026-12-23T02:43:08+00:00",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security DevBlog",
+      "blogId": "securitydevblog",
+      "author": "Himanshu Singh",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Security"
+    },
+    {
+      "title": "The Workaround That Outlived the Problem",
+      "link": "https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/",
+      "published": "2026-12-22T22:30:52+00:00",
+      "summary": "Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "James Rempt",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Visual Studio"
+    },
+    {
+      "title": "Show Whiteboard in Loop component \"Shared locations\"",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/show-whiteboard-in-loop-component-quot-shared-locations-quot/m-p/4584589#M60568",
+      "published": "2026-12-22T19:53:02+00:00",
+      "summary": "When I create a Loop component in Whiteboard and copy it into a Teams chat or an Outlook email, Shared locations lists the Teams chat but not the whiteboard. In Whiteboard, the component header has no Shared locations icon at all.If you find the component in Teams or Outlook, nothing tells you it's...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "JonathanWeaver",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
       "title": "Secret scanning adds a detector for Confluent",
       "link": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
       "published": "2026-12-22T17:07:53+00:00",
@@ -321,6 +417,66 @@
       "product": "GitHub"
     },
     {
+      "title": "Windows Insider Experimental Build 26300.10253 – Snipping Tool installation fails with 0x80073CF9",
+      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/windows-insider-experimental-build-26300-10253-snipping-tool/m-p/4584474#M45615",
+      "published": "2026-12-22T14:19:06+00:00",
+      "summary": "Das Snipping Tool fehlt im Startmenü. Die Installation aus dem Microsoft Store scheitert mit 0x80073CF9, auch in einem neuen lokalen Windows-Konto. Die manuelle Registrierung von Microsoft.ScreenSketch meldet im AppX-Protokoll zusätzlich 0x80070490.Store-Cache leeren, Store-App zurücksetzen,...",
+      "blog": "Windows Insider",
+      "blogId": "WindowsInsiderProgram",
+      "author": "FrankPC",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows"
+    },
+    {
+      "title": "PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG",
+      "link": "https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/",
+      "published": "2026-12-22T11:35:42+00:00",
+      "summary": "PowerToys 0.103 focuses on performance and reliability, with fewer crashes and hangs and a lighter startup, plus a Command Palette tray menu, a redesigned Performance Monitor, Paste as JPG, and a WinUI 3 Workspaces editor. The post PowerToys 0.103 is here: a big reliability push, a Command Palette...",
+      "blog": "Windows Command Line",
+      "blogId": "commandline",
+      "author": "Niels Laute",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Windows Terminal"
+    },
+    {
+      "title": "macOS Intune agent crashes while decrypting large PKG apps",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/macos-intune-agent-crashes-while-decrypting-large-pkg-apps/m-p/4584422#M23901",
+      "published": "2026-12-22T10:03:13+00:00",
+      "summary": "Large Adobe PKG apps that installed successfully before no longer install. The agent (2611.024) downloads the package , starts decryption, then crashes or restarts and downloads it again, in a loop.Intune management agent version : 2611.024",
+      "blog": "Microsoft Intune",
+      "blogId": "microsoft-intune",
+      "author": "DaPrince",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Intune"
+    },
+    {
+      "title": "Excel Always request login",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/excel-always-request-login/m-p/4584405#M60563",
+      "published": "2026-12-22T09:47:49+00:00",
+      "summary": "Whenever I open Microsoft Excel, it asks me to log in to activate the licence – I don’t know what else to do!",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "ctrlaldelight",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
+      "published": "2026-12-22T02:08:20+00:00",
+      "summary": "Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in minutes and operating...",
+      "blog": "Microsoft Defender XDR",
+      "blogId": "MicrosoftThreatProtectionBlog",
+      "author": "AlonRosental",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Defender XDR"
+    },
+    {
       "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
       "published": "2026-12-22T02:00:00+00:00",
@@ -331,6 +487,18 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Security"
+    },
+    {
+      "title": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091",
+      "published": "2026-12-21T23:13:23+00:00",
+      "summary": "Welcome to Part 2 of our holiday how-to series. If you missed it, start with Part 1 on least-privilege access. Start a Microsoft Entra Suite trial to build along over the break. A VPN puts people on the network, not on an app. Once someone connects, whether an employee or an attacker with stolen...",
+      "blog": "Microsoft Entra",
+      "blogId": "microsoft-entra-blog",
+      "author": "lauraviarengo",
+      "solutionArea": "Security",
+      "billingType": "PAYGO",
+      "product": "Microsoft Entra"
     },
     {
       "title": "Email notification fixes on github.com",
@@ -799,30 +967,6 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Azure Network Security"
-    },
-    {
-      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
-      "published": "2026-12-17T19:33:36+00:00",
-      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "yuvalpery",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Azure Network Security"
-    },
-    {
-      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
-      "published": "2026-12-17T19:02:01+00:00",
-      "summary": "Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in minutes and operating...",
-      "blog": "Microsoft Defender XDR",
-      "blogId": "MicrosoftThreatProtectionBlog",
-      "author": "AlonRosental",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Defender XDR"
     },
     {
       "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
@@ -1809,18 +1953,6 @@
       "product": "Azure Compute"
     },
     {
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-      "published": "2026-12-11T21:40:18+00:00",
-      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and...",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Microsoft Security Research",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
-    },
-    {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
       "link": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
       "published": "2026-12-11T17:05:24+00:00",
@@ -1831,18 +1963,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Azure AI Foundry"
-    },
-    {
-      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-      "published": "2026-12-11T17:00:00+00:00",
-      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to...",
-      "blog": "Microsoft Security DevBlog",
-      "blogId": "securitydevblog",
-      "author": "Microsoft Threat Intelligence",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Security"
     },
     {
       "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
@@ -2340,7 +2460,7 @@
       "title": "December patches for Azure DevOps Server",
       "link": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
       "published": "2026-12-09T01:09:05+00:00",
-      "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current...",
+      "summary": "Known issue: We are aware of an issue in Patch 10 affecting live updates in Sprint Taskboards and Kanban Boards. Users may see a “Live updates are not available” message, and changes to boards may not appear automatically. As a temporary workaround, users can refresh the page to see the latest...",
       "blog": "Azure DevOps Blog",
       "blogId": "azuredevops",
       "author": "Gloridel Morales",
@@ -2445,18 +2565,6 @@
       "product": "Microsoft 365"
     },
     {
-      "title": "How I attached Shopify shipping labels to Business Central orders and shipments",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/how-i-attached-shopify-shipping-labels-to-business-central/m-p/4580297#M60473",
-      "published": "2026-12-08T11:33:14+00:00",
-      "summary": "After syncing Shopify orders into Dynamics 365 Business Central, I wanted warehouse staff to find the shipping label on the sales order and still have access to it after posting. I used Power Automate to pick up a PDF from a SharePoint inbox. For example, 1013.pdf matched Shopify order #1013. The...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "rajeshgan",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "How I use GitHub Spec Kit to design Azure Terraform modules: from spec to a tested module factory",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/how-i-use-github-spec-kit-to-design-azure-terraform-modules-from/ba-p/4579963",
       "published": "2026-12-08T10:41:24+00:00",
@@ -2493,18 +2601,6 @@
       "product": "Azure HPC"
     },
     {
-      "title": "Can't activate Microsoft 365 products on 2026 iMac running Golden Gate.",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/can-t-activate-microsoft-365-products-on-2026-imac-running/m-p/4580193#M60471",
-      "published": "2026-12-08T07:20:37+00:00",
-      "summary": "Can't activate Microsoft 365 products on 2026 iMac running golden Gate. Products activate and run fine on Macbook running Tahoe.Auto update doesn't fix the problem, get an error saying the program can't be updated at this time and/or \"An unknown error has occurred. The error code is: 0x0\"... have...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Deverell",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
-    },
-    {
       "title": "Teams Account Locked Out — Sole Admin Cannot Get MFA Code",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/teams-account-locked-out-sole-admin-cannot-get-mfa-code/m-p/4580168#M145575",
       "published": "2026-12-08T06:30:25+00:00",
@@ -2515,18 +2611,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft Teams"
-    },
-    {
-      "title": "Office Add-ins Access Denied in Word and Excel 2021 – Works in Office Online",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/office-add-ins-access-denied-in-word-and-excel-2021-works-in/m-p/4580153#M60470",
-      "published": "2026-12-08T04:57:55+00:00",
-      "summary": "Hello Microsoft Community,I am experiencing an issue with the Office Add-ins catalog in Microsoft Office Home & Student 2021.Whenever I try to access Home → Add-ins → My Add-ins in Microsoft Word or Excel Desktop, I receive the following error:\"Access denied to catalog.\"When I try to launch...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Paskal",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
     },
     {
       "title": "How to Troubleshoot Azure Functions Blob Trigger Issues",
@@ -3907,186 +3991,6 @@
       "solutionArea": "AIBS",
       "billingType": "PAYGO",
       "product": "Planetary Computer"
-    },
-    {
-      "title": "Azure Event Hubs Dedicated: you get the whole cluster",
-      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/azure-event-hubs-dedicated-you-get-the-whole-cluster/ba-p/4576001",
-      "published": "2026-11-23T18:16:00+00:00",
-      "summary": "With Event Hubs Premium, you reserve compute for a namespace. With Dedicated, you reserve the whole cluster. Azure runs it, no other customer uses it, and you decide which of your namespaces share its capacity. Your teams can keep separate namespaces and endpoints without buying compute for each...",
-      "blog": "Messaging on Azure",
-      "blogId": "messagingonazureblog",
-      "author": "ashish-chhabria",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Messaging"
-    },
-    {
-      "title": "Run local models in your .NET apps with Llama on Windows",
-      "link": "https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/",
-      "published": "2026-11-23T18:05:00+00:00",
-      "summary": "Install Llama on Windows from Hugging Face and the llama.cpp team, download an open model, and call it from a .NET 11 C# file-based app. The post Run local models in your .NET apps with Llama on Windows appeared first on .NET Blog.",
-      "blog": ".NET Blog",
-      "blogId": "dotnetblog",
-      "author": "Luis Quintanilla",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": ".NET"
-    },
-    {
-      "title": "New guidance to optimize Git performance in Azure Repos",
-      "link": "https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/",
-      "published": "2026-11-23T18:00:44+00:00",
-      "summary": "Git works well for most development workflows. But a change that seems harmless can make a repository harder to work with. Here are a few examples of how that can happen. Committing binaries directly to your repository Binaries are more likely than source code files to differ a lot between...",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Artur Karachev",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Azure DevOps"
-    },
-    {
-      "title": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/evidence-before-autonomy-designing-multi-agent-battery-passports/ba-p/4575061",
-      "published": "2026-11-23T17:37:56+00:00",
-      "summary": "Author: Dominik Zemp, Microsoft Switzerland, Enterprise Cloud Solution Architect About this article. This article is written from the author's perspective as an Enterprise Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Dominik Zemp",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Who Can See This Record? Designing Reusable Access Control Lists for Azure Microservices",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/who-can-see-this-record-designing-reusable-access-control-lists/ba-p/4575167",
-      "published": "2026-11-23T17:36:03+00:00",
-      "summary": "A user signs in, opens /records/1042, and receives the correct response. Then they change one character in the URL and request /records/1043. The access token is valid. The API gateway accepted it. The user has the expected application role. Yet the response contains somebody else’s data. Nothing...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "ShwethaPunnam",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Expanding regional host pools in Azure Virtual Desktop and the path forward",
-      "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/expanding-regional-host-pools-in-azure-virtual-desktop-and-the/ba-p/4574201",
-      "published": "2026-11-23T17:00:00+00:00",
-      "summary": "Azure Virtual Desktop continues to evolve to provide customers with a more resilient and regionally aligned service architecture. With Regional host pools, host pool metadata is stored within the selected Azure region, helping provide improved resiliency and data-location alignment while...",
-      "blog": "Azure Virtual Desktop",
-      "blogId": "azurevirtualdesktopblog",
-      "author": "Vidya_Iyer",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Virtual Desktop"
-    },
-    {
-      "title": "Azure Catalyst: one connected, agent-led modernization experience across apps, data, and infra",
-      "link": "https://techcommunity.microsoft.com/t5/azure-migration-and/azure-catalyst-one-connected-agent-led-modernization-experience/ba-p/4573988",
-      "published": "2026-11-23T16:38:42+00:00",
-      "summary": "Authors: Roopesh Nair, Ryan Frazier, Nate Ceres, Ankita Bhalla Preparing applications for AI requires teams to understand how their systems share data, where business rules reside, and what needs to change. Teams must do this work while keeping critical applications running, putting a strain on IT...",
-      "blog": "Azure Migration",
-      "blogId": "azuremigrationblog",
-      "author": "NateCeres",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Migrate"
-    },
-    {
-      "title": "Azure Linux 4 is generally available",
-      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/azure-linux-4-is-generally-available/ba-p/4573381",
-      "published": "2026-11-23T16:21:37+00:00",
-      "summary": "Today, we're announcing the general availability of Azure Linux 4, Microsoft's own Linux distribution, purpose-built for Azure. Azure Linux is open source, with its code and tooling on GitHub, and already powers millions of cores across Azure services, including AI workloads, Azure Kubernetes...",
-      "blog": "Linux & Open Source",
-      "blogId": "linuxandopensourceblog",
-      "author": "jimperrin",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Linux on Azure"
-    },
-    {
-      "title": "Troubleshooting audio stream background process limits on Windows Subsystem fordesktop wrappers",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/troubleshooting-audio-stream-background-process-limits-on/m-p/4575945#M45478",
-      "published": "2026-11-23T15:35:29+00:00",
-      "summary": "Hi everyone, I've been testing how various media streaming applications and background audio hooks behave when running through mobile compatibility layers or optimized desktop wrappers on Windows builds. Sometimes, aggressive background resource suspension or audio buffer dropouts can occur if the...",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "marinazen",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
-    },
-    {
-      "title": "Control hybrid path selection with route maps in Azure Route Server",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/control-hybrid-path-selection-with-route-maps-in-azure-route/ba-p/4575141",
-      "published": "2026-11-23T13:58:42+00:00",
-      "summary": "Introduction Azure Route Server uses Border Gateway Protocol (BGP) to exchange routes dynamically with network virtual appliances (NVAs) and with ExpressRoute and VPN gateways in a virtual network (VNet). For maximum resilience, many hybrid designs combine all three connectivity options: an...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Fabrizio-Ferri",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Networking"
-    },
-    {
-      "title": "From Exposure to Fix: Connecting Microsoft Perception to Your Image Pipeline",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-exposure-to-fix-connecting-microsoft-perception-to-your/ba-p/4574765",
-      "published": "2026-11-23T13:40:17+00:00",
-      "summary": "This is Part 2 of a two-part series. Part 1 explained how Microsoft Perception works: red, blue and green team agents, Microsoft-published playbooks, and sessions that record every step. This part puts it to work for an Azure platform team. [Add link to Part 1 once it is published] 1. The gap...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Prakhar-Sharma",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Microsoft Perception for Azure Platform Teams: How Multi-Agent Security Works",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/microsoft-perception-for-azure-platform-teams-how-multi-agent/ba-p/4574740",
-      "published": "2026-11-23T13:39:25+00:00",
-      "summary": "This is Part 1 of a two-part series. Part 1 explains how Microsoft Perception works and why it matters to teams that run Azure infrastructure. Part 2 will connect it to a real image-automation pipeline. 1. Why security operations need a different model If you run Azure platforms, you know this...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Prakhar-Sharma",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Windows Configuration Designer cannot create Bulk Entra ID Token (Empty Response, AAD Event 1098)",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-intune/windows-configuration-designer-cannot-create-bulk-entra-id-token/m-p/4575855#M23847",
-      "published": "2026-11-23T10:35:51+00:00",
-      "summary": "Hello, Since last week, we have been unable to create a Bulk Entra ID (Azure AD) Token using Windows Configuration Designer (WCD). Environment - Windows Configuration Designer (Microsoft Store)- Version 2025.416.0.0- Windows 11- Multiple administrator accounts tested- Multiple Microsoft Entra...",
-      "blog": "Microsoft Intune",
-      "blogId": "microsoft-intune",
-      "author": "markus_m",
-      "solutionArea": "Security",
-      "billingType": "PAYGO",
-      "product": "Microsoft Intune"
-    },
-    {
-      "title": "Do AI coding agents struggle with non-REST APIs?",
-      "link": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
-      "published": "2026-11-23T10:25:28+00:00",
-      "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Microsoft Dev"
-    },
-    {
-      "title": "Coding, Decisions, and Image Editing: Which AI Models Should Your Business Use?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/coding-decisions-and-image-editing-which-ai-models-should-your/ba-p/4575684",
-      "published": "2026-11-23T05:15:00+00:00",
-      "summary": "Choosing an AI model is not just a leaderboard exercise. Building software, deciding whether an action is permitted, and editing a product image are different jobs with different acceptance criteria. Code must work and survive review. Decisions must be fast without interrupting legitimate work....",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kinfey",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Community"
     }
   ]
 }
