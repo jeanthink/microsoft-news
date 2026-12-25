@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T18:09:50.236314+00:00",
-  "totalArticles": 296,
+  "lastUpdated": "2026-12-25T18:11:13.403052+00:00",
+  "totalArticles": 288,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,16 +285,16 @@
   },
   "articles": [
     {
-      "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936",
-      "published": "2026-12-24T06:16:04+00:00",
-      "summary": "As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough: they also needed the model to process investigation data there. We're...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Cary_Chai",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "published": "2026-12-24T19:35:18+00:00",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
       "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure App Service"
+      "billingType": "License",
+      "product": "GitHub"
     },
     {
       "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
@@ -403,6 +403,18 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Security"
+    },
+    {
+      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
+      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
+      "published": "2026-12-23T01:18:07+00:00",
+      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
+      "blog": "All Things Azure",
+      "blogId": "allthingsazure",
+      "author": "Ricardo M. Martins",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure General"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -793,18 +805,6 @@
       "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
       "published": "2026-12-18T19:18:01+00:00",
       "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "published": "2026-12-18T19:13:01+00:00",
-      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogId": "githubchangelog",
       "author": "Microsoft",
@@ -3739,102 +3739,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure App Service"
-    },
-    {
-      "title": "Do inconsistent docs hurt AI coding agents?",
-      "link": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
-      "published": "2026-11-25T11:46:06+00:00",
-      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Microsoft Dev"
-    },
-    {
-      "title": "Measuring Freshness for Web Grounding",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/measuring-freshness-for-web-grounding/ba-p/4576396",
-      "published": "2026-11-25T05:15:00+00:00",
-      "summary": "When picking a web grounding service, most developers evaluate a provider's enterprise readiness, quality, latency, and cost. For applications built on changing information, one more question matters: how fresh are the results? An earnings announcement can reshape a customer brief, and a permitting...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "RyanCassidy",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Community"
-    },
-    {
-      "title": "Upcoming DNS changes for Azure Event Hubs and Azure Service Bus",
-      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/upcoming-dns-changes-for-azure-event-hubs-and-azure-service-bus/ba-p/4576442",
-      "published": "2026-11-24T23:43:01+00:00",
-      "summary": "What is happening In Azure public cloud, the new hostname format is namespace-name.zN.eventhubs.azure.net for Event Hubs and namespace-name.zN.servicebus.azure.net for Service Bus. Here, namespace-name is your namespace name and N is the partition number assigned by the service. Azure Relay also...",
-      "blog": "Messaging on Azure",
-      "blogId": "messagingonazureblog",
-      "author": "EldertGrootenboer",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Messaging"
-    },
-    {
-      "title": "Strengthen your Azure security baseline with Metadata Security Protocol",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/strengthen-your-azure-security-baseline-with-metadata-security/ba-p/4576391",
-      "published": "2026-11-24T21:52:02+00:00",
-      "summary": "Managed identities make it easier to securely authenticate applications running on Azure Virtual Machines without storing credentials in application code. However, they introduce an important security consideration: which applications and processes running inside a VM should be able to request...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "KaiSulkin",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Compute"
-    },
-    {
-      "title": "Announcing public preview for Windows Remote Recovery on Azure VMs",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-for-windows-remote-recovery-on-azure/ba-p/4576401",
-      "published": "2026-11-24T21:51:38+00:00",
-      "summary": "Resilience is about more than preventing failures. It is also about giving IT teams the tools to recover when something goes wrong. When a critical virtual machine cannot start, restoring the operating system becomes the first step toward restoring the business services that depend on it. Today...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "GabstaMSFT",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Compute"
-    },
-    {
-      "title": "All or nothing: distributed transactions in Azure Cosmos DB",
-      "link": "https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db/",
-      "published": "2026-11-24T21:39:03+00:00",
-      "summary": "Azure Cosmos DB for NoSQL can now commit writes across partition keys, containers, and databases as one atomic unit. Distributed transactions are currently in public preview. Every operation commits, or none of them do. Previously, applications that needed atomic operations across multiple logical...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Sergiy Smyrnov, Sushant Rane",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Cosmos DB"
-    },
-    {
-      "title": "Introducing Periodic Assessment for VMSS Uniform in Azure Update Manager",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/introducing-periodic-assessment-for-vmss-uniform-in-azure-update/ba-p/4573685",
-      "published": "2026-11-24T21:10:41+00:00",
-      "summary": "A unified view of update compliance for VMSS Uniform We are excited to announce the public preview of Periodic Assessment for Azure Virtual Machine Scale Sets (VMSS) using Uniform orchestration mode in Azure Update Manager. Periodic Assessment automatically reviews the update-compliance state of a...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "KamalMaini",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Compute"
-    },
-    {
-      "title": "Azure Governance & Management @ Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/azure-governance-management-microsoft-ignite-2026/ba-p/4571751",
-      "published": "2026-11-24T18:33:49+00:00",
-      "summary": "Managing cloud environments at scale continues to get more complex. Organizations need simple ways to organize their estate, establish consistent guardrails, understand what is happening across their resources and machines, and enable AI agents to safely interact with Azure. We announced a lot at...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "stevenbucher",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Governance"
     }
   ]
 }
