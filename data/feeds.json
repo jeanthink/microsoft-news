@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T17:13:04.478010+00:00",
-  "totalArticles": 281,
+  "lastUpdated": "2026-12-27T17:41:39.555870+00:00",
+  "totalArticles": 277,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,18 @@
   },
   "articles": [
     {
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "link": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "published": "2026-12-26T20:43:11+00:00",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
       "title": "Automations cron trigger and more in Copilot for JetBrains",
       "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
       "published": "2026-12-24T19:35:18+00:00",
@@ -415,6 +427,18 @@
       "solutionArea": "Security",
       "billingType": "PAYGO",
       "product": "Microsoft Security"
+    },
+    {
+      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
+      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
+      "published": "2026-12-23T01:18:07+00:00",
+      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
+      "blog": "All Things Azure",
+      "blogId": "allthingsazure",
+      "author": "Ricardo M. Martins",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure General"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -799,18 +823,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Microsoft 365"
-    },
-    {
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "published": "2026-12-18T19:18:01+00:00",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
     },
     {
       "title": "Accelerating the transition to stronger cryptography",
@@ -3595,66 +3607,6 @@
       "solutionArea": "CAIP",
       "billingType": "License",
       "product": "Windows"
-    },
-    {
-      "title": "Agentic disruption recovery for airlines on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-disruption-recovery-for-airlines-on-azure/ba-p/4577378",
-      "published": "2026-11-27T14:44:17+00:00",
-      "summary": "The business problem Disruption is a network problem: 44% of Europe's average departure delay in 2025 was knock-on delay from earlier flights [1]. Lisbon, on one runway near capacity, was the least punctual of Europe's 30 busiest airports [2]. A minute of delay at the gate costs an airline about...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "simon10",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Run Slurm on Kubernetes with Slinky",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/run-slurm-on-kubernetes-with-slinky/ba-p/4577289",
-      "published": "2026-11-27T08:08:25+00:00",
-      "summary": "Run Slurm on Kubernetes with Slinky What Slinky does Slurm is a workload manager for jobs with explicit resource requirements: a simulation needs a number of nodes, a training run needs GPUs, and a parameter sweep needs hundreds of independent tasks. It provides queues, priorities, reservations,...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "Hugo_Meiland",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure HPC"
-    },
-    {
-      "title": "Maps Visualization",
-      "link": "https://techcommunity.microsoft.com/t5/azure-maps-blog/maps-visualization/ba-p/4399823",
-      "published": "2026-11-27T00:30:00+00:00",
-      "summary": "Azure Maps offers an integrated suite of geospatial map visualization tools to simplify data interpretation and empower decision-making. Businesses can leverage these tools, including the location API for real-time geocoding and spatial data enrichment, to transform static datasets into actionable...",
-      "blog": "Azure Maps",
-      "blogId": "azuremapsblog",
-      "author": "IoTGirl",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Maps"
-    },
-    {
-      "title": "Microsoft Ignite 2026: Sovereign Cloud, Azure Local and Azure Catalyst",
-      "link": "https://www.azurecitadel.com/blog/2026-11-27-post-ignite/",
-      "published": "2026-11-27T00:00:00+00:00",
-      "summary": "Microsoft Ignite 2026 delivered a substantial number of announcements across Azure, AI, infrastructure and security. Of particular interest were the continued development of Microsoft’s sovereign cloud capabilities, significant additions to Azure Local, and the introduction of Azure Catalyst for...",
-      "blog": "Azure Citadel Blog",
-      "blogId": "azurecitadelblog",
-      "author": "Microsoft",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Citadel"
-    },
-    {
-      "title": "Azure Local: 10 anti-patterns that quietly break a running cluster",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-local-10-anti-patterns-that-quietly-break-a-running/ba-p/4577143",
-      "published": "2026-11-26T18:00:52+00:00",
-      "summary": "Part 2: Design and operations anti-patterns for Azure Local An anti-pattern is a recurring design or operating choice that looks like a good solution to an immediate problem but creates a bigger problem elsewhere. A storage optimization can look good on a capacity report, for example, and still be...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Azure-Hacker",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
     }
   ]
 }
