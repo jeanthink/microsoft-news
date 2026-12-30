@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T19:29:55.780385+00:00",
-  "totalArticles": 280,
+  "lastUpdated": "2026-12-30T18:56:11.264889+00:00",
+  "totalArticles": 271,
   "categories": {
     "Compute": [
       "azurecompute",
@@ -285,6 +285,54 @@
   },
   "articles": [
     {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Natalie Guevara",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "GitHub"
+    },
+    {
+      "title": "How do you reconcile unused Business Standard seats when new hires need Premium?",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/how-do-you-reconcile-unused-business-standard-seats-when-new/m-p/4586636#M60602",
+      "published": "2026-12-30T15:13:37+00:00",
+      "summary": "Suppose a tenant has 240 Business Premium and 45 Business Standard seats. All 240 Premium seats are assigned, but only 20 Standard seats are in use. Another 40 people are joining and all need Premium. A headcount check suggests buying 15 seats. Buying 40 Premium seats instead would leave 280...",
+      "blog": "Microsoft 365 Blog",
+      "blogId": "Microsoft-365",
+      "author": "SeatLedger",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft 365"
+    },
+    {
+      "title": "Simple ways to stay organized in Microsoft Teams",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/simple-ways-to-stay-organized-in-microsoft-teams/m-p/4586530#M145616",
+      "published": "2026-12-30T09:42:32+00:00",
+      "summary": "Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary notifications to reduce distractions.Using the search function to find previous...",
+      "blog": "Microsoft Teams",
+      "blogId": "microsoftteams",
+      "author": "Hannah25Parker",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft Teams"
+    },
+    {
+      "title": "Microsoft Teams Room Resource Account",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams/microsoft-teams-room-resource-account/m-p/4586355#M145614",
+      "published": "2026-12-29T18:43:03+00:00",
+      "summary": "I'm currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn't mentioned anywhere in the documentation, but are there any additional licenses requirements needed to enable this...",
+      "blog": "Microsoft Teams",
+      "blogId": "microsoftteams",
+      "author": "that",
+      "solutionArea": "CAIP",
+      "billingType": "License",
+      "product": "Microsoft Teams"
+    },
+    {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
       "published": "2026-12-29T16:00:00+00:00",
@@ -331,6 +379,18 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Infrastructure"
+    },
+    {
+      "title": "The Azure Functions CLI release candidate is here: help us validate it",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/the-azure-functions-cli-release-candidate-is-here-help-us/ba-p/4584632",
+      "published": "2026-12-29T02:03:35+00:00",
+      "summary": "For years, Azure Functions Core Tools has been how you create, run, and debug Functions apps on your machine. The Azure Functions CLI (azfunc) is its successor. It's a ground-up rebuild, and the release candidate is ready for you to try. We're asking you to use it on real projects and tell us what...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "Fabio Cavalcante",
+      "solutionArea": "CAIP",
+      "billingType": "PAYGO",
+      "product": "Azure App Service"
     },
     {
       "title": "Look Back at Your Year with OneDrive's 2026 Rewind",
@@ -487,18 +547,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Virtual Desktop"
-    },
-    {
-      "title": "Finding inactive licensed users in Graph: why signInActivity is empty and which date to trust",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365/finding-inactive-licensed-users-in-graph-why-signinactivity-is/m-p/4584791#M60570",
-      "published": "2026-12-23T10:20:57+00:00",
-      "summary": "A common renewal task: list licensed users who have not signed in for 90 days. The Graph part looks simple and has a few traps.PrerequisitessignInActivity requires a Microsoft Entra ID P1 or P2 license in the tenant and the AuditLog.Read.All permission (plus User.Read.All). Without P1 or P2, do not...",
-      "blog": "Microsoft 365 Blog",
-      "blogId": "Microsoft-365",
-      "author": "Ugur_Koc",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Microsoft 365"
     },
     {
       "title": "Rolling back a bad Intune policy change: what the audit log gives you and what it doesn't",
@@ -2265,18 +2313,6 @@
       "product": "Exchange"
     },
     {
-      "title": "Update on the May 2026 GitHub security incident",
-      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "published": "2026-12-10T22:01:44+00:00",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Alexis Wales",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "GitHub"
-    },
-    {
       "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
       "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
       "published": "2026-12-10T22:00:00+00:00",
@@ -3499,150 +3535,6 @@
       "solutionArea": "CAIP",
       "billingType": "PAYGO",
       "product": "Azure Architecture"
-    },
-    {
-      "title": "Ignite 2026: The next era of AI starts with the infrastructure beneath it",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/ignite-2026-the-next-era-of-ai-starts-with-the-infrastructure/ba-p/4574943",
-      "published": "2026-11-30T16:31:41+00:00",
-      "summary": "By Arun Kishan, Technical Fellow and Corporate Vice President, Azure Compute Every major technology shift eventually asks whether infrastructure can turn possibility into dependable progress, and for AI, that moment is here. As organizations move beyond isolated experiments toward models,...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "Arun Kishan",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Compute"
-    },
-    {
-      "title": "New ransomware recovery guidance for Azure Cosmos DB",
-      "link": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db/",
-      "published": "2026-11-30T16:13:37+00:00",
-      "summary": "Practical guidance for preparing for a cyberattack and recovering a trusted environment. New ransomware recovery guidance for Azure Cosmos DB is now available on Microsoft Learn. It walks through preparing your accounts, responding to unauthorized access, selecting a clean recovery point, and...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Sudhanshu Khera",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure Cosmos DB"
-    },
-    {
-      "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
-      "link": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
-      "published": "2026-11-30T16:00:00+00:00",
-      "summary": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind. The post Build for What’s Next: A New Compatibility...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Mark Downie, Tina Schrepfer (LI)",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Visual Studio"
-    },
-    {
-      "title": "Validating private edge IoT and local AI on Azure Local before hardware arrives",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/validating-private-edge-iot-and-local-ai-on-azure-local-before/ba-p/4577116",
-      "published": "2026-11-30T14:18:45+00:00",
-      "summary": "Hardware procurement lead times do not need to block platform and network teams from validating enterprise firewalls, private DNS and identity policies. A public-IP development VM makes for a quick application demo, not a test of corporate governance. Before the site hardware arrived, I built a...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "quintindekok",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Domain-Specific Agents for Reinsurance: Architecture Patterns for Keeping Underwriters in Control",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/domain-specific-agents-for-reinsurance-architecture-patterns-for/ba-p/4573565",
-      "published": "2026-11-30T14:16:27+00:00",
-      "summary": "Why Reinsurance Reinsurance is insurance for insurance companies. A single flood or storm can damage thousands of insured properties in a region at the same time, leaving the insurer with a large number of claims to pay. Such a scenario could sink an insurer or put the insurer under severe...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Francis_Simy_Nazareth",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Agents exchange, people negotiate: A pattern for AI agents at commercial trust boundaries",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agents-exchange-people-negotiate-a-pattern-for-ai-agents-at/ba-p/4576325",
-      "published": "2026-11-30T13:49:08+00:00",
-      "summary": "About this article. This article is written from the author's perspective as a Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not official Microsoft documentation, product guidance or a product announcement. For official...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "aadrikasingh",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Agent-assisted bid compliance for defense contractors on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agent-assisted-bid-compliance-for-defense-contractors-on-azure/ba-p/4577573",
-      "published": "2026-11-30T13:27:06+00:00",
-      "summary": "About the data: the contractor, the tender and the ten screening cases in this post are fictional, and I wrote the cases and their expected answers myself. The demonstrator is a working build on Azure that runs on public or fictional data only. Every result below comes from it, or from its code run...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "ameetkonnur",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Swap the agent, keep the decision",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/swap-the-agent-keep-the-decision/ba-p/4577674",
-      "published": "2026-11-30T13:16:39+00:00",
-      "summary": "Imagine an AI agent that handles customer credit requests. Over a year, the business tunes its approval rules, raises the agent's authority step by step, builds a test set from real cases and records thousands of decisions. Then the model is retired, or a better agent comes along. What has to...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "dylandejong",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Architecture"
-    },
-    {
-      "title": "Modernize Legacy NAS into an Operational File Data Platform with Nasuni and Azure Storage",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/modernize-legacy-nas-into-an-operational-file-data-platform-with/ba-p/4577722",
-      "published": "2026-11-30T13:00:00+00:00",
-      "summary": "By Nick Burling, Chief Product Officer, Nasuni and Karl Rautenstrauch, Principal Partner Engagement Manager, Microsoft Recently, we highlighted how AI infrastructure demand is driving up storage media prices and stretching lead times for hardware refreshes. For file storage, that pressure lands...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "karautenMSFT",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Storage"
-    },
-    {
-      "title": "Your server wasn’t slow, it was waiting. We fixed it with this paper",
-      "link": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
-      "published": "2026-11-30T11:47:37+00:00",
-      "summary": "Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. Just a team looking hard at a bottleneck everyone had accepted for twenty years, and removing it. The bottleneck was a single byte. Yes, really....",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Anna Hoffman",
-      "solutionArea": "AIBS",
-      "billingType": "PAYGO",
-      "product": "Azure SQL"
-    },
-    {
-      "title": "No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/no-public-doors-shipping-containerized-azure-functions-through-a/ba-p/4577800",
-      "published": "2026-11-30T08:02:55+00:00",
-      "summary": "Enterprise landing zones increasingly disable public network access on every PaaS service. That is the right security posture, but it breaks the default container delivery path: a Microsoft-hosted agent cannot reach a private Azure Container Registry (ACR), and a Function App cannot pull its image...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "shivanijoshi",
-      "solutionArea": "CAIP",
-      "billingType": "PAYGO",
-      "product": "Azure Infrastructure"
-    },
-    {
-      "title": "Windows 11 Home Insider Preview Won't Activate After Motherboard Upgrade",
-      "link": "https://techcommunity.microsoft.com/t5/windows-insider-program/windows-11-home-insider-preview-won-t-activate-after-motherboard/m-p/4577786#M45509",
-      "published": "2026-11-30T07:15:08+00:00",
-      "summary": "Hi I am using a translator to post this articleThere is a similar situation here, but my situation is a little differentHas this issue been resolved?No parts have been changed since June 2023The activation key is the retail versionI'm using Windows 11 Home Insider PreviewI also had this problem...",
-      "blog": "Windows Insider",
-      "blogId": "WindowsInsiderProgram",
-      "author": "hcas30519",
-      "solutionArea": "CAIP",
-      "billingType": "License",
-      "product": "Windows"
     }
   ]
 }
